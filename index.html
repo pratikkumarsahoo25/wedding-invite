@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pratik &amp; Anwesha — Apeejay Class of 2016 to Soulmates</title>
+  <title>Pratik &amp; Anwesha — Schoolmates to Soulmates</title>
   <meta name="description" content="From sharing benches in Class 11-B to sharing forever. You are warmly invited to celebrate the wedding of Pratik Sahoo & Anwesha Patra." />
 
   <!-- Open Graph tags for rich WhatsApp / Social link previews when hosted on GitHub Pages -->
-  <meta property="og:title" content="Pratik & Anwesha — Apeejay Class of 2016 to Soulmates" />
+  <meta property="og:title" content="Pratik & Anwesha — Schoolmates to Soulmates" />
   <meta property="og:description" content="You are specially invited to celebrate the wedding of Pratik Sahoo & Anwesha Patra on 25th & 26th January 2027." />
   <meta property="og:image" content="https://pratikkumarsahoo25.github.io/wedding-invite/Engagement.JPG" />
   <meta property="og:type" content="website" />
@@ -604,7 +604,7 @@
 
       <!-- Scroll Prompt Pill -->
       <a href="#countdown-section" class="z-10 inline-flex flex-col items-center gap-0.5 px-5 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-royal/15 text-royal hover:bg-white transition-colors shadow-sm">
-        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] font-semibold">Turn the Page</span>
+        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] font-semibold">Scroll</span>
         <svg class="w-4 h-4 text-lightred animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
@@ -1229,6 +1229,28 @@
     </section>
 
     <!-- -----------------------------------------------------------------------
+         6. WEDDING TIMETABLE / EVENTS SECTION
+         Displays Mehendi, Sangeet, Haldi, The Wedding, and Reception cards
+         ----------------------------------------------------------------------- -->
+    <section id="events-section" class="py-20 sm:py-28 px-4 sm:px-6 dot-paper relative">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.3em] text-deepred font-semibold">The Wedding Timetable</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-royal mt-2">
+            The Wedding Journey
+          </h2>
+          <p class="font-hand text-2xl text-slateink mt-2">
+            Walk with us, function to function, to the sacred hour
+          </p>
+        </div>
+
+        <div id="events-list" class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+          <!-- Populated dynamically with framed Event Cards from WEDDING_CONFIG.events -->
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
          7. YEARBOOK SCRAPBOOK GALLERY (Polaroid Memory Board)
          ----------------------------------------------------------------------- -->
     <section id="gallery-section" class="py-20 sm:py-28 px-4 sm:px-6 royal-bg text-paper relative overflow-hidden">
@@ -1304,7 +1326,7 @@
        ========================================================================= */
     const WEDDING_CONFIG = {
       imageBaseUrl: "https://pratikkumarsahoo25.github.io/wedding-invite/",
-      musicUrl: "Ed Sheeran - Perfect.mp3", // Upload "perfect.mp3" (exact filename) to your GitHub repo's main folder
+      musicUrl: "perfect.mp3", // Upload "perfect.mp3" (exact filename) to your GitHub repo's main folder
       groom: {
         firstName: "Pratik",
         fullName: "Pratik Sahoo",
@@ -1351,7 +1373,7 @@
         },
         {
           chapter: "Period 04",
-          year: "2027 \u2022 The Best Chapter Yet",
+          year: "2027 \u2022 The Wedding",
           title: "And So, Forever Begins",
           icon: "rings",
           text: "Twelve years of memories, countless milestones and a promise made for forever — now celebrated with the people who have been part of their journey."
@@ -1695,8 +1717,11 @@
         if (groomAvatar) {
           const fallbackSvg = groomAvatar.innerHTML;
           const groomPhotoSrc = resolveImageUrl(WEDDING_CONFIG.groom.photoUrl);
-          groomAvatar.innerHTML = `<img src="${escapeHtml(groomPhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="w-full h-full object-cover object-[center_20%]" />`;
-          const img = groomAvatar.querySelector("img");
+          groomAvatar.innerHTML = `
+            <img src="${escapeHtml(groomPhotoSrc)}" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-110 blur-md opacity-95 pointer-events-none" />
+            <img src="${escapeHtml(groomPhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="polaroid-main-img relative z-10 w-full h-full object-contain" />
+          `;
+          const img = groomAvatar.querySelector(".polaroid-main-img");
           if (img) img.onerror = () => { groomAvatar.innerHTML = fallbackSvg; };
         }
       }
@@ -1705,7 +1730,7 @@
         if (brideAvatar) {
           const fallbackSvg = brideAvatar.innerHTML;
           const bridePhotoSrc = resolveImageUrl(WEDDING_CONFIG.bride.photoUrl);
-          brideAvatar.innerHTML = `<img src="${escapeHtml(bridePhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover object-[center_20%]" />`;
+          brideAvatar.innerHTML = `<img src="${escapeHtml(bridePhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover object-bottom" />`;
           const img = brideAvatar.querySelector("img");
           if (img) img.onerror = () => { brideAvatar.innerHTML = fallbackSvg; };
         }
