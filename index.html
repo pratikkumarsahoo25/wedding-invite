@@ -393,6 +393,38 @@
       background-color: #F6F1E7;
     }
 
+    /* Soft anime sky backdrop for the upper portion above School Background.jpeg */
+    .hero-anime-sky {
+      background: linear-gradient(
+        to bottom,
+        #8EC5EE 0%,
+        #B5DBF7 22%,
+        #D6ECFC 46%,
+        #ECF5FC 72%,
+        #F7FAFD 100%
+      );
+    }
+
+    /* Smooth feathered top edge so School Background.jpeg melts seamlessly into the sky above */
+    .hero-custom-bg-fade {
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.35) 11%,
+        rgba(0, 0, 0, 0.85) 21%,
+        #000000 32%,
+        #000000 100%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.35) 11%,
+        rgba(0, 0, 0, 0.85) 21%,
+        #000000 32%,
+        #000000 100%
+      );
+    }
+
     /* Custom scrollbar */
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-track { background: #F5EFE6; }
@@ -480,7 +512,7 @@
          2. HERO SECTION (Realistic Golden-Hour High School Courtyard Backdrop)
          Music Toggle Button is anchored at the TOP of the page (does not move on scroll)
          ----------------------------------------------------------------------- -->
-    <section id="hero" class="relative min-h-[100svh] sm:min-h-[900px] hero-sky-wash flex flex-col justify-between items-center text-center px-4 sm:px-6 pt-16 sm:pt-14 pb-6 overflow-hidden">
+    <section id="hero" class="relative min-h-[118svh] sm:min-h-[1160px] lg:min-h-[1260px] hero-sky-wash flex flex-col justify-between items-center text-center px-4 sm:px-6 pt-16 sm:pt-14 pb-8 overflow-hidden">
       <!-- Top Royal Blue & Light Red Accent Ribbon -->
       <div class="pointer-events-none absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-royal via-lightred to-royal z-20"></div>
 
@@ -504,34 +536,85 @@
         </button>
       </div>
 
-      <!-- Optional Custom High-Res Photo Backdrop (shown automatically if WEDDING_CONFIG.heroBackgroundImageUrl is set) -->
-      <img id="hero-custom-bg" src="" alt="" aria-hidden="true" class="hidden pointer-events-none absolute inset-0 w-full h-full object-cover object-bottom z-0" />
+      <!-- Dreamy Sky & Sunlit Clouds Backdrop Filling the Upper Part Above the Lowered Photo -->
+      <div id="hero-sky-layer" aria-hidden="true" class="hidden pointer-events-none absolute inset-0 hero-anime-sky z-0 overflow-hidden">
+        <svg viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin slice" class="w-full h-[64%] opacity-95">
+          <defs>
+            <linearGradient id="cloudLit" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+              <stop offset="72%" stop-color="#F7FAFE" stop-opacity="0.88" />
+              <stop offset="100%" stop-color="#DCEBF8" stop-opacity="0.55" />
+            </linearGradient>
+            <radialGradient id="sunGlow" cx="50%" cy="35%" r="55%">
+              <stop offset="0%" stop-color="#FFFDF5" stop-opacity="0.72" />
+              <stop offset="55%" stop-color="#FFF9EB" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+            </radialGradient>
+            <filter id="softCloudBlur" x="-10%" y="-10%" width="120%" height="120%">
+              <feGaussianBlur stdDeviation="6" />
+            </filter>
+          </defs>
+          <!-- Soft Warm Sunlit Sky Glow Behind Hero Names -->
+          <ellipse cx="720" cy="240" rx="680" ry="260" fill="url(#sunGlow)" />
+          <!-- Left Billowing Sunlit Cloud Bank -->
+          <g fill="url(#cloudLit)" filter="url(#softCloudBlur)">
+            <ellipse cx="140" cy="240" rx="190" ry="72" />
+            <ellipse cx="265" cy="205" rx="135" ry="62" />
+            <ellipse cx="60" cy="295" rx="210" ry="78" />
+            <ellipse cx="360" cy="280" rx="175" ry="66" />
+          </g>
+          <!-- Right Billowing Sunlit Cloud Bank -->
+          <g fill="url(#cloudLit)" filter="url(#softCloudBlur)">
+            <ellipse cx="1290" cy="220" rx="200" ry="74" />
+            <ellipse cx="1145" cy="195" rx="135" ry="58" />
+            <ellipse cx="1370" cy="290" rx="215" ry="82" />
+            <ellipse cx="1075" cy="275" rx="170" ry="64" />
+          </g>
+          <!-- Soft Central Horizon Clouds Blending Into School Background.jpeg -->
+          <g fill="url(#cloudLit)" filter="url(#softCloudBlur)" opacity="0.82">
+            <ellipse cx="560" cy="340" rx="240" ry="70" />
+            <ellipse cx="890" cy="335" rx="250" ry="72" />
+            <ellipse cx="720" cy="390" rx="420" ry="88" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Custom Photo Backdrop Positioned Lower Down with Feathered Top Blending into the Sky -->
+      <img id="hero-custom-bg" src="" alt="" aria-hidden="true" class="hidden pointer-events-none absolute inset-x-0 bottom-0 h-[62%] sm:h-[64%] lg:h-[66%] w-full object-cover object-bottom hero-custom-bg-fade z-[1]" />
+
+      <!-- Gentle Airy Readability Veil Over the Upper Sky & Transition Zone Only -->
+      <div
+        id="hero-bg-scrim"
+        aria-hidden="true"
+        class="hidden pointer-events-none absolute inset-0 z-[2]"
+        style="background: linear-gradient(to bottom, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.48) 26%, rgba(255, 255, 255, 0.38) 44%, rgba(255, 255, 255, 0.08) 56%, rgba(255, 255, 255, 0) 64%);"
+      ></div>
 
       <!-- HIGH-DPI REALISTIC GOLDEN-HOUR SCHOOL COURTYARD & PAINTERLY COUPLE CANVAS -->
       <canvas id="hero-bg-canvas" class="pointer-events-none absolute inset-0 w-full h-full z-0" aria-hidden="true"></canvas>
 
       <!-- Top Header Invocation -->
       <div class="w-full max-w-3xl mx-auto z-10">
-        <p class="text-xs sm:text-sm tracking-[0.28em] uppercase text-deepred font-semibold drop-shadow-[0_1px_6px_rgba(255,255,255,0.9)]">
+        <p class="inline-block px-5 sm:px-6 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-lightred/25 text-sm sm:text-base md:text-lg tracking-[0.28em] uppercase text-deepred font-semibold shadow-sm">
           || Shree Ganeshay Namah ||
         </p>
       </div>
 
       <!-- Upper Sky Hero Typography (Positioned Above the Courtyard & Couple) -->
       <div class="w-full max-w-4xl mx-auto mt-5 sm:mt-6 mb-auto z-10">
-        <p class="font-serif italic text-lg sm:text-2xl text-royal/90 tracking-wide mb-2 drop-shadow-[0_1px_8px_rgba(255,255,255,0.95)]">
+        <p class="font-serif italic text-xl sm:text-3xl md:text-[2rem] text-deepred font-medium tracking-wide mb-2.5 [text-shadow:0_2px_12px_rgba(255,255,255,0.98)]">
           You are cordially invited to the wedding of
         </p>
 
-        <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-semibold text-royal tracking-tight leading-[1.04] drop-shadow-[0_2px_14px_rgba(255,255,255,0.95)]">
+        <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-semibold text-royal tracking-tight leading-[1.04] [text-shadow:0_2px_18px_rgba(255,255,255,0.98),0_0_8px_rgba(255,255,255,0.9)]">
           <span class="groom-first">Pratik</span>
-          <span class="inline font-serif italic font-normal text-lightred text-4xl sm:text-6xl md:text-7xl mx-2 sm:mx-3">&amp;</span>
+          <span class="inline font-serif italic font-normal text-deepred sm:text-lightred text-4xl sm:text-6xl md:text-7xl mx-2 sm:mx-3">&amp;</span>
           <span class="bride-first">Anwesha</span>
         </h1>
 
         <!-- Class 11-B to Forever Illustrated Journey Motif (Matching Reference Format) -->
         <div class="w-full max-w-xl mx-auto my-4 sm:my-5 px-2">
-          <svg viewBox="0 0 620 140" class="w-full h-auto drop-shadow-[0_2px_10px_rgba(255,255,255,0.85)]" role="img" aria-label="From Class 11-B to Forever">
+          <svg viewBox="0 0 620 140" class="w-full h-auto drop-shadow-[0_2px_10px_rgba(255,255,255,0.92)]" role="img" aria-label="From Class 11-B to Forever">
             <!-- Gliding Paper Airplane Above Top-Left of Notebook -->
             <g class="plane-glide">
               <polygon points="30,26 68,14 48,40" fill="#FFFFFF" stroke="#162E63" stroke-width="2.2" stroke-linejoin="round" />
@@ -539,7 +622,7 @@
               <line x1="48" y1="40" x2="68" y2="14" stroke="#162E63" stroke-width="1.6" />
             </g>
 
-            <!-- Left: Open School Notebook ("Room 11-B") -->
+            <!-- Left: Open School Notebook ("Class 11-B") -->
             <g transform="translate(68, 46)">
               <!-- Soft Paper Shadow -->
               <rect x="-3" y="4" width="84" height="58" rx="8" fill="rgba(22,46,99,0.08)" />
@@ -555,12 +638,13 @@
               <line x1="50" y1="14" x2="74" y2="14" stroke="#9AA5B8" stroke-width="2" stroke-linecap="round" />
               <line x1="50" y1="24" x2="74" y2="24" stroke="#9AA5B8" stroke-width="2" stroke-linecap="round" />
               <path d="M62,40 C62,36.8 66.5,35.2 68,38 C69.5,35.2 74,36.8 74,40 C74,44.4 68,48.2 68,48.2 C68,48.2 62,44.4 62,40 Z" fill="#E56B6F" />
-              <!-- Handwritten Label Below Notebook -->
-              <text x="42" y="79" text-anchor="middle" fill="#4B5875" font-family="Caveat, cursive" font-size="23" font-weight="600">Class 11-B</text>
+              <!-- Handwritten Label Below Notebook with Clean Light Halo -->
+              <text x="42" y="79" text-anchor="middle" fill="#162E63" stroke="#FDFBF8" stroke-width="5" stroke-linejoin="round" style="paint-order: stroke;" font-family="Caveat, cursive" font-size="24" font-weight="700">Class 11-B</text>
             </g>
 
             <!-- Center: Curving Dashed Journey Line with Two Hearts -->
-            <path d="M168,70 C216,38 258,72 308,80 C362,88 386,32 454,58 C464,62 472,66 479,70" fill="none" stroke="#D19A56" stroke-width="3.2" stroke-dasharray="7 7" stroke-linecap="round" />
+            <path d="M168,70 C216,38 258,72 308,80 C362,88 386,32 454,58 C464,62 472,66 479,70" fill="none" stroke="#FDFBF8" stroke-width="6" stroke-dasharray="7 7" stroke-linecap="round" opacity="0.7" />
+            <path d="M168,70 C216,38 258,72 308,80 C362,88 386,32 454,58 C464,62 472,66 479,70" fill="none" stroke="#C8873B" stroke-width="3.2" stroke-dasharray="7 7" stroke-linecap="round" />
             <!-- Left Crest Heart (Light Red) -->
             <path d="M234,47 C234,44.2 238,42.8 239.5,45.3 C241,42.8 245,44.2 245,47 C245,50.8 239.5,54.2 239.5,54.2 C239.5,54.2 234,50.8 234,47 Z" fill="#E56B6F" />
             <!-- Right Crest Heart (Warm Gold) -->
@@ -569,7 +653,7 @@
             <!-- Right: Interlocking Wedding Rings Emblem ("Forever") -->
             <g transform="translate(534, 72)">
               <!-- Soft Frosted Circle Backing -->
-              <circle cx="0" cy="0" r="38" fill="rgba(255,255,255,0.78)" stroke="rgba(22,46,99,0.08)" stroke-width="1" />
+              <circle cx="0" cy="0" r="38" fill="rgba(255,255,255,0.92)" stroke="rgba(22,46,99,0.12)" stroke-width="1.2" />
               <!-- Left Ring (Warm Gold / Light Red) -->
               <circle cx="-11" cy="4" r="18" fill="none" stroke="#E56B6F" stroke-width="3.6" />
               <!-- Right Ring (Royal Blue) -->
@@ -582,28 +666,37 @@
                 <line x1="0" y1="-26" x2="3" y2="-23" />
                 <line x1="22" y1="-26" x2="19" y2="-23" />
               </g>
-              <!-- Handwritten Label Below Rings -->
-              <text x="0" y="54" text-anchor="middle" fill="#162E63" font-family="Caveat, cursive" font-size="24" font-weight="700">Forever</text>
+              <!-- Handwritten Label Below Rings with Clean Light Halo -->
+              <text x="0" y="54" text-anchor="middle" fill="#162E63" stroke="#FDFBF8" stroke-width="5" stroke-linejoin="round" style="paint-order: stroke;" font-family="Caveat, cursive" font-size="25" font-weight="700">Forever</text>
             </g>
           </svg>
         </div>
 
-        <!-- Date & Venue Details Pill -->
-        <div class="inline-block bg-white/84 backdrop-blur-md border border-royal/20 rounded-2xl px-6 sm:px-9 py-3.5 shadow-[0_10px_28px_rgba(22,46,99,0.08)]">
-          <p class="font-serif text-xl sm:text-3xl font-semibold text-royal wedding-date-full">
+        <!-- Date & Venue Details Pill (Crisp White Frosted Card for Full Readability) -->
+        <div class="inline-block bg-white/95 backdrop-blur-md border border-royal/20 rounded-2xl px-7 sm:px-11 py-5 sm:py-6 shadow-[0_14px_34px_rgba(22,46,99,0.15)]">
+          <p class="font-serif text-2xl sm:text-4xl font-semibold text-deepred wedding-date-full">
             Tuesday, January 26, 2027
           </p>
-          <p class="text-xs sm:text-base text-slateink mt-0.5 wedding-venue-full">
-            at Royal Bengal Room, City Centre 1, Kolkata
+          <p class="text-sm sm:text-lg text-slateink font-medium mt-1.5">
+            at
+            <a
+              id="hero-venue-link"
+              href="https://maps.app.goo.gl/C5udkEbpX28XiVTr8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="wedding-venue-link no-underline text-inherit hover:opacity-80 transition-opacity"
+            >
+              Royal Bengal Room, City Centre 1, Kolkata
+            </a>
           </p>
         </div>
       </div>
 
-      <!-- Scenic Spacer Leaving the Realistic Courtyard, Heart Balloon & Couple Completely Clear -->
-      <div class="h-[310px] sm:h-[395px] md:h-[430px] w-full pointer-events-none" aria-hidden="true"></div>
+      <!-- Enlarged Scenic Spacer Leaving the School Building, Umbrella & Couple Clearly Visible Below -->
+      <div class="h-[440px] sm:h-[580px] md:h-[660px] w-full pointer-events-none" aria-hidden="true"></div>
 
       <!-- Scroll Prompt Pill -->
-      <a href="#countdown-section" class="z-10 inline-flex flex-col items-center gap-0.5 px-5 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-royal/15 text-royal hover:bg-white transition-colors shadow-sm">
+      <a href="#countdown-section" class="z-10 inline-flex flex-col items-center gap-0.5 px-5 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border border-royal/15 text-royal hover:bg-white transition-colors shadow-sm">
         <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] font-semibold">Scroll</span>
         <svg class="w-4 h-4 text-lightred animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
@@ -656,25 +749,25 @@
 
         <span class="font-hand text-2xl sm:text-3xl text-softred block">Counting down to the happiest bell...</span>
         <h2 class="font-serif text-3xl sm:text-5xl font-semibold mt-1 tracking-wide" id="countdown-heading">
-          Until we say I do
+          Until we tie the knot
         </h2>
 
-        <div id="countdown-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 mt-10 max-w-2xl mx-auto">
-          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
-            <div id="cd-days" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
-            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Days</div>
+        <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-6 mt-10 max-w-2xl mx-auto">
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-xl sm:rounded-2xl px-1.5 py-3.5 sm:p-6 shadow-inner flex flex-col items-center justify-center min-w-0">
+            <div id="cd-days" class="font-serif text-3xl sm:text-5xl font-bold text-softred leading-none">00</div>
+            <div class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.22em] text-paper/75 mt-1.5 sm:mt-2">Days</div>
           </div>
-          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
-            <div id="cd-hours" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
-            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Hours</div>
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-xl sm:rounded-2xl px-1.5 py-3.5 sm:p-6 shadow-inner flex flex-col items-center justify-center min-w-0">
+            <div id="cd-hours" class="font-serif text-3xl sm:text-5xl font-bold text-softred leading-none">00</div>
+            <div class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.22em] text-paper/75 mt-1.5 sm:mt-2">Hours</div>
           </div>
-          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
-            <div id="cd-minutes" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
-            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Minutes</div>
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-xl sm:rounded-2xl px-1.5 py-3.5 sm:p-6 shadow-inner flex flex-col items-center justify-center min-w-0">
+            <div id="cd-minutes" class="font-serif text-3xl sm:text-5xl font-bold text-softred leading-none">00</div>
+            <div class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.22em] text-paper/75 mt-1.5 sm:mt-2">Minutes</div>
           </div>
-          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
-            <div id="cd-seconds" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
-            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Seconds</div>
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-xl sm:rounded-2xl px-1.5 py-3.5 sm:p-6 shadow-inner flex flex-col items-center justify-center min-w-0">
+            <div id="cd-seconds" class="font-serif text-3xl sm:text-5xl font-bold text-softred leading-none">00</div>
+            <div class="text-[9px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.22em] text-paper/75 mt-1.5 sm:mt-2">Seconds</div>
           </div>
         </div>
       </div>
@@ -1232,7 +1325,7 @@
          6. WEDDING TIMETABLE / EVENTS SECTION
          Displays Mehendi, Sangeet, Haldi, The Wedding, and Reception cards
          ----------------------------------------------------------------------- -->
-    <section id="events-section" class="py-20 sm:py-28 px-4 sm:px-6 dot-paper relative">
+    <section id="events-section" class="py-20 sm:py-28 px-3 sm:px-6 dot-paper relative">
       <div class="max-w-5xl mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-14 reveal">
           <p class="text-xs uppercase tracking-[0.3em] text-deepred font-semibold">The Wedding Timetable</p>
@@ -1244,7 +1337,7 @@
           </p>
         </div>
 
-        <div id="events-list" class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+        <div id="events-list" class="grid grid-cols-2 gap-3 sm:gap-8">
           <!-- Populated dynamically with framed Event Cards from WEDDING_CONFIG.events -->
         </div>
       </div>
@@ -1253,9 +1346,9 @@
     <!-- -----------------------------------------------------------------------
          7. YEARBOOK SCRAPBOOK GALLERY (Polaroid Memory Board)
          ----------------------------------------------------------------------- -->
-    <section id="gallery-section" class="py-20 sm:py-28 px-4 sm:px-6 royal-bg text-paper relative overflow-hidden">
+    <section id="gallery-section" class="py-20 sm:py-28 px-2.5 sm:px-6 royal-bg text-paper relative overflow-hidden">
       <div class="max-w-5xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14 reveal">
           <p class="text-xs uppercase tracking-[0.3em] text-softred font-semibold">Yearbook Memories</p>
           <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-paper mt-2">
             Little Moments, Big Forever
@@ -1265,7 +1358,7 @@
           </p>
         </div>
 
-        <div id="scrapbook-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div id="scrapbook-grid" class="grid grid-cols-3 gap-2.5 sm:gap-5 lg:gap-8">
           <!-- Populated dynamically with Polaroid cards -->
         </div>
       </div>
@@ -1347,8 +1440,9 @@
       },
       weddingDateISO: "2027-01-26T10:00:00+05:30",
       weddingDateDisplay: "Tuesday, January 26, 2027",
-      venueDisplay: "at Royal Bengal Room, City Centre 1, Kolkata",
-      heroBackgroundImageUrl: "", // Optional: drop a real background photo (e.g. "./hero-bg.jpg") in your GitHub repo to override the built-in golden-hour painting
+      venueDisplay: "Royal Bengal Room, City Centre 1, Kolkata",
+      venueMapUrl: "https://maps.app.goo.gl/C5udkEbpX28XiVTr8",
+      heroBackgroundImageUrl: "School Background.jpeg", // Uses School Background.jpeg from your GitHub repo as the hero background
       story: [
         {
           chapter: "Period 01",
@@ -1528,7 +1622,7 @@
         case "mehendi":
           // Delicate lotus / henna motif
           return `
-            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg viewBox="0 0 48 48" class="w-6 h-6 sm:w-10 sm:h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M24 10C20 17 19 25 24 33C29 25 28 17 24 10Z" fill="#F49CA0" stroke="#162E63" stroke-width="1.8" stroke-linejoin="round"/>
               <path d="M24 33C17 31 12 24 12 16C18 18 22 24 24 33Z" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
               <path d="M24 33C31 31 36 24 36 16C30 18 26 24 24 33Z" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
@@ -1538,7 +1632,7 @@
         case "sangeet":
           // Traditional celebratory dholak drum (matching reference emblem style)
           return `
-            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg viewBox="0 0 48 48" class="w-6 h-6 sm:w-10 sm:h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="11" y="16" width="26" height="16" rx="6" fill="#F49CA0" stroke="#162E63" stroke-width="1.8"/>
               <ellipse cx="14" cy="24" rx="4" ry="8" fill="#FFFDF9" stroke="#162E63" stroke-width="1.8"/>
               <ellipse cx="34" cy="24" rx="4" ry="8" fill="#FFFDF9" stroke="#162E63" stroke-width="1.8"/>
@@ -1549,7 +1643,7 @@
         case "haldi":
           // Traditional turmeric katori bowl with mango leaves on top (matching Haldi reference)
           return `
-            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg viewBox="0 0 48 48" class="w-6 h-6 sm:w-10 sm:h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M24 19C20 14 17 14 14 16C17 18 20 19 24 19Z" fill="#5D8C4A" stroke="#162E63" stroke-width="1.4" stroke-linejoin="round"/>
               <path d="M24 19C28 14 31 14 34 16C31 18 28 19 24 19Z" fill="#5D8C4A" stroke="#162E63" stroke-width="1.4" stroke-linejoin="round"/>
               <path d="M16 22C18 16 30 16 32 22Z" fill="#F3C14B" stroke="#162E63" stroke-width="1.6" stroke-linejoin="round"/>
@@ -1561,7 +1655,7 @@
         case "reception":
           // Celebratory clinking toast flutes with starlight sparkles for the evening reception
           return `
-            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg viewBox="0 0 48 48" class="w-6 h-6 sm:w-10 sm:h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M13 15L19 13L21 22C21.6 24.5 20.2 26.8 18 27.3C15.8 27.8 13.7 26.3 13.1 23.8L13 15Z" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
               <line x1="18.2" y1="27.3" x2="20" y2="35" stroke="#162E63" stroke-width="1.7" stroke-linecap="round"/>
               <line x1="16" y1="36" x2="23.5" y2="34.2" stroke="#162E63" stroke-width="1.8" stroke-linecap="round"/>
@@ -1575,7 +1669,7 @@
         default:
           // Sacred wedding kalash / interlocking vows rings
           return `
-            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg viewBox="0 0 48 48" class="w-6 h-6 sm:w-10 sm:h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
               <circle cx="19" cy="27" r="9" stroke="#E56B6F" stroke-width="2.6"/>
               <circle cx="29" cy="27" r="9" stroke="#162E63" stroke-width="2.6"/>
               <polygon points="29,11 33,15 29,19 25,15" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
@@ -1676,21 +1770,37 @@
       document.querySelectorAll(".wedding-venue-full").forEach((el) => {
         el.textContent = WEDDING_CONFIG.venueDisplay;
       });
+      document.querySelectorAll(".wedding-venue-link").forEach((el) => {
+        el.textContent = WEDDING_CONFIG.venueDisplay;
+        if (WEDDING_CONFIG.venueMapUrl) {
+          el.setAttribute("href", WEDDING_CONFIG.venueMapUrl);
+        }
+      });
 
       // Optional custom high-res background image override for Hero
       if (WEDDING_CONFIG.heroBackgroundImageUrl) {
         const customBg = document.getElementById("hero-custom-bg");
+        const skyLayer = document.getElementById("hero-sky-layer");
+        const bgScrim = document.getElementById("hero-bg-scrim");
         const bgCanvas = document.getElementById("hero-bg-canvas");
         if (customBg) {
-          customBg.src = resolveImageUrl(WEDDING_CONFIG.heroBackgroundImageUrl);
-          customBg.classList.remove("hidden");
-          customBg.onload = () => {
+          const showCustomHeroBg = () => {
+            customBg.classList.remove("hidden");
+            if (skyLayer) skyLayer.classList.remove("hidden");
+            if (bgScrim) bgScrim.classList.remove("hidden");
             if (bgCanvas) bgCanvas.classList.add("hidden");
           };
+          customBg.onload = showCustomHeroBg;
           customBg.onerror = () => {
             customBg.classList.add("hidden");
+            if (skyLayer) skyLayer.classList.add("hidden");
+            if (bgScrim) bgScrim.classList.add("hidden");
             if (bgCanvas) bgCanvas.classList.remove("hidden");
           };
+          customBg.src = resolveImageUrl(WEDDING_CONFIG.heroBackgroundImageUrl);
+          if (customBg.complete && customBg.naturalWidth > 0) {
+            showCustomHeroBg();
+          }
         }
       }
 
@@ -1822,32 +1932,32 @@
               const isCenteredLast =
                 WEDDING_CONFIG.events.length % 2 === 1 && idx === WEDDING_CONFIG.events.length - 1;
               return `
-            <article class="reveal relative bg-[#FFFDF9]/95 rounded-2xl px-6 py-9 sm:px-8 sm:py-10 border border-royal/20 shadow-[0_12px_34px_rgba(22,46,99,0.06)] flex flex-col items-center text-center hover:border-lightred/60 transition-all duration-300 ${isCenteredLast ? "sm:col-span-2 sm:w-[calc(50%-1rem)] sm:mx-auto" : ""}">
+            <article class="reveal relative min-w-0 bg-[#FFFDF9]/95 rounded-xl sm:rounded-2xl px-2.5 py-5 sm:px-8 sm:py-10 border border-royal/20 shadow-[0_12px_34px_rgba(22,46,99,0.06)] flex flex-col items-center text-center hover:border-lightred/60 transition-all duration-300 ${isCenteredLast ? "col-span-2 w-[calc(50%-0.375rem)] sm:w-[calc(50%-1rem)] mx-auto" : ""}">
               <!-- Delicate Corner Bracket Accents (Matching Reference Card Style) -->
-              <span class="pointer-events-none absolute top-3.5 left-3.5 w-4 h-4 border-t border-l border-lightred/55 rounded-tl-[2px]"></span>
-              <span class="pointer-events-none absolute top-3.5 right-3.5 w-4 h-4 border-t border-r border-lightred/55 rounded-tr-[2px]"></span>
-              <span class="pointer-events-none absolute bottom-3.5 left-3.5 w-4 h-4 border-b border-l border-lightred/55 rounded-bl-[2px]"></span>
-              <span class="pointer-events-none absolute bottom-3.5 right-3.5 w-4 h-4 border-b border-r border-lightred/55 rounded-br-[2px]"></span>
+              <span class="pointer-events-none absolute top-2 left-2 sm:top-3.5 sm:left-3.5 w-2.5 h-2.5 sm:w-4 sm:h-4 border-t border-l border-lightred/55 rounded-tl-[2px]"></span>
+              <span class="pointer-events-none absolute top-2 right-2 sm:top-3.5 sm:right-3.5 w-2.5 h-2.5 sm:w-4 sm:h-4 border-t border-r border-lightred/55 rounded-tr-[2px]"></span>
+              <span class="pointer-events-none absolute bottom-2 left-2 sm:bottom-3.5 sm:left-3.5 w-2.5 h-2.5 sm:w-4 sm:h-4 border-b border-l border-lightred/55 rounded-bl-[2px]"></span>
+              <span class="pointer-events-none absolute bottom-2 right-2 sm:bottom-3.5 sm:right-3.5 w-2.5 h-2.5 sm:w-4 sm:h-4 border-b border-r border-lightred/55 rounded-br-[2px]"></span>
 
               <!-- Circular Double-Ring Event Emblem -->
-              <div class="w-20 h-20 rounded-full p-1.5 bg-white border border-lightred/45 shadow-[0_6px_18px_rgba(22,46,99,0.09)] flex items-center justify-center">
+              <div class="w-12 h-12 sm:w-20 sm:h-20 rounded-full p-1 sm:p-1.5 bg-white border border-lightred/45 shadow-[0_6px_18px_rgba(22,46,99,0.09)] flex items-center justify-center shrink-0">
                 <div class="w-full h-full rounded-full bg-gradient-to-b from-white to-blush/85 border border-royal/12 flex items-center justify-center">
                   ${getEventIconSVG(ev.icon)}
                 </div>
               </div>
 
               <!-- Event Name in Flowing Script -->
-              <h3 class="font-script text-4xl sm:text-[2.6rem] text-royal font-semibold mt-5 leading-tight">
+              <h3 class="font-script text-[1.65rem] sm:text-[2.6rem] text-royal font-semibold mt-3 sm:mt-5 leading-tight">
                 ${escapeHtml(ev.title)}
               </h3>
 
               <!-- Date -->
-              <p class="text-xs sm:text-[13px] uppercase tracking-[0.26em] text-slateink font-semibold mt-4">
+              <p class="text-[9px] sm:text-[13px] uppercase tracking-[0.12em] sm:tracking-[0.26em] text-slateink font-semibold mt-2 sm:mt-4">
                 ${escapeHtml(ev.dateShort)}
               </p>
 
               <!-- Time -->
-              <p class="font-serif text-2xl sm:text-[1.85rem] font-bold text-deepred tracking-wider mt-1.5">
+              <p class="font-serif text-lg sm:text-[1.85rem] font-bold text-deepred tracking-wide sm:tracking-wider mt-1 sm:mt-1.5">
                 ${escapeHtml(ev.time)}
               </p>
 
@@ -1856,21 +1966,21 @@
                 href="${escapeHtml(ev.mapUrl)}"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="group/loc inline-flex flex-col items-center mt-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-lightred rounded-lg px-2 py-0.5"
+                class="group/loc inline-flex flex-col items-center mt-2 sm:mt-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-lightred rounded-lg px-0.5 sm:px-2 py-0.5"
               >
-                <span class="font-serif text-xl sm:text-2xl text-royal border-b border-lightred/75 pb-0.5 group-hover/loc:text-deepred group-hover/loc:border-deepred transition-colors">
+                <span class="font-serif text-[13px] sm:text-2xl leading-snug text-royal border-b border-lightred/75 pb-0.5 group-hover/loc:text-deepred group-hover/loc:border-deepred transition-colors">
                   ${escapeHtml(ev.venue)}
                 </span>
-                <span class="text-xs tracking-[0.14em] text-slateink/85 mt-1.5 group-hover/loc:text-royal transition-colors">
+                <span class="text-[10px] sm:text-xs tracking-[0.06em] sm:tracking-[0.14em] text-slateink/85 mt-1 sm:mt-1.5 group-hover/loc:text-royal transition-colors">
                   Click for location
                 </span>
               </a>
 
               <!-- Attire -->
-              <div class="w-full max-w-[260px] mt-5 pt-3.5 border-t border-royal/10">
-                <p class="text-xs sm:text-[13px] text-slateink leading-snug">
-                  <span class="uppercase tracking-[0.18em] text-deepred font-semibold">Attire:</span>
-                  <span class="text-royal font-medium ml-1">${escapeHtml(ev.dressCode)}</span>
+              <div class="w-full max-w-[260px] mt-3 sm:mt-5 pt-2.5 sm:pt-3.5 border-t border-royal/10">
+                <p class="text-[10px] sm:text-[13px] text-slateink leading-snug">
+                  <span class="uppercase tracking-[0.1em] sm:tracking-[0.18em] text-deepred font-semibold">Attire:</span>
+                  <span class="text-royal font-medium ml-0.5 sm:ml-1">${escapeHtml(ev.dressCode)}</span>
                 </p>
               </div>
             </article>
@@ -1894,15 +2004,15 @@
               <button
                 type="button"
                 data-scrapbook-index="${idx}"
-                class="reveal scrapbook-card group relative bg-paper text-left p-3.5 pb-5 rounded-md shadow-[0_18px_40px_rgba(4,10,26,0.38)] transform ${tilts[idx % tilts.length]} hover:rotate-0 hover:scale-[1.03] transition-all duration-300 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-softred"
+                class="reveal scrapbook-card group relative min-w-0 bg-paper text-left p-1.5 pb-2.5 sm:p-3 sm:pb-4 lg:p-3.5 lg:pb-5 rounded sm:rounded-md shadow-[0_12px_24px_rgba(4,10,26,0.34)] sm:shadow-[0_18px_40px_rgba(4,10,26,0.38)] transform ${tilts[idx % tilts.length]} hover:rotate-0 hover:scale-[1.03] transition-all duration-300 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-softred"
               >
-                <span class="washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 w-16 h-5 rounded-sm -rotate-2 pointer-events-none"></span>
+                <span class="washi-tape absolute -top-1.5 sm:-top-2 lg:-top-2.5 left-1/2 -translate-x-1/2 w-8 h-2.5 sm:w-14 sm:h-4 lg:w-16 lg:h-5 rounded-sm -rotate-2 pointer-events-none"></span>
                 <div class="w-full aspect-[4/3] rounded-sm overflow-hidden bg-blush">
                   ${mediaHtml}
                 </div>
-                <div class="mt-3 text-center px-1">
-                  <p class="text-[11px] uppercase tracking-[0.25em] text-deepred font-semibold">${escapeHtml(item.year)}</p>
-                  <p class="font-hand text-2xl text-royal mt-0.5 leading-snug">${escapeHtml(item.caption)}</p>
+                <div class="mt-1.5 sm:mt-2.5 lg:mt-3 text-center px-0.5 sm:px-1">
+                  <p class="text-[8px] sm:text-[10px] lg:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.22em] lg:tracking-[0.25em] text-deepred font-semibold">${escapeHtml(item.year)}</p>
+                  <p class="font-hand text-xs sm:text-lg lg:text-2xl text-royal mt-0.5 leading-tight sm:leading-snug">${escapeHtml(item.caption)}</p>
                 </div>
               </button>
             `;
