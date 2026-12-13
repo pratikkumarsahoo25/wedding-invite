@@ -1377,8 +1377,12 @@
           We await your gracious presence and your warmest blessings
         </p>
 
+        <p class="font-serif text-2xl sm:text-3xl italic text-paper/95">
+         -- From Sahoo & Patra family
+        </p>
+
         <p class="font-hand text-3xl text-softred">
-          #SchoolmatesToSoulmates &middot; <span class="groom-first">Pratik</span> &amp; <span class="bride-first">Anwesha</span>
+          #SchoolmatesToSoulmates
         </p>
 
         <p class="text-sm tracking-[0.3em] uppercase text-softred/85 pt-2">
@@ -1419,7 +1423,7 @@
        ========================================================================= */
     const WEDDING_CONFIG = {
       imageBaseUrl: "https://pratikkumarsahoo25.github.io/wedding-invite/",
-      musicUrl: "perfect.mp3", // Upload "perfect.mp3" (exact filename) to your GitHub repo's main folder
+      musicUrl: "Ed Sheeran - Perfect.mp3", // Upload "perfect.mp3" (exact filename) to your GitHub repo's main folder
       groom: {
         firstName: "Pratik",
         fullName: "Pratik Sahoo",
@@ -1467,7 +1471,7 @@
         },
         {
           chapter: "Period 04",
-          year: "2027 \u2022 The Wedding",
+          year: "2027 \u2022 The Best Chapter Yet",
           title: "And So, Forever Begins",
           icon: "rings",
           text: "Twelve years of memories, countless milestones and a promise made for forever — now celebrated with the people who have been part of their journey."
@@ -1526,42 +1530,48 @@
           caption: "Our School-Day Story",
           note: "From class 11-B and after-school hangouts to growing up hand in hand.",
           illustrationType: "desk",
-          photoUrl: "School.jpg"
+          photoUrl: "School.jpg",
+          objectPosition: "center 25%"
         },
         {
           year: "2018",
           caption: "Our Culinary Adventures",
           note: "Exploring different cuisines, sharing every plate, and savouring our favourite flavours together.",
           illustrationType: "notes",
-          photoUrl: "Slyfox.JPG"
+          photoUrl: "Slyfox.JPG",
+          objectPosition: "center 12%"
         },
         {
           year: "2022",
           caption: "Wanderlust for Two",
           note: "Collecting passport stamps, sunny smiles, and unforgettable adventures side by side.",
           illustrationType: "farewell",
-          photoUrl: "Thailand.jpg"
+          photoUrl: "Thailand.jpg",
+          objectPosition: "center 25%"
         },
         {
           year: "2024",
           caption: "She Said Yes!",
           note: "One sparkling ring, a beaming smile, and the night forever became official.",
           illustrationType: "coffee",
-          photoUrl: "Proposal.jpeg"
+          photoUrl: "Proposal.jpeg",
+          objectPosition: "center 0%"
         },
         {
           year: "2026",
           caption: "Two Families, One Heart",
           note: "Where two wonderful worlds came together to celebrate and bless our union.",
           illustrationType: "proposal",
-          photoUrl: "Engagement Family.JPG"
+          photoUrl: "Engagement Family.jpg",
+          objectPosition: "center 25%"
         },
         {
           year: "2027",
           caption: "Forever Starts Jan 26",
           note: "Caught in that quiet look knowing the very best chapters are still ahead.",
           illustrationType: "forever",
-          photoUrl: "Engagement.JPG"
+          photoUrl: "Engagement.jpg",
+          objectPosition: "center 55%"
         }
       ]
     };
@@ -1997,8 +2007,9 @@
         scrapbookGrid.innerHTML = WEDDING_CONFIG.scrapbook
           .map((item, idx) => {
             const photoSrc = resolveImageUrl(item.photoUrl);
+            const photoPos = item.objectPosition || "center 25%";
             const mediaHtml = photoSrc
-              ? `<img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(item.caption)}" loading="lazy" class="w-full h-full object-cover object-[center_25%]" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
+              ? `<img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(item.caption)}" loading="lazy" style="object-position: ${escapeHtml(photoPos)};" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
               : getScrapbookSVG(item.illustrationType);
             return `
               <button
