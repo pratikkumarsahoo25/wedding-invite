@@ -143,16 +143,25 @@
        ========================================================================= */
     #cover-overlay {
       background: radial-gradient(circle at 50% 42%, #1C356E 0%, #102046 58%, #09132B 100%);
-      transition: opacity 0.85s ease, transform 0.95s cubic-bezier(0.77, 0, 0.175, 1);
+      transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+      will-change: opacity;
     }
     #cover-overlay.opened {
       opacity: 0;
-      transform: scale(1.04);
+      pointer-events: none;
+    }
+
+    .cover-fade-text {
+      transition: opacity 0.3s ease, transform 0.35s ease;
+    }
+    #cover-overlay.cover-opening .cover-fade-text {
+      opacity: 0;
+      transform: translateY(6px);
       pointer-events: none;
     }
 
     .envelope-stage {
-      perspective: 1200px;
+      perspective: 1400px;
     }
 
     .envelope-wrapper {
@@ -160,9 +169,11 @@
       width: min(88vw, 430px);
       aspect-ratio: 1.54 / 1;
       cursor: pointer;
-      transition: transform 0.35s ease;
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
     }
-    .envelope-wrapper:hover {
+    .envelope-wrapper:not(.opening):hover {
       transform: translateY(-4px) scale(1.015);
     }
 
@@ -177,6 +188,7 @@
         0 30px 75px rgba(4, 10, 26, 0.65),
         inset 0 1px 2px rgba(255, 255, 255, 0.85),
         inset 0 -2px 6px rgba(130, 106, 68, 0.18);
+      transform-style: preserve-3d;
       overflow: visible;
     }
 
@@ -196,7 +208,11 @@
       justify-content: center;
       padding: 0 14px;
       z-index: 2;
-      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      transition:
+        transform 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.24s,
+        box-shadow 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.24s,
+        z-index 0s linear 0.36s;
+      will-change: transform;
     }
 
     /* Left & right folded side flaps */
@@ -239,11 +255,14 @@
       border-radius: 14px;
       clip-path: polygon(0 0, 100% 0, 50% 56%);
       background: linear-gradient(180deg, #F6ECD6 0%, #EDE0C2 75%, #E3D3B0 100%);
-      filter: drop-shadow(0 6px 10px rgba(22, 46, 99, 0.16));
       transform-origin: top center;
-      transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+      transition:
+        transform 0.56s cubic-bezier(0.22, 1, 0.36, 1) 0.08s,
+        opacity 0.36s ease 0.24s,
+        z-index 0s linear 0.28s;
       z-index: 5;
       pointer-events: none;
+      will-change: transform, opacity;
     }
 
     /* Center stitched light-red wax seal */
@@ -264,7 +283,8 @@
       align-items: center;
       justify-content: center;
       z-index: 6;
-      transition: transform 0.45s ease, opacity 0.35s ease;
+      transition: transform 0.26s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.22s ease;
+      will-change: transform, opacity;
     }
 
     .envelope-seal-stitch {
@@ -277,16 +297,25 @@
       justify-content: center;
     }
 
-    /* Opening animation state when tapped */
+    /* Clean staggered opening sequence when tapped */
+    .envelope-wrapper.opening {
+      transform: translateY(16px);
+      transition-delay: 0.28s;
+      cursor: default;
+    }
     .envelope-wrapper.opening .envelope-seal {
-      transform: translate(-50%, -50%) scale(0.75);
+      transform: translate(-50%, -50%) scale(0.8);
       opacity: 0;
     }
     .envelope-wrapper.opening .envelope-flap-top {
-      transform: rotateX(170deg);
+      transform: rotateX(180deg);
+      opacity: 0.15;
+      z-index: 1;
     }
     .envelope-wrapper.opening .envelope-card {
-      transform: translateY(-28%);
+      transform: translateY(-64%) scale(1.03);
+      box-shadow: 0 22px 44px rgba(10, 22, 50, 0.34);
+      z-index: 7;
     }
 
     /* Subtle pulse on TAP TO OPEN */
@@ -448,7 +477,7 @@
        ========================================================================= -->
   <div id="cover-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-5 py-8">
     <!-- Subtle personalized greeting above the envelope -->
-    <div class="mb-7 text-center">
+    <div class="cover-fade-text mb-7 text-center">
       <p class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-softred/85 font-medium">
         A Special Invitation
       </p>
@@ -497,7 +526,7 @@
     <button
       id="tap-to-open-text"
       type="button"
-      class="mt-10 text-xs sm:text-sm uppercase tracking-[0.38em] text-[#E9D7B7] hover:text-white transition-colors tap-pulse cursor-pointer focus:outline-none"
+      class="cover-fade-text mt-10 text-xs sm:text-sm uppercase tracking-[0.38em] text-[#E9D7B7] hover:text-white transition-colors tap-pulse cursor-pointer focus:outline-none"
     >
       TAP TO OPEN
     </button>
@@ -681,12 +710,13 @@
             at
             <a
               id="hero-venue-link"
-              href="https://maps.app.goo.gl/C5udkEbpX28XiVTr8"
+              href="https://maps.app.goo.gl/TLKd9BcyV9fvNuEQ8"
               target="_blank"
               rel="noopener noreferrer"
-              class="wedding-venue-link no-underline text-inherit hover:opacity-80 transition-opacity"
+              aria-label="Open Royal Bengal Room, City Centre 1, Kolkata location"
+              class="no-underline text-inherit hover:opacity-80 transition-opacity"
             >
-              Royal Bengal Room, City Centre 1, Kolkata
+              <span class="wedding-venue-full">Royal Bengal Room, City Centre 1, Kolkata</span><svg class="inline-block w-4 h-4 sm:w-[18px] sm:h-[18px] text-deepred ml-1 -mt-0.5 align-middle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2.2" fill="currentColor"/></svg>
             </a>
           </p>
         </div>
@@ -946,9 +976,6 @@
             <p class="font-hand text-2xl text-deepred" id="groom-superlative">
               &ldquo;Most Likely to Forget His Homework (and Borrow Her Pen)&rdquo;
             </p>
-            <p id="groom-bio" class="text-sm text-slateink mt-3 leading-relaxed">
-              Backbench cricket captain of Room 11-B who spent more time passing folded paper notes across row three than copying trigonometry off the blackboard.
-            </p>
           </article>
 
           <!-- Bride Bio Card -->
@@ -969,9 +996,6 @@
 
             <p class="font-hand text-2xl text-deepred" id="bride-superlative">
               &ldquo;Class Monitor Who Secretly Kept Every Single Note&rdquo;
-            </p>
-            <p id="bride-bio" class="text-sm text-slateink mt-3 leading-relaxed">
-              Neat-handwriting champion with color-coded pens who always pretended to be annoyed when he asked for notes—yet always kept an extra blue pen ready.
             </p>
           </article>
         </div>
@@ -1378,7 +1402,7 @@
         </p>
 
         <p class="font-serif text-2xl sm:text-3xl italic text-paper/95">
-         -- From Sahoo & Patra family
+          From Sahoo & Patra family
         </p>
 
         <p class="font-hand text-3xl text-softred">
@@ -1423,7 +1447,7 @@
        ========================================================================= */
     const WEDDING_CONFIG = {
       imageBaseUrl: "https://pratikkumarsahoo25.github.io/wedding-invite/",
-      musicUrl: "Ed Sheeran - Perfect.mp3", // Upload "perfect.mp3" (exact filename) to your GitHub repo's main folder
+      musicUrl: "perfect.mp3", // Upload "perfect.mp3" (exact filename) to your GitHub repo's main folder
       groom: {
         firstName: "Pratik",
         fullName: "Pratik Sahoo",
@@ -1445,7 +1469,7 @@
       weddingDateISO: "2027-01-26T10:00:00+05:30",
       weddingDateDisplay: "Tuesday, January 26, 2027",
       venueDisplay: "Royal Bengal Room, City Centre 1, Kolkata",
-      venueMapUrl: "https://maps.app.goo.gl/C5udkEbpX28XiVTr8",
+      venueMapUrl: "https://maps.app.goo.gl/TLKd9BcyV9fvNuEQ8",
       heroBackgroundImageUrl: "School Background.jpeg", // Uses School Background.jpeg from your GitHub repo as the hero background
       story: [
         {
@@ -1562,7 +1586,7 @@
           caption: "Two Families, One Heart",
           note: "Where two wonderful worlds came together to celebrate and bless our union.",
           illustrationType: "proposal",
-          photoUrl: "Engagement Family.jpg",
+          photoUrl: "Engagement Family-2.JPG",
           objectPosition: "center 25%"
         },
         {
@@ -1570,7 +1594,7 @@
           caption: "Forever Starts Jan 26",
           note: "Caught in that quiet look knowing the very best chapters are still ahead.",
           illustrationType: "forever",
-          photoUrl: "Engagement.jpg",
+          photoUrl: "Engagement-2.JPG",
           objectPosition: "center 55%"
         }
       ]
@@ -1780,12 +1804,10 @@
       document.querySelectorAll(".wedding-venue-full").forEach((el) => {
         el.textContent = WEDDING_CONFIG.venueDisplay;
       });
-      document.querySelectorAll(".wedding-venue-link").forEach((el) => {
-        el.textContent = WEDDING_CONFIG.venueDisplay;
-        if (WEDDING_CONFIG.venueMapUrl) {
-          el.setAttribute("href", WEDDING_CONFIG.venueMapUrl);
-        }
-      });
+      const heroVenueLink = document.getElementById("hero-venue-link");
+      if (heroVenueLink && WEDDING_CONFIG.venueMapUrl) {
+        heroVenueLink.setAttribute("href", WEDDING_CONFIG.venueMapUrl);
+      }
 
       // Optional custom high-res background image override for Hero
       if (WEDDING_CONFIG.heroBackgroundImageUrl) {
@@ -3474,14 +3496,7 @@
 
       // Preload custom background song so playback begins immediately on envelope tap
       const bgAudio = document.getElementById("bg-audio");
-      if (bgAudio && WEDDING_CONFIG.musicUrl) {
-        bgAudio.addEventListener("error", () => {
-          customAudioFailed = true;
-        });
-        bgAudio.src = resolveImageUrl(WEDDING_CONFIG.musicUrl);
-      }
-
-      // Envelope Cover Open Sequence (flap opens -> card slides up -> overlay fades)
+      // Envelope Cover Open Sequence (seal fades -> flap unfolds -> card glides up -> overlay dissolves)
       const openInviteBtn = document.getElementById("open-invite-btn");
       const tapToOpenText = document.getElementById("tap-to-open-text");
       const coverOverlay = document.getElementById("cover-overlay");
@@ -3490,13 +3505,20 @@
       function triggerEnvelopeOpen() {
         if (isOpening || !coverOverlay || !openInviteBtn) return;
         isOpening = true;
+        coverOverlay.classList.add("cover-opening");
         openInviteBtn.classList.add("opening");
         startMusic();
 
+        // Fade out the cover once the invitation card glides smoothly forward and upward
         setTimeout(() => {
           coverOverlay.classList.add("opened");
           launchCelebrationBurst(75);
-        }, 580);
+        }, 860);
+
+        // Remove overlay from layout after fade-out completes
+        setTimeout(() => {
+          coverOverlay.style.display = "none";
+        }, 1580);
       }
 
       openInviteBtn?.addEventListener("click", triggerEnvelopeOpen);
