@@ -9,6 +9,7 @@
   <!-- Open Graph tags for rich WhatsApp / Social link previews when hosted on GitHub Pages -->
   <meta property="og:title" content="Pratik & Anwesha — Apeejay Class of 2016 to Soulmates" />
   <meta property="og:description" content="You are specially invited to celebrate the wedding of Pratik Sahoo & Anwesha Patra on 25th & 26th January 2027." />
+  <meta property="og:image" content="https://pratikkumarsahoo25.github.io/wedding-invite/Engagement.JPG" />
   <meta property="og:type" content="website" />
 
   <!-- Tailwind CSS CDN -->
@@ -80,13 +81,26 @@
 
     /* Vintage ruled notebook paper texture for the Story section */
     .notebook-paper {
-      background-color: #FFFDF9;
+      background-color: rgba(255, 253, 249, 0.86);
       background-image: repeating-linear-gradient(
         to bottom,
         transparent 0px,
         transparent 31px,
         rgba(22, 46, 99, 0.08) 32px
       );
+    }
+
+    /* Subtle scattered memory doodles in the Story section */
+    .story-doodle {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+      opacity: 0.22;
+    }
+    @media (min-width: 1024px) {
+      .story-doodle {
+        opacity: 0.28;
+      }
     }
 
     /* Crisp vertical solid timeline connector between story milestones */
@@ -877,8 +891,199 @@
          5. STORY TIMELINE ("HOW SCHOOL KIDS TURNED TO SOULMATES")
          Styled like a ruled school notebook with light-red margin line
          ----------------------------------------------------------------------- -->
-    <section id="story-section" class="py-20 sm:py-28 px-4 sm:px-6 bg-blush/65 border-y border-lightred/20">
-      <div class="max-w-4xl mx-auto">
+    <section id="story-section" class="relative overflow-hidden py-20 sm:py-28 px-4 sm:px-6 bg-blush/65 border-y border-lightred/20">
+      <!-- Subtle Scattered Memory Icons Across the Story Section -->
+      <div class="pointer-events-none absolute inset-0 overflow-hidden z-0" aria-hidden="true">
+
+        <!-- 12. Aircraft (Top-Left) -->
+        <div class="story-doodle top-[4%] left-[4%] sm:left-[7%] w-16 sm:w-20 -rotate-6">
+          <svg viewBox="0 0 92 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <path d="M6 54 Q26 48 40 36" stroke="#C44B50" stroke-width="1.6" stroke-dasharray="3.5 3.5" stroke-linecap="round"/>
+            <path d="M44 33 L78 14 C81 12.5 84 14.5 82 17.5 L63 35 L66 50 L60 53 L53 40 L43 45 L44 52 L39 54 L36 44 L27 40 L31 36 L39 38 L47 32 L33 22 L38 18 L55 26 Z" stroke="#162E63" stroke-width="1.8" stroke-linejoin="round" fill="rgba(22,46,99,0.06)"/>
+          </svg>
+        </div>
+
+        <!-- 2. Umbrella (Top-Right) -->
+        <div class="story-doodle top-[4.5%] right-[4%] sm:right-[7%] w-14 sm:w-20 rotate-12">
+          <svg viewBox="0 0 76 78" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Little Raindrops -->
+            <path d="M22 10 Q20 14 22 16 Q24 14 22 10Z" fill="#C44B50"/>
+            <path d="M54 8 Q52 12 54 14 Q56 12 54 8Z" fill="#C44B50"/>
+            <path d="M64 19 Q62 23 64 25 Q66 23 64 19Z" fill="#C44B50"/>
+            <!-- Umbrella Canopy -->
+            <path d="M12 42 C12 24 24 15 38 15 C52 15 64 24 64 42 C59 38 53 38 49 42 C44 38 38 38 38 42 C38 38 32 38 27 42 C23 38 17 38 12 42 Z" stroke="#162E63" stroke-width="1.9" stroke-linejoin="round" fill="rgba(229,107,111,0.1)"/>
+            <path d="M38 11 V15" stroke="#162E63" stroke-width="1.9" stroke-linecap="round"/>
+            <path d="M38 15 C31 23 28 32 27 42" stroke="#162E63" stroke-width="1.3" opacity="0.7"/>
+            <path d="M38 15 C45 23 48 32 49 42" stroke="#162E63" stroke-width="1.3" opacity="0.7"/>
+            <!-- Handle -->
+            <path d="M38 42 V63 C38 68 32 70 29 66 C28 64.5 28 62.5 29 61" stroke="#162E63" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <!-- 1. Bus with number DN-08 (Upper-Left) -->
+        <div class="story-doodle top-[19%] left-[2%] lg:left-[4%] w-24 sm:w-28 rotate-6">
+          <svg viewBox="0 0 116 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Route Board Top -->
+            <rect x="33" y="6" width="46" height="14" rx="4" stroke="#C44B50" stroke-width="1.6" fill="rgba(229,107,111,0.12)"/>
+            <text x="56" y="16.5" text-anchor="middle" fill="#162E63" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.6">DN-08</text>
+            <!-- Bus Body -->
+            <rect x="10" y="20" width="96" height="34" rx="7" stroke="#162E63" stroke-width="1.9" fill="rgba(22,46,99,0.05)"/>
+            <!-- Windows -->
+            <rect x="17" y="26" width="16" height="12" rx="2" stroke="#162E63" stroke-width="1.4"/>
+            <rect x="37" y="26" width="16" height="12" rx="2" stroke="#162E63" stroke-width="1.4"/>
+            <rect x="57" y="26" width="16" height="12" rx="2" stroke="#162E63" stroke-width="1.4"/>
+            <path d="M78 26 H95 C98 26 100 28 100 31 V38 H78 Z" stroke="#162E63" stroke-width="1.4"/>
+            <!-- Stripe & Headlight -->
+            <line x1="10" y1="43" x2="106" y2="43" stroke="#C44B50" stroke-width="1.4"/>
+            <circle cx="101" cy="48" r="2" fill="#C44B50"/>
+            <!-- Wheels -->
+            <circle cx="30" cy="55" r="7" fill="#FDFBF8" stroke="#162E63" stroke-width="1.9"/>
+            <circle cx="30" cy="55" r="2.2" fill="#162E63"/>
+            <circle cx="84" cy="55" r="7" fill="#FDFBF8" stroke="#162E63" stroke-width="1.9"/>
+            <circle cx="84" cy="55" r="2.2" fill="#162E63"/>
+            <!-- Road -->
+            <line x1="6" y1="63" x2="110" y2="63" stroke="#162E63" stroke-width="1.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <!-- 5. The Number "16" (Upper-Right) -->
+        <div class="story-doodle top-[20%] right-[2.5%] lg:right-[5%] w-16 sm:w-20 -rotate-6">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <circle cx="40" cy="40" r="29" stroke="#C44B50" stroke-width="1.5" stroke-dasharray="4 3.5"/>
+            <circle cx="40" cy="40" r="24" stroke="#162E63" stroke-width="1.1" opacity="0.55"/>
+            <text x="40" y="50" text-anchor="middle" fill="#162E63" font-family="Cormorant Garamond, Georgia, serif" font-size="33" font-weight="700">16</text>
+            <path d="M68 15 L69.5 18.5 L73 20 L69.5 21.5 L68 25 L66.5 21.5 L63 20 L66.5 18.5 Z" fill="#C44B50"/>
+            <circle cx="13" cy="62" r="2" fill="#C44B50"/>
+          </svg>
+        </div>
+
+        <!-- 3. The Word "Piku" (Mid-Upper-Left) -->
+        <div class="story-doodle top-[36%] left-[2.5%] lg:left-[6.5%] w-20 sm:w-24 -rotate-12">
+          <svg viewBox="0 0 112 58" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <text x="54" y="36" text-anchor="middle" fill="#C44B50" font-family="Caveat, cursive" font-size="38" font-weight="700">Piku</text>
+            <path d="M22 44 Q54 39 86 44" stroke="#162E63" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M90 15 C90 12.5 93.5 11.5 95 13.8 C96.5 11.5 100 12.5 100 15 C100 18.5 95 21.5 95 21.5 C95 21.5 90 18.5 90 15 Z" fill="#C44B50"/>
+          </svg>
+        </div>
+
+        <!-- 7. The Phrase 'R in Air' (Mid-Upper-Right) -->
+        <div class="story-doodle top-[37%] right-[2%] lg:right-[6%] w-24 sm:w-32 rotate-6">
+          <svg viewBox="0 0 132 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Small Cloud & Wind Swirls -->
+            <path d="M24 22 C19 22 16 18.5 17 14.5 C18 11 22 9.5 25 11 C27 7 34 7 36 11.5 C39.5 11 43 13.5 42.5 17 C42 20 39.5 22 36 22 Z" stroke="#162E63" stroke-width="1.5" fill="rgba(22,46,99,0.05)"/>
+            <path d="M88 15 H110 C115 15 115 9 110 9" stroke="#162E63" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M16 52 H44 C49 52 49 58 44 58" stroke="#C44B50" stroke-width="1.4" stroke-linecap="round"/>
+            <text x="68" y="42" text-anchor="middle" fill="#162E63" font-family="Caveat, cursive" font-size="29" font-weight="700">R in Air</text>
+          </svg>
+        </div>
+
+        <!-- 4. Brain & Heart Not Synced (Mid-Lower-Left) -->
+        <div class="story-doodle top-[54%] left-[1.5%] lg:left-[3.5%] w-24 sm:w-32 rotate-3">
+          <svg viewBox="0 0 124 62" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Brain Icon (Left) -->
+            <path d="M22 44 C15 44 10 39 11 33 C9 29 10 23 15 21 C15 15 21 12 26 15 C31 12 37 15 37 21 C42 23 43 29 41 33 C42 39 37 44 30 44 Z" stroke="#162E63" stroke-width="1.8" stroke-linejoin="round" fill="rgba(22,46,99,0.06)"/>
+            <path d="M26 15 V44 M18 24 Q22 27 19 32 M34 24 Q30 27 33 32" stroke="#162E63" stroke-width="1.4" stroke-linecap="round"/>
+            <!-- Broken / Not-Synced Arrows (Center) -->
+            <path d="M51 24 A11 11 0 0 1 71 24" stroke="#162E63" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M68 20 L71.5 24.5 L66.5 26" stroke="#162E63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M71 38 A11 11 0 0 1 51 38" stroke="#162E63" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M54 42 L50.5 37.5 L55.5 36" stroke="#162E63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Crisp Slash Showing "Not Synced" -->
+            <line x1="50" y1="44" x2="73" y2="18" stroke="#C44B50" stroke-width="2.1" stroke-linecap="round"/>
+            <!-- Heart Icon (Right) -->
+            <path d="M84 26 C84 19 92 16 97 22 C102 16 110 19 110 26 C110 35 97 44 97 44 C97 44 84 35 84 26 Z" stroke="#C44B50" stroke-width="1.9" stroke-linejoin="round" fill="rgba(229,107,111,0.12)"/>
+          </svg>
+        </div>
+
+        <!-- 8. Baileys Bottle (Mid-Lower-Right) -->
+        <div class="story-doodle top-[54%] right-[3%] lg:right-[5%] w-14 sm:w-16 -rotate-12">
+          <svg viewBox="0 0 66 102" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Cap & Neck -->
+            <rect x="26" y="6" width="14" height="10" rx="2" stroke="#C44B50" stroke-width="1.7" fill="rgba(229,107,111,0.14)"/>
+            <path d="M27 16 V30 C27 36 16 40 16 50 V88 C16 92 19 95 23 95 H43 C47 95 50 92 50 88 V50 C50 40 39 36 39 30 V16" stroke="#162E63" stroke-width="1.9" stroke-linejoin="round" fill="rgba(22,46,99,0.06)"/>
+            <!-- Front Label -->
+            <rect x="19" y="54" width="28" height="27" rx="3" stroke="#C44B50" stroke-width="1.4" fill="#FDFBF8"/>
+            <text x="33" y="64" text-anchor="middle" fill="#C44B50" font-family="Cormorant Garamond, serif" font-size="8.5" font-weight="700">BB</text>
+            <line x1="23" y1="67" x2="43" y2="67" stroke="#162E63" stroke-width="0.9" opacity="0.6"/>
+            <text x="33" y="75.5" text-anchor="middle" fill="#162E63" font-family="Plus Jakarta Sans, sans-serif" font-size="6.4" font-weight="700" letter-spacing="0.2">BAILEYS</text>
+          </svg>
+        </div>
+
+        <!-- 6. PubG (Lower-Left) -->
+        <div class="story-doodle top-[72%] left-[2.5%] lg:left-[6.5%] w-16 sm:w-20 -rotate-6">
+          <svg viewBox="0 0 84 82" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Iconic Level-3 Helmet -->
+            <path d="M21 38 C21 20 30 12 42 12 C54 12 63 20 63 38 V52 C63 55 60 57 57 57 H27 C24 57 21 55 21 52 Z" stroke="#162E63" stroke-width="1.9" fill="rgba(22,46,99,0.07)"/>
+            <!-- Armored Visor Plate & Eye Slit -->
+            <rect x="26" y="25" width="32" height="24" rx="5" stroke="#162E63" stroke-width="1.7" fill="#FDFBF8"/>
+            <rect x="31" y="33" width="22" height="5.5" rx="2.5" fill="#C44B50"/>
+            <circle cx="29" cy="29" r="1.2" fill="#162E63"/>
+            <circle cx="55" cy="29" r="1.2" fill="#162E63"/>
+            <!-- Label -->
+            <text x="42" y="74" text-anchor="middle" fill="#162E63" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.2">PubG</text>
+          </svg>
+        </div>
+
+        <!-- 10. Rooftop (Lower-Right) -->
+        <div class="story-doodle top-[72%] right-[2%] lg:right-[6%] w-20 sm:w-28 rotate-3">
+          <svg viewBox="0 0 112 76" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Crescent Moon & Stars -->
+            <path d="M84 12 C79 14 78 21 82 25 C85 28 90 28 93 25 C88 26 84 22 84 17 C84 15 84.5 13 84 12 Z" stroke="#162E63" stroke-width="1.5" fill="rgba(22,46,99,0.08)"/>
+            <circle cx="67" cy="15" r="1.5" fill="#C44B50"/>
+            <circle cx="34" cy="14" r="1.4" fill="#C44B50"/>
+            <!-- Rooftop Poles & String Fairy Lights -->
+            <line x1="16" y1="24" x2="16" y2="52" stroke="#162E63" stroke-width="1.7" stroke-linecap="round"/>
+            <line x1="96" y1="24" x2="96" y2="52" stroke="#162E63" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M16 27 Q56 42 96 27" stroke="#162E63" stroke-width="1.3"/>
+            <circle cx="32" cy="33" r="2.3" fill="#C44B50"/>
+            <circle cx="48" cy="36" r="2.3" fill="#C44B50"/>
+            <circle cx="64" cy="36" r="2.3" fill="#C44B50"/>
+            <circle cx="80" cy="33" r="2.3" fill="#C44B50"/>
+            <!-- Terrace Railing & Parapet -->
+            <rect x="10" y="52" width="92" height="16" rx="2" stroke="#162E63" stroke-width="1.8" fill="rgba(22,46,99,0.05)"/>
+            <line x1="24" y1="52" x2="24" y2="68" stroke="#162E63" stroke-width="1.3"/>
+            <line x1="40" y1="52" x2="40" y2="68" stroke="#162E63" stroke-width="1.3"/>
+            <line x1="56" y1="52" x2="56" y2="68" stroke="#162E63" stroke-width="1.3"/>
+            <line x1="72" y1="52" x2="72" y2="68" stroke="#162E63" stroke-width="1.3"/>
+            <line x1="88" y1="52" x2="88" y2="68" stroke="#162E63" stroke-width="1.3"/>
+          </svg>
+        </div>
+
+        <!-- 9. Fridge Magnets (Bottom-Left) -->
+        <div class="story-doodle bottom-[4%] left-[4%] lg:left-[5%] w-20 sm:w-24 rotate-6">
+          <svg viewBox="0 0 98 72" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Horseshoe Magnet -->
+            <path d="M14 22 V38 C14 47 21 53 29 53 C37 53 44 47 44 38 V22 H36 V38 C36 42.5 33 45 29 45 C25 45 22 42.5 22 38 V22 Z" stroke="#162E63" stroke-width="1.8" fill="rgba(229,107,111,0.12)"/>
+            <rect x="14" y="22" width="8" height="6" fill="#162E63"/>
+            <rect x="36" y="22" width="8" height="6" fill="#162E63"/>
+            <!-- Mini Souvenir Travel Magnet -->
+            <g transform="rotate(8 68 38)">
+              <rect x="52" y="16" width="32" height="36" rx="3" stroke="#162E63" stroke-width="1.6" fill="#FDFBF8"/>
+              <path d="M56 41 L64 31 L71 38 L75 34 L80 41 Z" stroke="#162E63" stroke-width="1.3" fill="rgba(22,46,99,0.08)"/>
+              <circle cx="74" cy="25" r="2.5" fill="#C44B50"/>
+              <circle cx="68" cy="16" r="4" fill="#C44B50"/>
+            </g>
+            <!-- Tiny Heart Magnet -->
+            <path d="M40 58 C40 55 44 53.5 46 56 C48 53.5 52 55 52 58 C52 62 46 65.5 46 65.5 C46 65.5 40 62 40 58 Z" stroke="#C44B50" stroke-width="1.5" fill="rgba(229,107,111,0.2)"/>
+          </svg>
+        </div>
+
+        <!-- 11. Facebook (Bottom-Right) -->
+        <div class="story-doodle bottom-[4.5%] right-[4%] lg:right-[6%] w-14 sm:w-16 -rotate-6">
+          <svg viewBox="0 0 74 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+            <!-- Rounded Square Icon -->
+            <rect x="10" y="16" width="46" height="46" rx="11" stroke="#162E63" stroke-width="2" fill="rgba(22,46,99,0.06)"/>
+            <!-- Classic 'f' Letterform -->
+            <path d="M36 62 V42 H43 L44.5 34 H36 V30 C36 27.5 37.5 26 40.5 26 H44.5 V19.5 C43.5 19.3 40.8 19 37.8 19 C31.4 19 27.5 22.8 27.5 29.3 V34 H21.5 V42 H27.5 V62" stroke="#162E63" stroke-width="1.9" stroke-linejoin="round"/>
+            <!-- Tiny Notification Heart -->
+            <circle cx="56" cy="18" r="9.5" fill="#FDFBF8" stroke="#C44B50" stroke-width="1.6"/>
+            <path d="M51.5 17 C51.5 15 54 14 56 15.8 C58 14 60.5 15 60.5 17 C60.5 19.8 56 22.5 56 22.5 C56 22.5 51.5 19.8 51.5 17 Z" fill="#C44B50"/>
+          </svg>
+        </div>
+
+      </div>
+
+      <div class="relative z-10 max-w-4xl mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-14 reveal">
           <p class="text-xs uppercase tracking-[0.3em] text-deepred font-semibold">Before the Vows</p>
           <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-royal mt-2">
@@ -992,7 +1197,7 @@
       >
         &times;
       </button>
-      <div id="lightbox-media" class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-blush flex items-center justify-center"></div>
+      <div id="lightbox-media" class="w-full max-h-[65vh] min-h-[240px] rounded-xl overflow-hidden bg-blush flex items-center justify-center"></div>
       <div class="mt-4 text-center">
         <p id="lightbox-year" class="text-xs uppercase tracking-[0.25em] text-deepred font-semibold"></p>
         <p id="lightbox-caption" class="font-hand text-3xl text-royal mt-1"></p>
@@ -1009,6 +1214,7 @@
        1. EASY CUSTOMIZATION CONFIG (EDIT DETAILS HERE BEFORE HOSTING ON GITHUB)
        ========================================================================= */
     const WEDDING_CONFIG = {
+      imageBaseUrl: "https://pratikkumarsahoo25.github.io/wedding-invite/",
       groom: {
         firstName: "Pratik",
         fullName: "Pratik Sahoo",
@@ -1016,7 +1222,7 @@
         parents: "Mr. Pabitra Mohan Sahoo & Mrs. Truptirani Sahoo",
         superlative: "\u201cThe Boy with Few Words and One Favourite Person to Talk To\u201d",
         bio: "Rational by nature, kind at heart and calm in every storm, Pratik is the voice of reason behind their adventures. He also happens to be an expert at catching Anwesha's little bluffs — and enjoying the blush that follows!",
-        photoUrl: "Kid Pratik.jpg" // Optional: paste a childhood photo URL or relative path like "./pratik-kid.jpg"
+        photoUrl: "Kid Pratik.jpg"
       },
       bride: {
         firstName: "Anwesha",
@@ -1025,7 +1231,7 @@
         parents: "Dr. Dadhichi Kumar Patra & Mrs. Suparna Patra",
         superlative: "\u201cThe Girl with Endless Stories and One Permanent Listener\u201d",
         bio: "A creative soul with an eye for fashion and a plan for everything, Anwesha brings colour, laughter and a little extra excitement to every adventure. She is the happiest when her little antics earn a smile or laugh from Pratik.",
-        photoUrl: "Kid Anwesha.jpeg" // Optional: paste a childhood photo URL or relative path like "./anwesha-kid.jpg"
+        photoUrl: "Kid Anwesha.jpeg"
       },
       weddingDateISO: "2027-01-26T10:00:00+05:30",
       weddingDateDisplay: "Tuesday, January 26, 2027",
@@ -1164,6 +1370,18 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
+    }
+
+    // Resolves repo image filenames cleanly (URL-encoding spaces for Safari/GitHub Pages)
+    function resolveImageUrl(path) {
+      if (!path) return "";
+      if (/^(https?:|data:|blob:)/i.test(path)) return path;
+      const cleanPath = String(path).replace(/^\.\//, "");
+      const encodedPath = cleanPath.split("/").map(encodeURIComponent).join("/");
+      const isHostedOnGitHub = window.location.hostname.endsWith("github.io");
+      return isHostedOnGitHub
+        ? `./${encodedPath}`
+        : `${WEDDING_CONFIG.imageBaseUrl}${encodedPath}`;
     }
 
     function getGuestNameFromURL() {
@@ -1352,7 +1570,7 @@
         const customBg = document.getElementById("hero-custom-bg");
         const bgCanvas = document.getElementById("hero-bg-canvas");
         if (customBg) {
-          customBg.src = WEDDING_CONFIG.heroBackgroundImageUrl;
+          customBg.src = resolveImageUrl(WEDDING_CONFIG.heroBackgroundImageUrl);
           customBg.classList.remove("hidden");
           customBg.onload = () => {
             if (bgCanvas) bgCanvas.classList.add("hidden");
@@ -1386,7 +1604,8 @@
         const groomAvatar = document.getElementById("groom-avatar");
         if (groomAvatar) {
           const fallbackSvg = groomAvatar.innerHTML;
-          groomAvatar.innerHTML = `<img src="${escapeHtml(WEDDING_CONFIG.groom.photoUrl)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="w-full h-full object-cover" />`;
+          const groomPhotoSrc = resolveImageUrl(WEDDING_CONFIG.groom.photoUrl);
+          groomAvatar.innerHTML = `<img src="${escapeHtml(groomPhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="w-full h-full object-cover object-[center_20%]" />`;
           const img = groomAvatar.querySelector("img");
           if (img) img.onerror = () => { groomAvatar.innerHTML = fallbackSvg; };
         }
@@ -1395,7 +1614,8 @@
         const brideAvatar = document.getElementById("bride-avatar");
         if (brideAvatar) {
           const fallbackSvg = brideAvatar.innerHTML;
-          brideAvatar.innerHTML = `<img src="${escapeHtml(WEDDING_CONFIG.bride.photoUrl)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover" />`;
+          const bridePhotoSrc = resolveImageUrl(WEDDING_CONFIG.bride.photoUrl);
+          brideAvatar.innerHTML = `<img src="${escapeHtml(bridePhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover object-[center_20%]" />`;
           const img = brideAvatar.querySelector("img");
           if (img) img.onerror = () => { brideAvatar.innerHTML = fallbackSvg; };
         }
@@ -1505,8 +1725,9 @@
         const tilts = ["-rotate-2", "rotate-1", "-rotate-1", "rotate-2", "-rotate-1", "rotate-1"];
         scrapbookGrid.innerHTML = WEDDING_CONFIG.scrapbook
           .map((item, idx) => {
-            const mediaHtml = item.photoUrl
-              ? `<img src="${escapeHtml(item.photoUrl)}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
+            const photoSrc = resolveImageUrl(item.photoUrl);
+            const mediaHtml = photoSrc
+              ? `<img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(item.caption)}" loading="lazy" class="w-full h-full object-cover object-[center_25%]" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
               : getScrapbookSVG(item.illustrationType);
             return `
               <button
@@ -2863,8 +3084,9 @@
       const note = document.getElementById("lightbox-note");
 
       if (media) {
-        if (item.photoUrl) {
-          media.innerHTML = `<img src="${escapeHtml(item.photoUrl)}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`;
+        const photoSrc = resolveImageUrl(item.photoUrl);
+        if (photoSrc) {
+          media.innerHTML = `<img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(item.caption)}" class="w-full max-h-[65vh] object-contain" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`;
         } else {
           media.innerHTML = getScrapbookSVG(item.illustrationType);
         }
