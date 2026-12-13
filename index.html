@@ -9,6 +9,7 @@
   <!-- Open Graph tags for rich WhatsApp / Social link previews when hosted on GitHub Pages -->
   <meta property="og:title" content="Pratik & Anwesha — Apeejay Class of 2016 to Soulmates" />
   <meta property="og:description" content="You are specially invited to celebrate the wedding of Pratik Sahoo & Anwesha Patra on 25th & 26th January 2027." />
+  <meta property="og:image" content="https://pratikkumarsahoo25.github.io/wedding-invite/Engagement.JPG" />
   <meta property="og:type" content="website" />
 
   <!-- Tailwind CSS CDN -->
@@ -992,7 +993,7 @@
       >
         &times;
       </button>
-      <div id="lightbox-media" class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-blush flex items-center justify-center"></div>
+      <div id="lightbox-media" class="w-full max-h-[65vh] min-h-[240px] rounded-xl overflow-hidden bg-blush flex items-center justify-center"></div>
       <div class="mt-4 text-center">
         <p id="lightbox-year" class="text-xs uppercase tracking-[0.25em] text-deepred font-semibold"></p>
         <p id="lightbox-caption" class="font-hand text-3xl text-royal mt-1"></p>
@@ -1009,6 +1010,7 @@
        1. EASY CUSTOMIZATION CONFIG (EDIT DETAILS HERE BEFORE HOSTING ON GITHUB)
        ========================================================================= */
     const WEDDING_CONFIG = {
+      imageBaseUrl: "https://pratikkumarsahoo25.github.io/wedding-invite/",
       groom: {
         firstName: "Pratik",
         fullName: "Pratik Sahoo",
@@ -1016,7 +1018,7 @@
         parents: "Mr. Pabitra Mohan Sahoo & Mrs. Truptirani Sahoo",
         superlative: "\u201cThe Boy with Few Words and One Favourite Person to Talk To\u201d",
         bio: "Rational by nature, kind at heart and calm in every storm, Pratik is the voice of reason behind their adventures. He also happens to be an expert at catching Anwesha's little bluffs — and enjoying the blush that follows!",
-        photoUrl: "" // Optional: paste a childhood photo URL or relative path like "./pratik-kid.jpg"
+        photoUrl: "Kid Pratik.jpg"
       },
       bride: {
         firstName: "Anwesha",
@@ -1025,7 +1027,7 @@
         parents: "Dr. Dadhichi Kumar Patra & Mrs. Suparna Patra",
         superlative: "\u201cThe Girl with Endless Stories and One Permanent Listener\u201d",
         bio: "A creative soul with an eye for fashion and a plan for everything, Anwesha brings colour, laughter and a little extra excitement to every adventure. She is the happiest when her little antics earn a smile or laugh from Pratik.",
-        photoUrl: "" // Optional: paste a childhood photo URL or relative path like "./anwesha-kid.jpg"
+        photoUrl: "Kid Anwesha.jpeg"
       },
       weddingDateISO: "2027-01-26T10:00:00+05:30",
       weddingDateDisplay: "Tuesday, January 26, 2027",
@@ -1121,35 +1123,35 @@
           caption: "Our Culinary Adventures",
           note: "Exploring different cuisines, sharing every plate, and savouring our favourite flavours together.",
           illustrationType: "notes",
-          photoUrl: ""
+          photoUrl: "Slyfox.JPG"
         },
         {
           year: "2022",
           caption: "Wanderlust for Two",
           note: "Collecting passport stamps, sunny smiles, and unforgettable adventures side by side.",
           illustrationType: "farewell",
-          photoUrl: ""
+          photoUrl: "Thailand.jpg"
         },
         {
           year: "2024",
           caption: "She Said Yes!",
           note: "One sparkling ring, a beaming smile, and the night forever became official.",
           illustrationType: "coffee",
-          photoUrl: ""
+          photoUrl: "Proposal.jpeg"
         },
         {
           year: "2026",
           caption: "Two Families, One Heart",
           note: "Where two wonderful worlds came together to celebrate and bless our union.",
           illustrationType: "proposal",
-          photoUrl: ""
+          photoUrl: "Engagement Family.JPG"
         },
         {
           year: "2027",
           caption: "Forever Starts Jan 26",
           note: "Caught in that quiet look knowing the very best chapters are still ahead.",
           illustrationType: "forever",
-          photoUrl: ""
+          photoUrl: "Engagement.JPG"
         }
       ]
     };
@@ -1164,6 +1166,18 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
+    }
+
+    // Resolves repo image filenames cleanly (URL-encoding spaces for Safari/GitHub Pages)
+    function resolveImageUrl(path) {
+      if (!path) return "";
+      if (/^(https?:|data:|blob:)/i.test(path)) return path;
+      const cleanPath = String(path).replace(/^\.\//, "");
+      const encodedPath = cleanPath.split("/").map(encodeURIComponent).join("/");
+      const isHostedOnGitHub = window.location.hostname.endsWith("github.io");
+      return isHostedOnGitHub
+        ? `./${encodedPath}`
+        : `${WEDDING_CONFIG.imageBaseUrl}${encodedPath}`;
     }
 
     function getGuestNameFromURL() {
@@ -1352,7 +1366,7 @@
         const customBg = document.getElementById("hero-custom-bg");
         const bgCanvas = document.getElementById("hero-bg-canvas");
         if (customBg) {
-          customBg.src = WEDDING_CONFIG.heroBackgroundImageUrl;
+          customBg.src = resolveImageUrl(WEDDING_CONFIG.heroBackgroundImageUrl);
           customBg.classList.remove("hidden");
           customBg.onload = () => {
             if (bgCanvas) bgCanvas.classList.add("hidden");
@@ -1386,7 +1400,8 @@
         const groomAvatar = document.getElementById("groom-avatar");
         if (groomAvatar) {
           const fallbackSvg = groomAvatar.innerHTML;
-          groomAvatar.innerHTML = `<img src="${escapeHtml(WEDDING_CONFIG.groom.photoUrl)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="w-full h-full object-cover" />`;
+          const groomPhotoSrc = resolveImageUrl(WEDDING_CONFIG.groom.photoUrl);
+          groomAvatar.innerHTML = `<img src="${escapeHtml(groomPhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="w-full h-full object-cover object-[center_20%]" />`;
           const img = groomAvatar.querySelector("img");
           if (img) img.onerror = () => { groomAvatar.innerHTML = fallbackSvg; };
         }
@@ -1395,7 +1410,8 @@
         const brideAvatar = document.getElementById("bride-avatar");
         if (brideAvatar) {
           const fallbackSvg = brideAvatar.innerHTML;
-          brideAvatar.innerHTML = `<img src="${escapeHtml(WEDDING_CONFIG.bride.photoUrl)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover" />`;
+          const bridePhotoSrc = resolveImageUrl(WEDDING_CONFIG.bride.photoUrl);
+          brideAvatar.innerHTML = `<img src="${escapeHtml(bridePhotoSrc)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover object-[center_20%]" />`;
           const img = brideAvatar.querySelector("img");
           if (img) img.onerror = () => { brideAvatar.innerHTML = fallbackSvg; };
         }
@@ -1505,8 +1521,9 @@
         const tilts = ["-rotate-2", "rotate-1", "-rotate-1", "rotate-2", "-rotate-1", "rotate-1"];
         scrapbookGrid.innerHTML = WEDDING_CONFIG.scrapbook
           .map((item, idx) => {
-            const mediaHtml = item.photoUrl
-              ? `<img src="${escapeHtml(item.photoUrl)}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
+            const photoSrc = resolveImageUrl(item.photoUrl);
+            const mediaHtml = photoSrc
+              ? `<img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(item.caption)}" loading="lazy" class="w-full h-full object-cover object-[center_25%]" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
               : getScrapbookSVG(item.illustrationType);
             return `
               <button
@@ -2863,8 +2880,9 @@
       const note = document.getElementById("lightbox-note");
 
       if (media) {
-        if (item.photoUrl) {
-          media.innerHTML = `<img src="${escapeHtml(item.photoUrl)}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`;
+        const photoSrc = resolveImageUrl(item.photoUrl);
+        if (photoSrc) {
+          media.innerHTML = `<img src="${escapeHtml(photoSrc)}" alt="${escapeHtml(item.caption)}" class="w-full max-h-[65vh] object-contain" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`;
         } else {
           media.innerHTML = getScrapbookSVG(item.illustrationType);
         }
