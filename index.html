@@ -1,0 +1,2975 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik &amp; Anwesha — Apeejay Class of 2016 to Soulmates</title>
+  <meta name="description" content="From sharing benches in Class 11-B to sharing forever. You are warmly invited to celebrate the wedding of Pratik Sahoo & Anwesha Patra." />
+
+  <!-- Open Graph tags for rich WhatsApp / Social link previews when hosted on GitHub Pages -->
+  <meta property="og:title" content="Pratik & Anwesha — Apeejay Class of 2016 to Soulmates" />
+  <meta property="og:description" content="You are specially invited to celebrate the wedding of Pratik Sahoo & Anwesha Patra on 25th & 26th January 2027." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Luxury Editorial Serif + Handwritten Script + Flowing Calligraphy + Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Dancing+Script:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tone.js for gentle synthesized nostalgic music-box melody (no external audio URLs needed) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+  <!-- Tailwind Custom Theme Configuration: Royal Blue & Light Red Palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FDFBF8',
+            blush: '#FDF1F2',
+            cream: '#F5EFE6',
+            royal: '#162E63',
+            royaldeep: '#0D1C3E',
+            royallight: '#2A4B94',
+            lightred: '#E56B6F',
+            softred: '#F49CA0',
+            deepred: '#C44B50',
+            ink: '#172544',
+            slateink: '#51607D'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            hand: ['"Caveat"', 'cursive'],
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       CUSTOM TEXTURES, ENVELOPE COVER & ROYAL BLUE / LIGHT RED STATIONERY
+       ========================================================================= */
+    :root {
+      --paper: #FDFBF8;
+      --royal: #162E63;
+      --royaldeep: #0D1C3E;
+      --lightred: #E56B6F;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: #172544;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Deep royal blue textured backdrop for dark sections & envelope cover */
+    .royal-bg {
+      background-color: #102148;
+      background-image:
+        radial-gradient(circle at 50% 38%, rgba(42, 75, 148, 0.35) 0%, transparent 56%),
+        radial-gradient(circle at 85% 82%, rgba(229, 107, 111, 0.14) 0%, transparent 48%),
+        radial-gradient(circle at 15% 20%, rgba(244, 156, 160, 0.08) 0%, transparent 45%);
+    }
+
+    /* Vintage ruled notebook paper texture for the Story section */
+    .notebook-paper {
+      background-color: #FFFDF9;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 31px,
+        rgba(22, 46, 99, 0.08) 32px
+      );
+    }
+
+    /* Crisp vertical solid timeline connector between story milestones */
+    .story-solid-line {
+      width: 3px;
+      background-color: rgba(229, 107, 111, 0.6);
+      border-radius: 99px;
+    }
+
+    /* Crisp vertical dotted/dashed timeline continuation after Period 04 */
+    .story-dash-line {
+      width: 3px;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(229, 107, 111, 0.6) 0px,
+        rgba(229, 107, 111, 0.6) 6px,
+        transparent 6px,
+        transparent 14px
+      );
+      border-radius: 99px;
+    }
+
+    /* Subtle dot-grid stationery pattern for timetable section */
+    .dot-paper {
+      background-color: #FDFBF8;
+      background-image: radial-gradient(rgba(22, 46, 99, 0.11) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    /* Subtle vintage diamond stationery texture for "These kids are getting married!" */
+    .diamond-paper {
+      background-color: #FCF9F2;
+      background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='28,16 33,28 28,40 23,28' fill='%23E8DFC8' fill-opacity='0.42'/%3E%3C/svg%3E");
+      background-size: 56px 56px;
+    }
+
+    /* Letter-spaced ceremonial headings */
+    .ceremony-title {
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+
+    /* =========================================================================
+       REALISTIC TACTILE ENVELOPE COVER (INSPIRED BY REFERENCE IMAGE)
+       ========================================================================= */
+    #cover-overlay {
+      background: radial-gradient(circle at 50% 42%, #1C356E 0%, #102046 58%, #09132B 100%);
+      transition: opacity 0.85s ease, transform 0.95s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    #cover-overlay.opened {
+      opacity: 0;
+      transform: scale(1.04);
+      pointer-events: none;
+    }
+
+    .envelope-stage {
+      perspective: 1200px;
+    }
+
+    .envelope-wrapper {
+      position: relative;
+      width: min(88vw, 430px);
+      aspect-ratio: 1.54 / 1;
+      cursor: pointer;
+      transition: transform 0.35s ease;
+    }
+    .envelope-wrapper:hover {
+      transform: translateY(-4px) scale(1.015);
+    }
+
+    /* Outer cream paper body */
+    .envelope-body {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #F6ECD7 0%, #EFE2C6 60%, #E7D6B3 100%);
+      box-shadow:
+        0 30px 75px rgba(4, 10, 26, 0.65),
+        inset 0 1px 2px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 6px rgba(130, 106, 68, 0.18);
+      overflow: visible;
+    }
+
+    /* Crisp white invitation card tucked inside the envelope */
+    .envelope-card {
+      position: absolute;
+      left: 7%;
+      right: 7%;
+      top: 10%;
+      bottom: 14%;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FCFBF9 100%);
+      border-radius: 6px;
+      box-shadow: 0 3px 14px rgba(16, 33, 72, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 14px;
+      z-index: 2;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Left & right folded side flaps */
+    .envelope-flap-left {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      clip-path: polygon(0 0, 50% 50%, 0 100%);
+      background: linear-gradient(90deg, #EFE3C8 0%, #E7D7B5 100%);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .envelope-flap-right {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      clip-path: polygon(100% 0, 50% 50%, 100% 100%);
+      background: linear-gradient(270deg, #EFE3C8 0%, #E7D7B5 100%);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    /* Bottom folded flap */
+    .envelope-flap-bottom {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      clip-path: polygon(0 100%, 50% 44%, 100% 100%);
+      background: linear-gradient(180deg, #E8D9B8 0%, #F4E9D2 55%, #EADBC0 100%);
+      filter: drop-shadow(0 -3px 6px rgba(110, 88, 52, 0.14));
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    /* Top triangular closing flap */
+    .envelope-flap-top {
+      position: absolute;
+      inset: 0;
+      border-radius: 14px;
+      clip-path: polygon(0 0, 100% 0, 50% 56%);
+      background: linear-gradient(180deg, #F6ECD6 0%, #EDE0C2 75%, #E3D3B0 100%);
+      filter: drop-shadow(0 6px 10px rgba(22, 46, 99, 0.16));
+      transform-origin: top center;
+      transition: transform 0.65s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    /* Center stitched light-red wax seal */
+    .envelope-seal {
+      position: absolute;
+      left: 50%;
+      top: 53%;
+      transform: translate(-50%, -50%);
+      width: 74px;
+      height: 74px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 26%, #F48F93 0%, #DF5E63 54%, #AD383E 100%);
+      box-shadow:
+        0 10px 24px rgba(13, 28, 62, 0.42),
+        inset 0 2px 4px rgba(255, 255, 255, 0.35),
+        inset 0 -4px 8px rgba(96, 22, 26, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 6;
+      transition: transform 0.45s ease, opacity 0.35s ease;
+    }
+
+    .envelope-seal-stitch {
+      width: 60px;
+      height: 60px;
+      border-radius: 9999px;
+      border: 1.5px dashed rgba(255, 244, 240, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Opening animation state when tapped */
+    .envelope-wrapper.opening .envelope-seal {
+      transform: translate(-50%, -50%) scale(0.75);
+      opacity: 0;
+    }
+    .envelope-wrapper.opening .envelope-flap-top {
+      transform: rotateX(170deg);
+    }
+    .envelope-wrapper.opening .envelope-card {
+      transform: translateY(-28%);
+    }
+
+    /* Subtle pulse on TAP TO OPEN */
+    @keyframes softPulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .tap-pulse {
+      animation: softPulse 2.6s ease-in-out infinite;
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes planeGlide {
+      0% { transform: translate(0, 0) rotate(-4deg); }
+      50% { transform: translate(8px, -6px) rotate(2deg); }
+      100% { transform: translate(0, 0) rotate(-4deg); }
+    }
+    .plane-glide {
+      animation: planeGlide 4.2s ease-in-out infinite;
+    }
+
+    @keyframes balloonFloat {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-7px) rotate(2deg); }
+    }
+    .balloon-float {
+      animation: balloonFloat 4.8s ease-in-out infinite;
+    }
+
+    /* Polaroid washi tape aesthetic in soft light-red */
+    .washi-tape {
+      background: rgba(244, 156, 160, 0.52);
+      backdrop-filter: blur(2px);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Continuous gentle falling rose petals overlay across the entire page */
+    #petals-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 35;
+    }
+
+    /* Confetti celebration canvas overlay */
+    #celebration-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 45;
+    }
+
+    /* Animated Sandglass (Hourglass) for Countdown Section */
+    @keyframes hourglassFlip {
+      0%, 84% { transform: rotate(0deg); }
+      96%, 100% { transform: rotate(180deg); }
+    }
+    @keyframes sandTopDrain {
+      0% { transform: scaleY(1); }
+      82%, 100% { transform: scaleY(0.04); }
+    }
+    @keyframes sandBottomFill {
+      0% { transform: scaleY(0.05); }
+      82%, 100% { transform: scaleY(1); }
+    }
+    @keyframes sandStreamFlow {
+      0% { stroke-dashoffset: 16; opacity: 0.95; }
+      80% { stroke-dashoffset: 0; opacity: 0.95; }
+      84%, 100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    .hourglass-frame {
+      animation: hourglassFlip 7.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+      transform-origin: center center;
+    }
+    .hourglass-sand-top {
+      transform-origin: 32px 37px;
+      animation: sandTopDrain 7.5s linear infinite;
+    }
+    .hourglass-sand-bottom {
+      transform-origin: 32px 66px;
+      animation: sandBottomFill 7.5s linear infinite;
+    }
+    .hourglass-stream {
+      stroke-dasharray: 2.5 2.5;
+      animation: sandStreamFlow 7.5s linear infinite;
+    }
+
+    /* Hero cold-press watercolor paper base (layered beneath the painted canvas scene) */
+    .hero-sky-wash {
+      background-color: #F6F1E7;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #F5EFE6; }
+    ::-webkit-scrollbar-thumb { background: #162E63; border-radius: 99px; }
+  </style>
+</head>
+
+<body class="antialiased selection:bg-lightred/25 selection:text-royal">
+  <!-- Continuous softly falling pink rose petals across the whole site -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Particle canvas for gentle celebratory burst when invitation opens -->
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================================
+       1. OPENING ENVELOPE COVER ("TAP TO OPEN")
+       Styled closely after the attached wax-sealed envelope reference
+       ========================================================================= -->
+  <div id="cover-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-5 py-8">
+    <!-- Subtle personalized greeting above the envelope -->
+    <div class="mb-7 text-center">
+      <p class="text-[11px] sm:text-xs uppercase tracking-[0.35em] text-softred/85 font-medium">
+        A Special Invitation
+      </p>
+    </div>
+
+    <!-- Interactive Tactile Envelope -->
+    <div class="envelope-stage">
+      <button
+        id="open-invite-btn"
+        type="button"
+        aria-label="Open Wedding Invitation Envelope"
+        class="envelope-wrapper block focus:outline-none focus-visible:ring-2 focus-visible:ring-softred rounded-2xl text-left"
+      >
+        <div class="envelope-body">
+          <!-- Peeking Inner White Card -->
+          <div class="envelope-card">
+            <p class="font-serif text-2xl sm:text-3xl font-semibold text-royal tracking-wide whitespace-nowrap -mt-2">
+              <span class="groom-first">Pratik</span>
+              <span class="italic font-normal text-lightred mx-1.5">&amp;</span>
+              <span class="bride-first">Anwesha</span>
+            </p>
+            <p class="text-[10px] sm:text-xs uppercase tracking-[0.26em] text-slateink mt-2 font-medium whitespace-nowrap">
+              25 &middot; 26 &middot; JANUARY 2027
+            </p>
+          </div>
+
+          <!-- Paper Fold Flaps -->
+          <div class="envelope-flap-left"></div>
+          <div class="envelope-flap-right"></div>
+          <div class="envelope-flap-bottom"></div>
+          <div class="envelope-flap-top"></div>
+
+          <!-- Stitched Light-Red Seal with P&A Monogram -->
+          <div class="envelope-seal">
+            <div class="envelope-seal-stitch">
+              <span class="font-serif text-xl sm:text-2xl font-semibold tracking-wider text-paper">
+                P&amp;A
+              </span>
+            </div>
+          </div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Tap to Open Caption -->
+    <button
+      id="tap-to-open-text"
+      type="button"
+      class="mt-10 text-xs sm:text-sm uppercase tracking-[0.38em] text-[#E9D7B7] hover:text-white transition-colors tap-pulse cursor-pointer focus:outline-none"
+    >
+      TAP TO OPEN
+    </button>
+  </div>
+
+  <!-- =========================================================================
+       MAIN INVITATION CONTENT
+       ========================================================================= -->
+  <main id="main-content" class="relative">
+
+    <!-- -----------------------------------------------------------------------
+         2. HERO SECTION (Realistic Golden-Hour High School Courtyard Backdrop)
+         Music Toggle Button is anchored at the TOP of the page (does not move on scroll)
+         ----------------------------------------------------------------------- -->
+    <section id="hero" class="relative min-h-[100svh] sm:min-h-[900px] hero-sky-wash flex flex-col justify-between items-center text-center px-4 sm:px-6 pt-16 sm:pt-14 pb-6 overflow-hidden">
+      <!-- Top Royal Blue & Light Red Accent Ribbon -->
+      <div class="pointer-events-none absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-royal via-lightred to-royal z-20"></div>
+
+      <!-- Music Toggle Button: Anchored statically at the TOP-RIGHT of the page (does NOT move while scrolling) -->
+      <div class="absolute top-4 right-4 sm:top-6 sm:right-6 z-30">
+        <button
+          id="music-toggle-btn"
+          type="button"
+          aria-label="Toggle Background Music"
+          aria-pressed="false"
+          title="Play / Pause Music"
+          class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-royal/95 text-paper border border-softred/50 shadow-md hover:bg-royaldeep transition-colors cursor-pointer text-xs font-medium"
+        >
+          <span id="music-icon" class="text-softred">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 18V5l12-2v13" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+            </svg>
+          </span>
+          <span id="music-label">Music Off</span>
+        </button>
+      </div>
+
+      <!-- Optional Custom High-Res Photo Backdrop (shown automatically if WEDDING_CONFIG.heroBackgroundImageUrl is set) -->
+      <img id="hero-custom-bg" src="" alt="" aria-hidden="true" class="hidden pointer-events-none absolute inset-0 w-full h-full object-cover object-bottom z-0" />
+
+      <!-- HIGH-DPI REALISTIC GOLDEN-HOUR SCHOOL COURTYARD & PAINTERLY COUPLE CANVAS -->
+      <canvas id="hero-bg-canvas" class="pointer-events-none absolute inset-0 w-full h-full z-0" aria-hidden="true"></canvas>
+
+      <!-- Top Header Invocation -->
+      <div class="w-full max-w-3xl mx-auto z-10">
+        <p class="text-xs sm:text-sm tracking-[0.28em] uppercase text-deepred font-semibold drop-shadow-[0_1px_6px_rgba(255,255,255,0.9)]">
+          || Shree Ganeshay Namah ||
+        </p>
+      </div>
+
+      <!-- Upper Sky Hero Typography (Positioned Above the Courtyard & Couple) -->
+      <div class="w-full max-w-4xl mx-auto mt-5 sm:mt-6 mb-auto z-10">
+        <p class="font-serif italic text-lg sm:text-2xl text-royal/90 tracking-wide mb-2 drop-shadow-[0_1px_8px_rgba(255,255,255,0.95)]">
+          You are cordially invited to the wedding of
+        </p>
+
+        <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-semibold text-royal tracking-tight leading-[1.04] drop-shadow-[0_2px_14px_rgba(255,255,255,0.95)]">
+          <span class="groom-first">Pratik</span>
+          <span class="inline font-serif italic font-normal text-lightred text-4xl sm:text-6xl md:text-7xl mx-2 sm:mx-3">&amp;</span>
+          <span class="bride-first">Anwesha</span>
+        </h1>
+
+        <!-- Class 11-B to Forever Illustrated Journey Motif (Matching Reference Format) -->
+        <div class="w-full max-w-xl mx-auto my-4 sm:my-5 px-2">
+          <svg viewBox="0 0 620 140" class="w-full h-auto drop-shadow-[0_2px_10px_rgba(255,255,255,0.85)]" role="img" aria-label="From Class 11-B to Forever">
+            <!-- Gliding Paper Airplane Above Top-Left of Notebook -->
+            <g class="plane-glide">
+              <polygon points="30,26 68,14 48,40" fill="#FFFFFF" stroke="#162E63" stroke-width="2.2" stroke-linejoin="round" />
+              <polygon points="48,40 68,14 54,44" fill="#F49CA0" stroke="#162E63" stroke-width="2.2" stroke-linejoin="round" />
+              <line x1="48" y1="40" x2="68" y2="14" stroke="#162E63" stroke-width="1.6" />
+            </g>
+
+            <!-- Left: Open School Notebook ("Room 11-B") -->
+            <g transform="translate(68, 46)">
+              <!-- Soft Paper Shadow -->
+              <rect x="-3" y="4" width="84" height="58" rx="8" fill="rgba(22,46,99,0.08)" />
+              <!-- Notebook Cover/Pages -->
+              <rect x="0" y="0" width="84" height="56" rx="8" fill="#FFFFFF" stroke="#162E63" stroke-width="2.3" />
+              <!-- Center Spine -->
+              <line x1="42" y1="0" x2="42" y2="56" stroke="#162E63" stroke-width="2" />
+              <!-- Left Page Ruled Lines -->
+              <line x1="10" y1="14" x2="32" y2="14" stroke="#E56B6F" stroke-width="2.2" stroke-linecap="round" />
+              <line x1="10" y1="24" x2="34" y2="24" stroke="#9AA5B8" stroke-width="2" stroke-linecap="round" />
+              <line x1="10" y1="34" x2="29" y2="34" stroke="#9AA5B8" stroke-width="2" stroke-linecap="round" />
+              <!-- Right Page Ruled Lines + Little Heart -->
+              <line x1="50" y1="14" x2="74" y2="14" stroke="#9AA5B8" stroke-width="2" stroke-linecap="round" />
+              <line x1="50" y1="24" x2="74" y2="24" stroke="#9AA5B8" stroke-width="2" stroke-linecap="round" />
+              <path d="M62,40 C62,36.8 66.5,35.2 68,38 C69.5,35.2 74,36.8 74,40 C74,44.4 68,48.2 68,48.2 C68,48.2 62,44.4 62,40 Z" fill="#E56B6F" />
+              <!-- Handwritten Label Below Notebook -->
+              <text x="42" y="79" text-anchor="middle" fill="#4B5875" font-family="Caveat, cursive" font-size="23" font-weight="600">Class 11-B</text>
+            </g>
+
+            <!-- Center: Curving Dashed Journey Line with Two Hearts -->
+            <path d="M168,70 C216,38 258,72 308,80 C362,88 386,32 454,58 C464,62 472,66 479,70" fill="none" stroke="#D19A56" stroke-width="3.2" stroke-dasharray="7 7" stroke-linecap="round" />
+            <!-- Left Crest Heart (Light Red) -->
+            <path d="M234,47 C234,44.2 238,42.8 239.5,45.3 C241,42.8 245,44.2 245,47 C245,50.8 239.5,54.2 239.5,54.2 C239.5,54.2 234,50.8 234,47 Z" fill="#E56B6F" />
+            <!-- Right Crest Heart (Warm Gold) -->
+            <path d="M417,44 C417,41.2 421,39.8 422.5,42.3 C424,39.8 428,41.2 428,44 C428,47.8 422.5,51.2 422.5,51.2 C422.5,51.2 417,47.8 417,44 Z" fill="#D19A56" />
+
+            <!-- Right: Interlocking Wedding Rings Emblem ("Forever") -->
+            <g transform="translate(534, 72)">
+              <!-- Soft Frosted Circle Backing -->
+              <circle cx="0" cy="0" r="38" fill="rgba(255,255,255,0.78)" stroke="rgba(22,46,99,0.08)" stroke-width="1" />
+              <!-- Left Ring (Warm Gold / Light Red) -->
+              <circle cx="-11" cy="4" r="18" fill="none" stroke="#E56B6F" stroke-width="3.6" />
+              <!-- Right Ring (Royal Blue) -->
+              <circle cx="11" cy="4" r="18" fill="none" stroke="#162E63" stroke-width="3.6" />
+              <!-- Diamond on Right Ring -->
+              <polygon points="11,-23 18,-16 11,-9 4,-16" fill="#FDE6D2" stroke="#162E63" stroke-width="2.1" stroke-linejoin="round" />
+              <!-- Sparkle Rays Above Diamond -->
+              <g stroke="#D19A56" stroke-width="2" stroke-linecap="round">
+                <line x1="11" y1="-31" x2="11" y2="-27" />
+                <line x1="0" y1="-26" x2="3" y2="-23" />
+                <line x1="22" y1="-26" x2="19" y2="-23" />
+              </g>
+              <!-- Handwritten Label Below Rings -->
+              <text x="0" y="54" text-anchor="middle" fill="#162E63" font-family="Caveat, cursive" font-size="24" font-weight="700">Forever</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Date & Venue Details Pill -->
+        <div class="inline-block bg-white/84 backdrop-blur-md border border-royal/20 rounded-2xl px-6 sm:px-9 py-3.5 shadow-[0_10px_28px_rgba(22,46,99,0.08)]">
+          <p class="font-serif text-xl sm:text-3xl font-semibold text-royal wedding-date-full">
+            Tuesday, January 26, 2027
+          </p>
+          <p class="text-xs sm:text-base text-slateink mt-0.5 wedding-venue-full">
+            at Royal Bengal Room, City Centre 1, Kolkata
+          </p>
+        </div>
+      </div>
+
+      <!-- Scenic Spacer Leaving the Realistic Courtyard, Heart Balloon & Couple Completely Clear -->
+      <div class="h-[310px] sm:h-[395px] md:h-[430px] w-full pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Scroll Prompt Pill -->
+      <a href="#countdown-section" class="z-10 inline-flex flex-col items-center gap-0.5 px-5 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-royal/15 text-royal hover:bg-white transition-colors shadow-sm">
+        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] font-semibold">Turn the Page</span>
+        <svg class="w-4 h-4 text-lightred animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         3. LIVE COUNTDOWN ("THE FINAL BELL BEFORE FOREVER")
+         Includes Animated Sandglass with Sand Pouring Down
+         ----------------------------------------------------------------------- -->
+    <section id="countdown-section" class="royal-bg text-paper py-16 sm:py-20 px-4 sm:px-6 relative overflow-hidden">
+      <div class="max-w-4xl mx-auto text-center reveal">
+        <!-- Animated Sandglass (Hourglass) above "Counting down..." -->
+        <div class="flex justify-center mb-4" aria-hidden="true">
+          <svg viewBox="0 0 64 76" class="w-11 h-14 sm:w-12 sm:h-16 drop-shadow-[0_4px_12px_rgba(229,107,111,0.28)]">
+            <g class="hourglass-frame">
+              <!-- Top & Bottom Ornate Caps -->
+              <rect x="12" y="4" width="40" height="5" rx="2.5" fill="#F49CA0" />
+              <rect x="15" y="9" width="34" height="2" rx="1" fill="#E56B6F" />
+              <rect x="12" y="67" width="40" height="5" rx="2.5" fill="#F49CA0" />
+              <rect x="15" y="65" width="34" height="2" rx="1" fill="#E56B6F" />
+
+              <!-- Side Pillars -->
+              <line x1="17" y1="11" x2="17" y2="65" stroke="#F49CA0" stroke-width="1.6" opacity="0.65" />
+              <line x1="47" y1="11" x2="47" y2="65" stroke="#F49CA0" stroke-width="1.6" opacity="0.65" />
+
+              <!-- Glass Outline (Upper & Lower Bulbs) -->
+              <path d="M20,11 L44,11 C44,24 35,33 33.5,37.5 C35,42 44,51 44,65 L20,65 C20,51 29,42 30.5,37.5 C29,33 20,24 20,11 Z" fill="rgba(255,255,255,0.08)" stroke="#FDFBF8" stroke-width="1.6" stroke-linejoin="round" />
+
+              <!-- Upper Sand Reservoir (Smoothly Drains Down) -->
+              <g class="hourglass-sand-top">
+                <path d="M22.5,18 L41.5,18 C40.5,27 34.5,34 32,37 C29.5,34 23.5,27 22.5,18 Z" fill="#F49CA0" />
+              </g>
+
+              <!-- Falling Fine Sand Stream Pouring Through Neck -->
+              <line x1="32" y1="37" x2="32" y2="63" stroke="#F8C4C6" stroke-width="1.7" stroke-linecap="round" class="hourglass-stream" />
+
+              <!-- Lower Sand Mound (Smoothly Builds Up) -->
+              <g class="hourglass-sand-bottom">
+                <path d="M22,64 C24,55 29,51 32,50 C35,51 40,55 42,64 Z" fill="#E56B6F" />
+              </g>
+
+              <!-- Delicate Glass Highlights -->
+              <path d="M23.5,15 C24,22 26,27 28.5,31" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+              <path d="M24,60 C24.5,54 26.5,49 28.5,45" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" opacity="0.4" />
+            </g>
+          </svg>
+        </div>
+
+        <span class="font-hand text-2xl sm:text-3xl text-softred block">Counting down to the happiest bell...</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-semibold mt-1 tracking-wide" id="countdown-heading">
+          Until we say I do
+        </h2>
+
+        <div id="countdown-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 mt-10 max-w-2xl mx-auto">
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
+            <div id="cd-days" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
+            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Days</div>
+          </div>
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
+            <div id="cd-hours" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
+            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Hours</div>
+          </div>
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
+            <div id="cd-minutes" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
+            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Minutes</div>
+          </div>
+          <div class="bg-royaldeep/75 border border-softred/35 rounded-2xl p-4 sm:p-6 shadow-inner">
+            <div id="cd-seconds" class="font-serif text-4xl sm:text-5xl font-bold text-softred">00</div>
+            <div class="text-xs uppercase tracking-[0.22em] text-paper/75 mt-2">Seconds</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         4. THE COUPLE ("THESE KIDS ARE GETTING MARRIED!" POLAROIDS + YEARBOOK DETAILS)
+         ----------------------------------------------------------------------- -->
+    <section id="couple-section" class="py-20 sm:py-28 px-4 sm:px-6 diamond-paper">
+      <div class="max-w-5xl mx-auto">
+        <!-- Reference-Style Header: THESE KIDS ARE getting married! -->
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14 reveal">
+          <p class="text-sm sm:text-base uppercase tracking-[0.34em] text-royal font-medium">
+            THESE KIDS ARE
+          </p>
+          <h2 class="font-script text-5xl sm:text-6xl md:text-7xl text-royal font-semibold mt-1 leading-tight">
+            getting married!
+          </h2>
+        </div>
+
+        <!-- Tilted Vintage Childhood Polaroids (Only First Name Below Each Photo) -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-10 sm:gap-10 md:gap-14 reveal">
+          <!-- Groom Childhood Polaroid (Tilted Left) -->
+          <div class="bg-white p-3.5 pb-5 sm:p-4 sm:pb-6 rounded-[4px] border border-royal/10 shadow-[0_20px_48px_rgba(22,46,99,0.14)] w-[280px] sm:w-[310px] md:w-[330px] transform -rotate-3 hover:rotate-0 hover:scale-[1.02] transition-all duration-500">
+            <div id="groom-avatar" class="w-full aspect-[4/4.6] bg-[#EAE3D5] overflow-hidden relative">
+              <!-- Default Vintage 90s Childhood Photo Illustration (Replaced automatically if groom.photoUrl is set) -->
+              <svg viewBox="0 0 300 345" class="w-full h-full" role="img" aria-label="Childhood portrait of Pratik">
+                <defs>
+                  <linearGradient id="stoneSteps" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#9A9285" />
+                    <stop offset="100%" stop-color="#C8C1B4" />
+                  </linearGradient>
+                </defs>
+                <!-- Vintage Stone Terrace Background -->
+                <rect width="300" height="345" fill="url(#stoneSteps)" />
+                <g stroke="#7A7367" stroke-width="1.5" opacity="0.55">
+                  <line x1="0" y1="52" x2="300" y2="44" />
+                  <line x1="0" y1="98" x2="300" y2="90" />
+                  <line x1="0" y1="146" x2="300" y2="138" />
+                  <line x1="0" y1="196" x2="300" y2="188" />
+                  <line x1="0" y1="252" x2="300" y2="244" />
+                  <line x1="0" y1="304" x2="300" y2="296" />
+                </g>
+                <!-- Cute Toy Airplane Beside Him -->
+                <g transform="translate(206, 206)">
+                  <ellipse cx="32" cy="24" rx="22" ry="12" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" />
+                  <polygon points="10,24 54,24 44,12 20,12" fill="#E56B6F" />
+                  <rect x="28" y="4" width="8" height="10" rx="2" fill="#162E63" />
+                  <circle cx="24" cy="36" r="4" fill="#334155" />
+                  <circle cx="42" cy="36" r="4" fill="#334155" />
+                </g>
+                <!-- Little Boy Sitting on Steps in Royal Blue Shirt -->
+                <g transform="translate(66, 74)">
+                  <!-- Pants & Shoes -->
+                  <path d="M32,126 L112,126 L124,188 L98,194 L82,158 L64,196 L34,192 Z" fill="#192130" />
+                  <ellipse cx="48" cy="202" rx="16" ry="11" fill="#0F172A" />
+                  <ellipse cx="114" cy="196" rx="16" ry="11" fill="#0F172A" />
+                  <!-- Bright Royal Blue Collared Shirt -->
+                  <path d="M24,62 C32,48 52,44 72,44 C92,44 112,48 120,62 L134,114 L112,122 L106,130 L34,130 L28,120 L10,114 Z" fill="#1F64B4" stroke="#162E63" stroke-width="1.5" />
+                  <path d="M56,46 L72,62 L88,46" fill="#3B82D6" stroke="#162E63" stroke-width="1.3" />
+                  <!-- Cute Pocket & Badge -->
+                  <rect x="84" y="76" width="18" height="18" rx="3" fill="#FFFFFF" opacity="0.85" />
+                  <circle cx="52" cy="86" r="11" fill="#0F294D" opacity="0.65" />
+                  <!-- Hands -->
+                  <circle cx="18" cy="122" r="9" fill="#E5B994" />
+                  <circle cx="122" cy="120" r="9" fill="#E5B994" />
+                  <!-- Head & Joyful Smile -->
+                  <circle cx="72" cy="28" r="24" fill="#E7BC96" />
+                  <path d="M47,24 C47,4 97,4 97,24 C92,15 80,12 70,13 C58,14 52,18 47,24 Z" fill="#1C1B22" />
+                  <circle cx="63" cy="28" r="2.6" fill="#1C1B22" />
+                  <circle cx="81" cy="28" r="2.6" fill="#1C1B22" />
+                  <path d="M64,38 Q72,44 80,38" fill="none" stroke="#8C4A3A" stroke-width="2" stroke-linecap="round" />
+                </g>
+                <!-- Subtle Warm Vintage Film Wash -->
+                <rect width="300" height="345" fill="#F5E6CC" opacity="0.16" />
+              </svg>
+            </div>
+            <!-- Only First Name Below Polaroid -->
+            <p class="font-script text-4xl sm:text-[2.6rem] text-royal text-center mt-3 leading-none groom-first">
+              Pratik
+            </p>
+          </div>
+
+          <!-- Bride Childhood Polaroid (Tilted Right) -->
+          <div class="bg-white p-3.5 pb-5 sm:p-4 sm:pb-6 rounded-[4px] border border-royal/10 shadow-[0_20px_48px_rgba(22,46,99,0.14)] w-[280px] sm:w-[310px] md:w-[330px] transform rotate-3 hover:rotate-0 hover:scale-[1.02] transition-all duration-500">
+            <div id="bride-avatar" class="w-full aspect-[4/4.6] bg-[#EAE1D6] overflow-hidden relative">
+              <!-- Default Vintage 90s Childhood Photo Illustration (Replaced automatically if bride.photoUrl is set) -->
+              <svg viewBox="0 0 300 345" class="w-full h-full" role="img" aria-label="Childhood portrait of Anwesha">
+                <!-- Cozy Retro Home Interior Background -->
+                <rect width="300" height="260" fill="#D5C5B5" />
+                <rect x="206" y="0" width="94" height="260" fill="#B79E88" />
+                <line x1="206" y1="0" x2="206" y2="260" stroke="#8F755F" stroke-width="2" />
+                <!-- Retro Mosaic Floor -->
+                <rect y="258" width="300" height="87" fill="#9E9A96" />
+                <g fill="#7A7672" opacity="0.45">
+                  <circle cx="44" cy="284" r="3" /><circle cx="96" cy="306" r="4" /><circle cx="152" cy="288" r="3" />
+                  <circle cx="218" cy="316" r="4" /><circle cx="268" cy="286" r="3" /><circle cx="122" cy="330" r="3" />
+                </g>
+                <!-- Vintage Wooden Desk & Royal Blue Telephone Base -->
+                <path d="M0,214 L88,214 C96,214 102,222 102,232 L102,345 L0,345 Z" fill="#8B5A2B" stroke="#5E3A18" stroke-width="1.6" />
+                <rect x="6" y="194" width="66" height="22" rx="6" fill="#162E63" />
+
+                <!-- Little Girl Smiling & Holding Royal Blue Telephone Receiver -->
+                <g transform="translate(88, 114)">
+                  <!-- Pastel Cream/Yellow Trousers & Shoes -->
+                  <rect x="44" y="142" width="24" height="58" rx="8" fill="#F6E9A8" stroke="#D1BF77" stroke-width="1.2" />
+                  <rect x="74" y="142" width="24" height="58" rx="8" fill="#F6E9A8" stroke="#D1BF77" stroke-width="1.2" />
+                  <ellipse cx="56" cy="204" rx="14" ry="8" fill="#162E63" />
+                  <ellipse cx="86" cy="204" rx="14" ry="8" fill="#162E63" />
+
+                  <!-- Cozy Pastel Yellow Sweatshirt -->
+                  <path d="M36,78 C44,68 58,64 72,64 C86,64 100,68 108,78 L126,110 L108,120 L104,146 L38,146 L34,114 L4,106 L10,88 Z" fill="#FAF0B8" stroke="#D6C682" stroke-width="1.4" stroke-linejoin="round" />
+
+                  <!-- Coiled Royal Blue Telephone Cord -->
+                  <path d="M-24,96 Q20,148 76,124 Q102,110 112,72" fill="none" stroke="#162E63" stroke-width="4" stroke-dasharray="5 3" stroke-linecap="round" />
+
+                  <!-- Head, Cute Hair & Big Giggle -->
+                  <circle cx="74" cy="40" r="27" fill="#F0C7A5" />
+                  <path d="M46,38 C46,12 102,12 102,38 C98,26 86,20 74,21 C60,22 51,28 46,38 Z" fill="#1C1A20" />
+                  <circle cx="64" cy="40" r="2.8" fill="#1C1A20" />
+                  <circle cx="84" cy="40" r="2.8" fill="#1C1A20" />
+                  <ellipse cx="74" cy="52" rx="7" ry="6" fill="#C44B50" />
+                  <path d="M68,50 Q74,53 80,50" fill="#FFFFFF" />
+
+                  <!-- Hand Holding Royal Blue Phone Handset to Her Ear -->
+                  <path d="M100,26 L124,42 L108,72 L90,62 Z" fill="#162E63" stroke="#0D1C3E" stroke-width="1.4" stroke-linejoin="round" />
+                  <circle cx="104" cy="60" r="8" fill="#F0C7A5" />
+                </g>
+
+                <!-- Subtle Warm Vintage Film Wash -->
+                <rect width="300" height="345" fill="#F5E6CC" opacity="0.16" />
+              </svg>
+            </div>
+            <!-- Only First Name Below Polaroid -->
+            <p class="font-script text-4xl sm:text-[2.6rem] text-royal text-center mt-3 leading-none bride-first">
+              Anwesha
+            </p>
+          </div>
+        </div>
+
+        <!-- Two Little Pink Hearts Under the Polaroids (Matching Reference) -->
+        <div class="flex items-center justify-center gap-2.5 mt-10 mb-14 reveal" aria-hidden="true">
+          <svg class="w-8 h-8 text-softred drop-shadow-sm" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <svg class="w-8 h-8 text-lightred drop-shadow-sm" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+        </div>
+
+        <!-- Content About Pratik & Anwesha (Placed Cleanly After the Kids Polaroid Photos) -->
+        <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+          <p class="text-xs uppercase tracking-[0.3em] text-deepred font-semibold">Yearbook Roll Call</p>
+          <p class="text-slateink mt-2 text-sm sm:text-base">
+            Two families, many blessings, one unforgettable childhood friendship that bloomed into a lifetime promise.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 items-stretch">
+          <!-- Groom Bio Card -->
+          <article class="reveal bg-white/95 rounded-3xl p-7 sm:p-9 border border-royal/15 shadow-[0_12px_36px_rgba(22,46,99,0.07)] flex flex-col items-center text-center relative overflow-hidden">
+            <span class="absolute top-4 right-5 font-hand text-lg text-deepred bg-blush px-3 py-0.5 rounded-full border border-lightred/30">
+              Roll No. <span id="groom-roll">25</span>
+            </span>
+
+            <h3 id="groom-full-name" class="font-serif text-3xl sm:text-4xl font-semibold text-royal mt-4">
+              Pratik Sahoo
+            </h3>
+            <p class="text-xs uppercase tracking-[0.22em] text-deepred font-semibold mt-2">Son of</p>
+            <p id="groom-parents" class="text-sm sm:text-base text-slateink mt-1 font-medium">
+              Pabitra Mohan Sahoo &amp; Truptirani Sahoo
+            </p>
+
+            <div class="w-12 h-px bg-lightred/50 my-5"></div>
+
+            <p class="font-hand text-2xl text-deepred" id="groom-superlative">
+              &ldquo;Most Likely to Forget His Homework (and Borrow Her Pen)&rdquo;
+            </p>
+            <p id="groom-bio" class="text-sm text-slateink mt-3 leading-relaxed">
+              Backbench cricket captain of Room 11-B who spent more time passing folded paper notes across row three than copying trigonometry off the blackboard.
+            </p>
+          </article>
+
+          <!-- Bride Bio Card -->
+          <article class="reveal bg-white/95 rounded-3xl p-7 sm:p-9 border border-royal/15 shadow-[0_12px_36px_rgba(22,46,99,0.07)] flex flex-col items-center text-center relative overflow-hidden">
+            <span class="absolute top-4 right-5 font-hand text-lg text-deepred bg-blush px-3 py-0.5 rounded-full border border-lightred/30">
+              Roll No. <span id="bride-roll">11</span>
+            </span>
+
+            <h3 id="bride-full-name" class="font-serif text-3xl sm:text-4xl font-semibold text-royal mt-4">
+              Anwesha Patra
+            </h3>
+            <p class="text-xs uppercase tracking-[0.22em] text-deepred font-semibold mt-2">Daughter of</p>
+            <p id="bride-parents" class="text-sm sm:text-base text-slateink mt-1 font-medium">
+              Dr. Dadhichi Patra &amp; Suparna Patra
+            </p>
+
+            <div class="w-12 h-px bg-lightred/50 my-5"></div>
+
+            <p class="font-hand text-2xl text-deepred" id="bride-superlative">
+              &ldquo;Class Monitor Who Secretly Kept Every Single Note&rdquo;
+            </p>
+            <p id="bride-bio" class="text-sm text-slateink mt-3 leading-relaxed">
+              Neat-handwriting champion with color-coded pens who always pretended to be annoyed when he asked for notes—yet always kept an extra blue pen ready.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         5. STORY TIMELINE ("HOW SCHOOL KIDS TURNED TO SOULMATES")
+         Styled like a ruled school notebook with light-red margin line
+         ----------------------------------------------------------------------- -->
+    <section id="story-section" class="py-20 sm:py-28 px-4 sm:px-6 bg-blush/65 border-y border-lightred/20">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.3em] text-deepred font-semibold">Before the Vows</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-royal mt-2">
+            From Schoolmates to Soulmates
+          </h2>
+          <p class="font-hand text-2xl text-slateink mt-2">
+            Chapters written together, from classroom benches all the way to forever...
+          </p>
+        </div>
+
+        <!-- Notebook Container -->
+        <div class="notebook-paper rounded-3xl border border-royal/20 shadow-[0_18px_50px_rgba(22,46,99,0.08)] relative overflow-hidden p-6 sm:p-10 md:pl-20">
+          <!-- Classic Light-Red Margin Line -->
+          <div class="hidden md:block absolute top-0 bottom-0 left-12 w-px bg-lightred/55"></div>
+          <div class="hidden md:block absolute top-0 bottom-0 left-[52px] w-px bg-lightred/25"></div>
+
+          <!-- Notebook Hole Punches (Desktop decorative detail) -->
+          <div class="hidden md:flex flex-col justify-around absolute top-10 bottom-10 left-3.5 pointer-events-none">
+            <span class="w-4 h-4 rounded-full bg-blush border border-royal/25 shadow-inner"></span>
+            <span class="w-4 h-4 rounded-full bg-blush border border-royal/25 shadow-inner"></span>
+            <span class="w-4 h-4 rounded-full bg-blush border border-royal/25 shadow-inner"></span>
+            <span class="w-4 h-4 rounded-full bg-blush border border-royal/25 shadow-inner"></span>
+            <span class="w-4 h-4 rounded-full bg-blush border border-royal/25 shadow-inner"></span>
+          </div>
+
+          <!-- Dynamic Timeline Rendered via JS from WEDDING_CONFIG -->
+          <div id="story-timeline" class="relative space-y-10 sm:space-y-12">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         6. THE WEDDING JOURNEY ("OUR WEDDING TIMETABLE")
+         ----------------------------------------------------------------------- -->
+    <section id="events-section" class="py-20 sm:py-28 px-4 sm:px-6 dot-paper">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.3em] text-deepred font-semibold">The Wedding Journey</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-royal mt-2">
+            Our Wedding Timetable
+          </h2>
+          <p class="text-slateink mt-3 text-sm sm:text-base">
+            Walk with us, function to function, to the sacred hour.
+          </p>
+        </div>
+
+        <!-- Event Cards Grid (Clean Framed Invitation Cards Populated via WEDDING_CONFIG) -->
+        <div id="events-list" class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         7. YEARBOOK SCRAPBOOK GALLERY (Polaroid Memory Board)
+         ----------------------------------------------------------------------- -->
+    <section id="gallery-section" class="py-20 sm:py-28 px-4 sm:px-6 royal-bg text-paper relative overflow-hidden">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-xs uppercase tracking-[0.3em] text-softred font-semibold">Yearbook Memories</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-paper mt-2">
+            Little Moments, Big Forever
+          </h2>
+          <p class="font-hand text-2xl text-softred/95 mt-2">
+            Tap any polaroid to inspect the memory up close
+          </p>
+        </div>
+
+        <div id="scrapbook-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Populated dynamically with Polaroid cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------------
+         8. CLOSING BLESSING & FOOTER (Clean, No RSVP or Share Link)
+         ----------------------------------------------------------------------- -->
+    <footer class="bg-royaldeep text-paper py-16 px-4 sm:px-6 text-center relative border-t border-softred/25">
+      <div class="max-w-2xl mx-auto space-y-5 reveal">
+        <svg class="w-10 h-10 mx-auto text-lightred" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 21s-7-4.5-9-9.5C1.5 7.5 4.5 4 8 4c2 0 3.4 1.1 4 2.4C12.6 5.1 14 4 16 4c3.5 0 6.5 3.5 5 7.5-2 5-9 9.5-9 9.5z" />
+        </svg>
+
+        <p class="font-serif text-2xl sm:text-3xl italic text-paper/95">
+          We await your gracious presence and your warmest blessings
+        </p>
+
+        <p class="font-hand text-3xl text-softred">
+          #SchoolmatesToSoulmates &middot; <span class="groom-first">Pratik</span> &amp; <span class="bride-first">Anwesha</span>
+        </p>
+
+        <p class="text-sm tracking-[0.3em] uppercase text-softred/85 pt-2">
+          || Shubhamastu ||
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =========================================================================
+       MODAL: SCRAPBOOK POLAROID LIGHTBOX
+       ========================================================================= -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-royaldeep/85 backdrop-blur-sm p-4">
+    <div class="bg-paper max-w-lg w-full rounded-2xl p-4 sm:p-6 shadow-2xl relative border border-softred/35">
+      <button
+        id="close-lightbox-modal"
+        type="button"
+        aria-label="Close photo"
+        class="absolute -top-3 -right-3 w-10 h-10 rounded-full bg-lightred text-white font-bold text-lg shadow-lg hover:bg-deepred flex items-center justify-center cursor-pointer"
+      >
+        &times;
+      </button>
+      <div id="lightbox-media" class="w-full aspect-[4/3] rounded-xl overflow-hidden bg-blush flex items-center justify-center"></div>
+      <div class="mt-4 text-center">
+        <p id="lightbox-year" class="text-xs uppercase tracking-[0.25em] text-deepred font-semibold"></p>
+        <p id="lightbox-caption" class="font-hand text-3xl text-royal mt-1"></p>
+        <p id="lightbox-note" class="text-sm text-slateink mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       JAVASCRIPT: EASY CUSTOMIZATION CONFIG + ENVELOPE + MUSIC + ANIMATION
+       ========================================================================= -->
+  <script>
+    /* =========================================================================
+       1. EASY CUSTOMIZATION CONFIG (EDIT DETAILS HERE BEFORE HOSTING ON GITHUB)
+       ========================================================================= */
+    const WEDDING_CONFIG = {
+      groom: {
+        firstName: "Pratik",
+        fullName: "Pratik Sahoo",
+        rollNo: "25",
+        parents: "Mr. Pabitra Mohan Sahoo & Mrs. Truptirani Sahoo",
+        superlative: "\u201cThe Boy with Few Words and One Favourite Person to Talk To\u201d",
+        bio: "Rational by nature, kind at heart and calm in every storm, Pratik is the voice of reason behind their adventures. He also happens to be an expert at catching Anwesha's little bluffs — and enjoying the blush that follows!",
+        photoUrl: "" // Optional: paste a childhood photo URL or relative path like "./pratik-kid.jpg"
+      },
+      bride: {
+        firstName: "Anwesha",
+        fullName: "Anwesha Patra",
+        rollNo: "11",
+        parents: "Dr. Dadhichi Kumar Patra & Mrs. Suparna Patra",
+        superlative: "\u201cThe Girl with Endless Stories and One Permanent Listener\u201d",
+        bio: "A creative soul with an eye for fashion and a plan for everything, Anwesha brings colour, laughter and a little extra excitement to every adventure. She is the happiest when her little antics earn a smile or laugh from Pratik.",
+        photoUrl: "" // Optional: paste a childhood photo URL or relative path like "./anwesha-kid.jpg"
+      },
+      weddingDateISO: "2027-01-26T10:00:00+05:30",
+      weddingDateDisplay: "Tuesday, January 26, 2027",
+      venueDisplay: "at Royal Bengal Room, City Centre 1, Kolkata",
+      heroBackgroundImageUrl: "", // Optional: drop a real background photo (e.g. "./hero-bg.jpg") in your GitHub repo to override the built-in golden-hour painting
+      story: [
+        {
+          chapter: "Period 01",
+          year: "2014 \u2022 The Beginning of Us",
+          title: "The Borrowed Blue Pen",
+          icon: "pencil",
+          text: "It started with a missing pen during a surprise Math test. She passed hers across the aisle with a dramatic eye-roll; he never quite gave it back—and somehow won a friend for life."
+        },
+        {
+          chapter: "Period 02",
+          year: "2015 \u2022 The Trip That Started It All",
+          title: "Somewhere Between Friendship & Love ",
+          icon: "trip",
+          text: "Packed bags, a city waiting to be explored and memories that would stand the test of time. What started as a fun school trip quietly became one of their most cherished moments."
+        },
+        {
+          chapter: "Period 03",
+          year: "2016 \u2022 The Years of Distance",
+          title: "Miles Apart, Always Connected",
+          icon: "distance",
+          text: "Different campuses, careers, and cities brought miles between them, never distance—just years of reunions and finding home in every conversation."
+        },
+        {
+          chapter: "Period 04",
+          year: "2027 \u2022 The Wedding",
+          title: "And So, Forever Begins",
+          icon: "rings",
+          text: "Twelve years of memories, countless milestones and a promise made for forever — now celebrated with the people who have been part of their journey."
+        }
+      ],
+      events: [
+        {
+          icon: "mehendi",
+          title: "Mehendi",
+          dateShort: "MON \u00b7 25 JAN 2027",
+          time: "11:00 AM",
+          venue: "Rajwada Banquet & Lawn, Synthesis Business Park",
+          dressCode: "Evergreen & Bohemian",
+          mapUrl: "https://maps.app.goo.gl/NKAXRFrxg89WzD1r6"
+        },
+        {
+          icon: "sangeet",
+          title: "Sangeet",
+          dateShort: "MON \u00b7 25 JAN 2027",
+          time: "7:30 PM",
+          venue: "Rajwada Banquet & Lawn, Synthesis Business Park",
+          dressCode: "Sparkling & Shimmering Glam",
+          mapUrl: "https://maps.app.goo.gl/NKAXRFrxg89WzD1r6"
+        },
+        {
+          icon: "haldi",
+          title: "Haldi",
+          dateShort: "TUE \u00b7 26 JAN 2027",
+          time: "10:00 AM",
+          venue: "Royal Bengal Room, City Centre 1",
+          dressCode: "Marigold Yellow & Ivory",
+          mapUrl: "https://maps.app.goo.gl/C5udkEbpX28XiVTr8"
+        },
+        {
+          icon: "wedding",
+          title: "The Wedding",
+          dateShort: "TUE \u00b7 26 JAN 2027",
+          time: "6:30 PM",
+          venue: "Royal Bengal Room, City Centre 1",
+          dressCode: "Traditional Ethnic Elegance",
+          mapUrl: "https://maps.app.goo.gl/C5udkEbpX28XiVTr8"
+        },
+        {
+          icon: "reception",
+          title: "Reception",
+          dateShort: "FRI \u00b7 29 JAN 2027",
+          time: "8:00 PM",
+          venue: "The Crown, Nayapalli",
+          dressCode: "Formal & Festive Elegance",
+          mapUrl: "https://maps.app.goo.gl/9TsKs2A4NgjZFvJH8"
+        }
+      ],
+      scrapbook: [
+        {
+          year: "2014",
+          caption: "Our School-Day Story",
+          note: "From class 11-B and after-school hangouts to growing up hand in hand.",
+          illustrationType: "desk",
+          photoUrl: ""
+        },
+        {
+          year: "2018",
+          caption: "Our Culinary Adventures",
+          note: "Exploring different cuisines, sharing every plate, and savouring our favourite flavours together.",
+          illustrationType: "notes",
+          photoUrl: ""
+        },
+        {
+          year: "2022",
+          caption: "Wanderlust for Two",
+          note: "Collecting passport stamps, sunny smiles, and unforgettable adventures side by side.",
+          illustrationType: "farewell",
+          photoUrl: ""
+        },
+        {
+          year: "2024",
+          caption: "She Said Yes!",
+          note: "One sparkling ring, a beaming smile, and the night forever became official.",
+          illustrationType: "coffee",
+          photoUrl: ""
+        },
+        {
+          year: "2026",
+          caption: "Two Families, One Heart",
+          note: "Where two wonderful worlds came together to celebrate and bless our union.",
+          illustrationType: "proposal",
+          photoUrl: ""
+        },
+        {
+          year: "2027",
+          caption: "Forever Starts Jan 26",
+          note: "Caught in that quiet look knowing the very best chapters are still ahead.",
+          illustrationType: "forever",
+          photoUrl: ""
+        }
+      ]
+    };
+
+    /* =========================================================================
+       2. UTILITY HELPERS & PERSONALIZATION (?to=GuestName)
+       ========================================================================= */
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function getGuestNameFromURL() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const raw = params.get("to") || params.get("guest") || "";
+        const cleaned = raw.trim().slice(0, 60);
+        return cleaned || "Guest";
+      } catch (e) {
+        return "Guest";
+      }
+    }
+
+    function getStoryIconSVG(type) {
+      switch (type) {
+        case "pencil":
+          return `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9" stroke-linecap="round"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" stroke-linejoin="round"/></svg>`;
+        case "trip":
+          // Travel suitcase icon matching "Packed bags, a city waiting to be explored"
+          return `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="9" y1="7" x2="9" y2="20"/><line x1="15" y1="7" x2="15" y2="20"/></svg>`;
+        case "distance":
+          // Two map pins linked by a dotted arc matching "Miles Apart, Always Connected"
+          return `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15C6 15 2.5 11.7 2.5 9a3.5 3.5 0 1 1 7 0c0 2.7-3.5 6-3.5 6z"/><circle cx="6" cy="9" r="1" fill="currentColor"/><path d="M18 15C18 15 14.5 11.7 14.5 9a3.5 3.5 0 1 1 7 0c0 2.7-3.5 6-3.5 6z"/><circle cx="18" cy="9" r="1" fill="currentColor"/><path d="M6.5 17.5Q12 20.8 17.5 17.5" stroke-dasharray="2.2 2.2"/></svg>`;
+        default:
+          return `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9.5" cy="13.5" r="5.5"/><circle cx="15.5" cy="13.5" r="5.5"/><path d="M15.5 5l1.5 2-1.5 1.5L14 7l1.5-2z"/></svg>`;
+      }
+    }
+
+    // Bespoke ceremonial emblem icons for the framed Event Cards
+    function getEventIconSVG(type) {
+      switch (type) {
+        case "mehendi":
+          // Delicate lotus / henna motif
+          return `
+            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 10C20 17 19 25 24 33C29 25 28 17 24 10Z" fill="#F49CA0" stroke="#162E63" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M24 33C17 31 12 24 12 16C18 18 22 24 24 33Z" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M24 33C31 31 36 24 36 16C30 18 26 24 24 33Z" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M16 36C20 38 28 38 32 36" stroke="#E56B6F" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="22" r="2" fill="#162E63"/>
+            </svg>`;
+        case "sangeet":
+          // Traditional celebratory dholak drum (matching reference emblem style)
+          return `
+            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="11" y="16" width="26" height="16" rx="6" fill="#F49CA0" stroke="#162E63" stroke-width="1.8"/>
+              <ellipse cx="14" cy="24" rx="4" ry="8" fill="#FFFDF9" stroke="#162E63" stroke-width="1.8"/>
+              <ellipse cx="34" cy="24" rx="4" ry="8" fill="#FFFDF9" stroke="#162E63" stroke-width="1.8"/>
+              <path d="M17 17L24 31L31 17" stroke="#162E63" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M17 31L24 17L31 31" stroke="#C44B50" stroke-width="1.2" stroke-linejoin="round" opacity="0.8"/>
+              <path d="M35 11V14M38 9L35 11" stroke="#E56B6F" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>`;
+        case "haldi":
+          // Traditional turmeric katori bowl with mango leaves on top (matching Haldi reference)
+          return `
+            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 19C20 14 17 14 14 16C17 18 20 19 24 19Z" fill="#5D8C4A" stroke="#162E63" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M24 19C28 14 31 14 34 16C31 18 28 19 24 19Z" fill="#5D8C4A" stroke="#162E63" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M16 22C18 16 30 16 32 22Z" fill="#F3C14B" stroke="#162E63" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M11 22H37C37 31 31.5 36 24 36C16.5 36 11 31 11 22Z" fill="#E6AE36" stroke="#162E63" stroke-width="1.9" stroke-linejoin="round"/>
+              <line x1="16" y1="27" x2="32" y2="27" stroke="#162E63" stroke-width="1.2" opacity="0.65"/>
+              <circle cx="20" cy="25" r="1.2" fill="#162E63"/>
+              <circle cx="28" cy="25" r="1.2" fill="#162E63"/>
+            </svg>`;
+        case "reception":
+          // Celebratory clinking toast flutes with starlight sparkles for the evening reception
+          return `
+            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 15L19 13L21 22C21.6 24.5 20.2 26.8 18 27.3C15.8 27.8 13.7 26.3 13.1 23.8L13 15Z" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
+              <line x1="18.2" y1="27.3" x2="20" y2="35" stroke="#162E63" stroke-width="1.7" stroke-linecap="round"/>
+              <line x1="16" y1="36" x2="23.5" y2="34.2" stroke="#162E63" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M35 15L29 13L27 22C26.4 24.5 27.8 26.8 30 27.3C32.2 27.8 34.3 26.3 34.9 23.8L35 15Z" fill="#F49CA0" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
+              <line x1="29.8" y1="27.3" x2="28" y2="35" stroke="#162E63" stroke-width="1.7" stroke-linecap="round"/>
+              <line x1="32" y1="36" x2="24.5" y2="34.2" stroke="#162E63" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="24" y1="7.5" x2="24" y2="11" stroke="#E56B6F" stroke-width="1.7" stroke-linecap="round"/>
+              <line x1="19.5" y1="9.5" x2="21.2" y2="11.5" stroke="#E56B6F" stroke-width="1.6" stroke-linecap="round"/>
+              <line x1="28.5" y1="9.5" x2="26.8" y2="11.5" stroke="#E56B6F" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>`;
+        default:
+          // Sacred wedding kalash / interlocking vows rings
+          return `
+            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="19" cy="27" r="9" stroke="#E56B6F" stroke-width="2.6"/>
+              <circle cx="29" cy="27" r="9" stroke="#162E63" stroke-width="2.6"/>
+              <polygon points="29,11 33,15 29,19 25,15" fill="#FDE6E7" stroke="#162E63" stroke-width="1.7" stroke-linejoin="round"/>
+              <line x1="29" y1="7" x2="29" y2="9.5" stroke="#E56B6F" stroke-width="1.6" stroke-linecap="round"/>
+              <line x1="23" y1="10" x2="24.5" y2="11.5" stroke="#E56B6F" stroke-width="1.6" stroke-linecap="round"/>
+              <line x1="35" y1="10" x2="33.5" y2="11.5" stroke="#E56B6F" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>`;
+      }
+    }
+
+    function getScrapbookSVG(type) {
+      const wrap = (inner) => `<svg viewBox="0 0 320 240" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+      switch (type) {
+        case "desk":
+          return wrap(`
+            <rect width="320" height="240" fill="#F4F6FB"/>
+            <rect x="34" y="34" width="252" height="122" rx="10" fill="#162E63"/>
+            <rect x="44" y="44" width="232" height="102" rx="6" fill="#1E3A7A"/>
+            <text x="160" y="92" text-anchor="middle" fill="#FDFBF8" font-family="Caveat, cursive" font-size="30">Room 11-B</text>
+            <text x="160" y="124" text-anchor="middle" fill="#F49CA0" font-family="Caveat, cursive" font-size="22">Roll 25 + Roll 11</text>
+            <rect x="76" y="176" width="168" height="16" rx="4" fill="#E56B6F"/>
+            <rect x="96" y="192" width="12" height="32" rx="3" fill="#162E63"/>
+            <rect x="212" y="192" width="12" height="32" rx="3" fill="#162E63"/>
+          `);
+        case "notes":
+          return wrap(`
+            <rect width="320" height="240" fill="#FDF1F2"/>
+            <rect x="52" y="34" width="150" height="172" rx="8" fill="#FFFFFF" stroke="#162E63" stroke-width="2.5" transform="rotate(-6 127 120)"/>
+            <line x1="76" y1="74" x2="174" y2="64" stroke="#E56B6F" stroke-width="2"/>
+            <line x1="78" y1="98" x2="176" y2="88" stroke="#CBD5E1" stroke-width="2"/>
+            <line x1="80" y1="122" x2="168" y2="112" stroke="#CBD5E1" stroke-width="2"/>
+            <path d="M126 146c0-5 7-8 10-3 3-5 10-2 10 3 0 7-10 13-10 13s-10-6-10-13z" fill="#E56B6F"/>
+            <polygon points="194,104 282,58 228,136" fill="#FFFFFF" stroke="#162E63" stroke-width="2.5" stroke-linejoin="round"/>
+            <polygon points="228,136 282,58 242,154" fill="#F49CA0" stroke="#162E63" stroke-width="2.5" stroke-linejoin="round"/>
+          `);
+        case "farewell":
+          return wrap(`
+            <rect width="320" height="240" fill="#EEF3FA"/>
+            <circle cx="160" cy="116" r="72" fill="#FDF1F2"/>
+            <polygon points="160,64 242,98 160,132 78,98" fill="#162E63"/>
+            <path d="M108,112 v36 c16,18 88,18 104,0 v-36" fill="#2A4B94"/>
+            <line x1="234" y1="102" x2="234" y2="152" stroke="#E56B6F" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="234" cy="156" r="7" fill="#E56B6F"/>
+            <text x="160" y="206" text-anchor="middle" fill="#162E63" font-family="Caveat, cursive" font-size="28" font-weight="700">Apeejay Class of 2016</text>
+          `);
+        case "coffee":
+          return wrap(`
+            <rect width="320" height="240" fill="#FAF4EA"/>
+            <path d="M98,110 h54 v54 a20,20 0 0 1 -20,20 h-14 a20,20 0 0 1 -20,-20 z" fill="#162E63"/>
+            <path d="M152,124 h12 a10,10 0 0 1 0,20 h-12" fill="none" stroke="#162E63" stroke-width="4"/>
+            <path d="M178,110 h54 v54 a20,20 0 0 1 -20,20 h-14 a20,20 0 0 1 -20,-20 z" fill="#E56B6F"/>
+            <path d="M232,124 h12 a10,10 0 0 1 0,20 h-12" fill="none" stroke="#E56B6F" stroke-width="4"/>
+            <path d="M122,94 q-6,-14 6,-24 M202,94 q6,-14 -6,-24" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M152,72c0-5 7-8 10-3 3-5 10-2 10 3 0 7-10 14-10 14s-10-7-10-14z" fill="#E56B6F"/>
+          `);
+        case "proposal":
+          return wrap(`
+            <rect width="320" height="240" fill="#102148"/>
+            <circle cx="160" cy="126" r="64" fill="#1E3A7A" opacity="0.65"/>
+            <circle cx="160" cy="138" r="36" fill="none" stroke="#F49CA0" stroke-width="8"/>
+            <polygon points="160,72 178,94 160,112 142,94" fill="#FFFFFF" stroke="#E56B6F" stroke-width="2.5"/>
+            <g stroke="#F49CA0" stroke-width="2.5" stroke-linecap="round">
+              <line x1="160" y1="48" x2="160" y2="60"/>
+              <line x1="126" y1="68" x2="136" y2="76"/>
+              <line x1="194" y1="68" x2="184" y2="76"/>
+            </g>
+            <text x="160" y="212" text-anchor="middle" fill="#FDFBF8" font-family="Caveat, cursive" font-size="28">She Checked YES!</text>
+          `);
+        default:
+          return wrap(`
+            <rect width="320" height="240" fill="#FDF1F2"/>
+            <circle cx="132" cy="120" r="42" fill="none" stroke="#162E63" stroke-width="7"/>
+            <circle cx="188" cy="120" r="42" fill="none" stroke="#E56B6F" stroke-width="7"/>
+            <path d="M150,58c0-6 8-9 11-4 3-5 11-2 11 4 0 8-11 16-11 16s-11-8-11-16z" fill="#E56B6F"/>
+            <text x="160" y="206" text-anchor="middle" fill="#162E63" font-family="Cormorant Garamond, serif" font-size="24" font-weight="700">26 January 2027</text>
+          `);
+      }
+    }
+
+    /* =========================================================================
+       3. POPULATE ALL DYNAMIC INVITATION SECTIONS
+       ========================================================================= */
+    function populateInvitationContent() {
+      const guestName = getGuestNameFromURL();
+      document.querySelectorAll(".guest-name-slot").forEach((el) => {
+        el.textContent = guestName;
+      });
+
+      document.querySelectorAll(".groom-first").forEach((el) => {
+        el.textContent = WEDDING_CONFIG.groom.firstName;
+      });
+      document.querySelectorAll(".bride-first").forEach((el) => {
+        el.textContent = WEDDING_CONFIG.bride.firstName;
+      });
+      document.querySelectorAll(".wedding-date-full").forEach((el) => {
+        el.textContent = WEDDING_CONFIG.weddingDateDisplay;
+      });
+      document.querySelectorAll(".wedding-venue-full").forEach((el) => {
+        el.textContent = WEDDING_CONFIG.venueDisplay;
+      });
+
+      // Optional custom high-res background image override for Hero
+      if (WEDDING_CONFIG.heroBackgroundImageUrl) {
+        const customBg = document.getElementById("hero-custom-bg");
+        const bgCanvas = document.getElementById("hero-bg-canvas");
+        if (customBg) {
+          customBg.src = WEDDING_CONFIG.heroBackgroundImageUrl;
+          customBg.classList.remove("hidden");
+          customBg.onload = () => {
+            if (bgCanvas) bgCanvas.classList.add("hidden");
+          };
+          customBg.onerror = () => {
+            customBg.classList.add("hidden");
+            if (bgCanvas) bgCanvas.classList.remove("hidden");
+          };
+        }
+      }
+
+      // Couple Yearbook Profiles
+      const setText = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      };
+      setText("groom-roll", WEDDING_CONFIG.groom.rollNo);
+      setText("groom-full-name", WEDDING_CONFIG.groom.fullName);
+      setText("groom-parents", WEDDING_CONFIG.groom.parents);
+      setText("groom-superlative", WEDDING_CONFIG.groom.superlative);
+      setText("groom-bio", WEDDING_CONFIG.groom.bio);
+
+      setText("bride-roll", WEDDING_CONFIG.bride.rollNo);
+      setText("bride-full-name", WEDDING_CONFIG.bride.fullName);
+      setText("bride-parents", WEDDING_CONFIG.bride.parents);
+      setText("bride-superlative", WEDDING_CONFIG.bride.superlative);
+      setText("bride-bio", WEDDING_CONFIG.bride.bio);
+
+      // Optional custom childhood photos for the tilted Polaroids
+      if (WEDDING_CONFIG.groom.photoUrl) {
+        const groomAvatar = document.getElementById("groom-avatar");
+        if (groomAvatar) {
+          const fallbackSvg = groomAvatar.innerHTML;
+          groomAvatar.innerHTML = `<img src="${escapeHtml(WEDDING_CONFIG.groom.photoUrl)}" alt="${escapeHtml(WEDDING_CONFIG.groom.firstName)}" class="w-full h-full object-cover" />`;
+          const img = groomAvatar.querySelector("img");
+          if (img) img.onerror = () => { groomAvatar.innerHTML = fallbackSvg; };
+        }
+      }
+      if (WEDDING_CONFIG.bride.photoUrl) {
+        const brideAvatar = document.getElementById("bride-avatar");
+        if (brideAvatar) {
+          const fallbackSvg = brideAvatar.innerHTML;
+          brideAvatar.innerHTML = `<img src="${escapeHtml(WEDDING_CONFIG.bride.photoUrl)}" alt="${escapeHtml(WEDDING_CONFIG.bride.firstName)}" class="w-full h-full object-cover" />`;
+          const img = brideAvatar.querySelector("img");
+          if (img) img.onerror = () => { brideAvatar.innerHTML = fallbackSvg; };
+        }
+      }
+
+      // Render Story Timeline inside the Ruled Notebook
+      const storyContainer = document.getElementById("story-timeline");
+      if (storyContainer) {
+        storyContainer.innerHTML = WEDDING_CONFIG.story
+          .map(
+            (item, idx) => `
+            <article class="reveal relative pl-14 sm:pl-16">
+              ${
+                idx < WEDDING_CONFIG.story.length - 1
+                  ? `<span class="story-solid-line pointer-events-none absolute left-[18.5px] top-3 -bottom-12 sm:-bottom-14 z-0" aria-hidden="true"></span>`
+                  : `<span class="story-dash-line pointer-events-none absolute left-[18.5px] top-6 bottom-0 z-0" aria-hidden="true"></span>`
+              }
+              <div class="absolute left-0 -top-2.5 z-10 w-10 h-10 rounded-full bg-royal text-softred flex items-center justify-center shadow-md border-2 border-paper">
+                ${getStoryIconSVG(item.icon)}
+              </div>
+              <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.2em] font-semibold">
+                <span class="px-2.5 py-0.5 rounded-full bg-royal/10 text-royal">${escapeHtml(item.chapter)}</span>
+                <span class="text-deepred">${escapeHtml(item.year)}</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-royal mt-2">
+                ${escapeHtml(item.title)}
+              </h3>
+              <p class="text-sm sm:text-base text-slateink mt-2 leading-relaxed">
+                ${escapeHtml(item.text)}
+              </p>
+            </article>
+          `
+          )
+          .join("");
+      }
+
+      // Render Clean Framed Invitation Event Cards (Icon + Title + Date + Time + Location + Attire)
+      const eventsContainer = document.getElementById("events-list");
+      if (eventsContainer) {
+        eventsContainer.innerHTML = WEDDING_CONFIG.events
+          .map(
+            (ev, idx) => {
+              const isCenteredLast =
+                WEDDING_CONFIG.events.length % 2 === 1 && idx === WEDDING_CONFIG.events.length - 1;
+              return `
+            <article class="reveal relative bg-[#FFFDF9]/95 rounded-2xl px-6 py-9 sm:px-8 sm:py-10 border border-royal/20 shadow-[0_12px_34px_rgba(22,46,99,0.06)] flex flex-col items-center text-center hover:border-lightred/60 transition-all duration-300 ${isCenteredLast ? "sm:col-span-2 sm:w-[calc(50%-1rem)] sm:mx-auto" : ""}">
+              <!-- Delicate Corner Bracket Accents (Matching Reference Card Style) -->
+              <span class="pointer-events-none absolute top-3.5 left-3.5 w-4 h-4 border-t border-l border-lightred/55 rounded-tl-[2px]"></span>
+              <span class="pointer-events-none absolute top-3.5 right-3.5 w-4 h-4 border-t border-r border-lightred/55 rounded-tr-[2px]"></span>
+              <span class="pointer-events-none absolute bottom-3.5 left-3.5 w-4 h-4 border-b border-l border-lightred/55 rounded-bl-[2px]"></span>
+              <span class="pointer-events-none absolute bottom-3.5 right-3.5 w-4 h-4 border-b border-r border-lightred/55 rounded-br-[2px]"></span>
+
+              <!-- Circular Double-Ring Event Emblem -->
+              <div class="w-20 h-20 rounded-full p-1.5 bg-white border border-lightred/45 shadow-[0_6px_18px_rgba(22,46,99,0.09)] flex items-center justify-center">
+                <div class="w-full h-full rounded-full bg-gradient-to-b from-white to-blush/85 border border-royal/12 flex items-center justify-center">
+                  ${getEventIconSVG(ev.icon)}
+                </div>
+              </div>
+
+              <!-- Event Name in Flowing Script -->
+              <h3 class="font-script text-4xl sm:text-[2.6rem] text-royal font-semibold mt-5 leading-tight">
+                ${escapeHtml(ev.title)}
+              </h3>
+
+              <!-- Date -->
+              <p class="text-xs sm:text-[13px] uppercase tracking-[0.26em] text-slateink font-semibold mt-4">
+                ${escapeHtml(ev.dateShort)}
+              </p>
+
+              <!-- Time -->
+              <p class="font-serif text-2xl sm:text-[1.85rem] font-bold text-deepred tracking-wider mt-1.5">
+                ${escapeHtml(ev.time)}
+              </p>
+
+              <!-- Clickable Location -->
+              <a
+                href="${escapeHtml(ev.mapUrl)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group/loc inline-flex flex-col items-center mt-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-lightred rounded-lg px-2 py-0.5"
+              >
+                <span class="font-serif text-xl sm:text-2xl text-royal border-b border-lightred/75 pb-0.5 group-hover/loc:text-deepred group-hover/loc:border-deepred transition-colors">
+                  ${escapeHtml(ev.venue)}
+                </span>
+                <span class="text-xs tracking-[0.14em] text-slateink/85 mt-1.5 group-hover/loc:text-royal transition-colors">
+                  Click for location
+                </span>
+              </a>
+
+              <!-- Attire -->
+              <div class="w-full max-w-[260px] mt-5 pt-3.5 border-t border-royal/10">
+                <p class="text-xs sm:text-[13px] text-slateink leading-snug">
+                  <span class="uppercase tracking-[0.18em] text-deepred font-semibold">Attire:</span>
+                  <span class="text-royal font-medium ml-1">${escapeHtml(ev.dressCode)}</span>
+                </p>
+              </div>
+            </article>
+          `;
+            }
+          )
+          .join("");
+      }
+
+      // Render Scrapbook Polaroid Gallery
+      const scrapbookGrid = document.getElementById("scrapbook-grid");
+      if (scrapbookGrid) {
+        const tilts = ["-rotate-2", "rotate-1", "-rotate-1", "rotate-2", "-rotate-1", "rotate-1"];
+        scrapbookGrid.innerHTML = WEDDING_CONFIG.scrapbook
+          .map((item, idx) => {
+            const mediaHtml = item.photoUrl
+              ? `<img src="${escapeHtml(item.photoUrl)}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`
+              : getScrapbookSVG(item.illustrationType);
+            return `
+              <button
+                type="button"
+                data-scrapbook-index="${idx}"
+                class="reveal scrapbook-card group relative bg-paper text-left p-3.5 pb-5 rounded-md shadow-[0_18px_40px_rgba(4,10,26,0.38)] transform ${tilts[idx % tilts.length]} hover:rotate-0 hover:scale-[1.03] transition-all duration-300 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-softred"
+              >
+                <span class="washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 w-16 h-5 rounded-sm -rotate-2 pointer-events-none"></span>
+                <div class="w-full aspect-[4/3] rounded-sm overflow-hidden bg-blush">
+                  ${mediaHtml}
+                </div>
+                <div class="mt-3 text-center px-1">
+                  <p class="text-[11px] uppercase tracking-[0.25em] text-deepred font-semibold">${escapeHtml(item.year)}</p>
+                  <p class="font-hand text-2xl text-royal mt-0.5 leading-snug">${escapeHtml(item.caption)}</p>
+                </div>
+              </button>
+            `;
+          })
+          .join("");
+
+        scrapbookGrid.querySelectorAll(".scrapbook-card").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.getAttribute("data-scrapbook-index"));
+            openScrapbookLightbox(idx);
+          });
+        });
+      }
+    }
+
+    /* =========================================================================
+       4. LIVE COUNTDOWN TIMER & GENTLE TONE.JS MUSIC-BOX MELODY
+       ========================================================================= */
+    let countdownTimerId = null;
+
+    function startCountdown() {
+      const targetTime = new Date(WEDDING_CONFIG.weddingDateISO).getTime();
+      const daysEl = document.getElementById("cd-days");
+      const hoursEl = document.getElementById("cd-hours");
+      const minutesEl = document.getElementById("cd-minutes");
+      const secondsEl = document.getElementById("cd-seconds");
+      const headingEl = document.getElementById("countdown-heading");
+
+      if (isNaN(targetTime)) return;
+
+      const pad = (n) => String(Math.max(0, Math.floor(n))).padStart(2, "0");
+
+      function update() {
+        const diff = targetTime - Date.now();
+        if (diff <= 0) {
+          if (daysEl) daysEl.textContent = "00";
+          if (hoursEl) hoursEl.textContent = "00";
+          if (minutesEl) minutesEl.textContent = "00";
+          if (secondsEl) secondsEl.textContent = "00";
+          if (headingEl) headingEl.textContent = "The sacred hour has arrived!";
+          if (countdownTimerId) clearInterval(countdownTimerId);
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        if (daysEl) daysEl.textContent = pad(days);
+        if (hoursEl) hoursEl.textContent = pad(hours);
+        if (minutesEl) minutesEl.textContent = pad(minutes);
+        if (secondsEl) secondsEl.textContent = pad(seconds);
+      }
+
+      update();
+      if (countdownTimerId) clearInterval(countdownTimerId);
+      countdownTimerId = setInterval(update, 1000);
+    }
+
+    let isMusicPlaying = false;
+    let musicSynth = null;
+    let musicSequence = null;
+
+    function updateMusicButtonUI(playing) {
+      const btn = document.getElementById("music-toggle-btn");
+      const label = document.getElementById("music-label");
+      if (btn) btn.setAttribute("aria-pressed", playing ? "true" : "false");
+      if (label) label.textContent = playing ? "Music On" : "Music Off";
+    }
+
+    async function startMusic() {
+      if (isMusicPlaying) return;
+      try {
+        if (typeof Tone === "undefined") return;
+        await Tone.start();
+
+        if (!musicSynth) {
+          const reverb = new Tone.Reverb({ decay: 2.8, wet: 0.35 }).toDestination();
+          musicSynth = new Tone.PolySynth(Tone.Synth, {
+            oscillator: { type: "triangle" },
+            envelope: { attack: 0.04, decay: 0.6, sustain: 0.15, release: 1.4 },
+            volume: -14
+          }).connect(reverb);
+
+          // Gentle nostalgic music-box melody
+          const notes = [
+            "E5", "G5", "B5", "A5",
+            "G5", "E5", "D5", null,
+            "C5", "E5", "G5", "F#5",
+            "E5", "D5", "B4", null
+          ];
+
+          musicSequence = new Tone.Sequence(
+            (time, note) => {
+              if (note && musicSynth) {
+                musicSynth.triggerAttackRelease(note, "4n", time);
+              }
+            },
+            notes,
+            "2n"
+          );
+          musicSequence.loop = true;
+          Tone.Transport.bpm.value = 78;
+        }
+
+        if (musicSequence && musicSequence.state !== "started") {
+          musicSequence.start(0);
+        }
+        Tone.Transport.start();
+        isMusicPlaying = true;
+        updateMusicButtonUI(true);
+      } catch (err) {
+        isMusicPlaying = false;
+        updateMusicButtonUI(false);
+      }
+    }
+
+    function stopMusic() {
+      try {
+        if (typeof Tone !== "undefined") {
+          Tone.Transport.pause();
+        }
+      } catch (err) {
+        // Ignore audio context pause errors
+      }
+      isMusicPlaying = false;
+      updateMusicButtonUI(false);
+    }
+
+    function toggleMusic() {
+      if (isMusicPlaying) {
+        stopMusic();
+      } else {
+        startMusic();
+      }
+    }
+
+    /* =========================================================================
+       4B. REALISTIC GOLDEN-HOUR SCHOOL COURTYARD & PAINTERLY COUPLE RENDERER
+       Soft atmospheric lighting, volumetric sunbeams, realistic shaded stone
+       campus architecture with sky-reflecting recessed glass windows, backlit
+       organic foliage, and a non-outlined golden-hour painterly couple
+       ========================================================================= */
+    function createSeededRandom(seed) {
+      let s = seed >>> 0;
+      return function () {
+        s = (s + 0x6d2b79f5) >>> 0;
+        let t = Math.imul(s ^ (s >>> 15), 1 | s);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function renderHeroWatercolorScene() {
+      const canvas = document.getElementById("hero-bg-canvas");
+      const heroSection = document.getElementById("hero");
+      if (!canvas || !heroSection) return;
+
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = heroSection.clientWidth || window.innerWidth;
+      const h = heroSection.clientHeight || window.innerHeight;
+      if (w < 10 || h < 10) return;
+
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const rand = createSeededRandom(20161125);
+
+      function softWash(cx, cy, rx, ry, stops) {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.scale(1, ry / rx);
+        const grad = ctx.createRadialGradient(0, 0, rx * 0.02, 0, 0, rx);
+        stops.forEach(([pos, col]) => grad.addColorStop(pos, col));
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(0, 0, rx, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // -----------------------------------------------------------------------
+      // 1. REALISTIC GOLDEN-HOUR SKY & MULTI-LAYERED VOLUMETRIC CLOUDS
+      // -----------------------------------------------------------------------
+      const skyGrad = ctx.createLinearGradient(0, 0, 0, h * 0.65);
+      skyGrad.addColorStop(0, "#E7D9BE");
+      skyGrad.addColorStop(0.24, "#DFE6EE");
+      skyGrad.addColorStop(0.55, "#F3EFE6");
+      skyGrad.addColorStop(1, "#FAF6EE");
+      ctx.fillStyle = skyGrad;
+      ctx.fillRect(0, 0, w, h);
+
+      // Warm golden afternoon glow from upper-left & soft sunlit horizon
+      softWash(w * 0.18, h * 0.08, w * 0.55, h * 0.34, [
+        [0, "rgba(232, 202, 145, 0.58)"],
+        [0.45, "rgba(241, 222, 185, 0.28)"],
+        [1, "rgba(246, 241, 231, 0)"]
+      ]);
+      softWash(w * 0.85, h * 0.16, w * 0.48, h * 0.3, [
+        [0, "rgba(176, 198, 219, 0.42)"],
+        [0.55, "rgba(202, 217, 232, 0.18)"],
+        [1, "rgba(246, 241, 231, 0)"]
+      ]);
+
+      // Layered realistic soft cloud billows (multi-puff lit tops + cool undersides)
+      const cloudAnchors = [
+        { x: 0.14, y: 0.24, s: 1.05 },
+        { x: 0.36, y: 0.19, s: 0.9 },
+        { x: 0.68, y: 0.22, s: 1.1 },
+        { x: 0.88, y: 0.29, s: 0.95 },
+        { x: 0.5, y: 0.34, s: 1.25 }
+      ];
+      cloudAnchors.forEach((c) => {
+        const baseX = w * c.x;
+        const baseY = h * c.y;
+        const spread = Math.min(w * 0.22, 220) * c.s;
+        for (let k = 0; k < 11; k++) {
+          const ox = baseX + (rand() - 0.5) * spread * 1.5;
+          const oy = baseY + (rand() - 0.5) * spread * 0.42;
+          const r = spread * (0.28 + rand() * 0.35);
+          // Cool subtle shadow underside
+          softWash(ox, oy + r * 0.16, r, r * 0.52, [
+            [0, "rgba(173, 189, 207, 0.22)"],
+            [1, "rgba(173, 189, 207, 0)"]
+          ]);
+          // Sunlit warm ivory puff top
+          softWash(ox - r * 0.12, oy - r * 0.08, r * 0.92, r * 0.48, [
+            [0, "rgba(255, 253, 248, 0.52)"],
+            [0.65, "rgba(252, 248, 238, 0.22)"],
+            [1, "rgba(252, 248, 238, 0)"]
+          ]);
+        }
+      });
+
+      // -----------------------------------------------------------------------
+      // 2. CAMPUS ARCHITECTURAL GEOMETRY (PROPORTIONAL TO SCREEN)
+      // -----------------------------------------------------------------------
+      const cx = w * 0.5;
+      const figScale = Math.max(0.76, Math.min(1.06, Math.min(w / 460, h / 820)));
+      const roofY = Math.max(h * 0.48, h - 375 * figScale);
+      const groundY = Math.min(h - 46, h - 98 * figScale);
+
+      const courtHalfW = Math.max(66, Math.min(138, 108 * figScale));
+      const perspDepthW = Math.max(46, Math.min(115, 76 * figScale));
+
+      const backLeftX = cx - courtHalfW;
+      const backRightX = cx + courtHalfW;
+      const frontLeftX = backLeftX - perspDepthW;
+      const frontRightX = backRightX + perspDepthW;
+
+      const backRoofY = roofY + (groundY - roofY) * 0.22;
+      const backGroundY = groundY - (groundY - roofY) * 0.05;
+
+      // -----------------------------------------------------------------------
+      // 3. REALISTIC SHADED CENTRAL CURVED HIGH-SCHOOL CORRIDOR (ATMOSPHERIC HAZE)
+      // -----------------------------------------------------------------------
+      const backWallGrad = ctx.createLinearGradient(0, backRoofY, 0, backGroundY);
+      backWallGrad.addColorStop(0, "#E7DEC9");
+      backWallGrad.addColorStop(0.55, "#DDD0B6");
+      backWallGrad.addColorStop(1, "#CBBBA0");
+      ctx.fillStyle = backWallGrad;
+      ctx.fillRect(backLeftX - 2, backRoofY, backRightX - backLeftX + 4, backGroundY - backRoofY + 6);
+
+      // Curved recessed gallery corridors with realistic ambient occlusion shadows
+      const tiers = 5;
+      for (let i = 0; i < tiers; i++) {
+        const t0 = i / tiers;
+        const t1 = (i + 1) / tiers;
+        const y0 = backRoofY + (backGroundY - backRoofY) * t0;
+        const y1 = backRoofY + (backGroundY - backRoofY) * t1;
+        const dip0 = 14 * (1 - t0 * 0.55);
+        const dip1 = 14 * (1 - t1 * 0.55);
+
+        // Recessed shadow corridor band
+        ctx.beginPath();
+        ctx.moveTo(backLeftX, y0 + (y1 - y0) * 0.26);
+        ctx.quadraticCurveTo(cx, y0 + (y1 - y0) * 0.26 + dip0, backRightX, y0 + (y1 - y0) * 0.26);
+        ctx.lineTo(backRightX, y0 + (y1 - y0) * 0.72);
+        ctx.quadraticCurveTo(cx, y0 + (y1 - y0) * 0.72 + dip1, backLeftX, y0 + (y1 - y0) * 0.72);
+        ctx.closePath();
+        const recessGrad = ctx.createLinearGradient(backLeftX, 0, backRightX, 0);
+        recessGrad.addColorStop(0, "rgba(112, 99, 82, 0.34)");
+        recessGrad.addColorStop(0.5, "rgba(148, 134, 114, 0.22)");
+        recessGrad.addColorStop(1, "rgba(104, 92, 76, 0.38)");
+        ctx.fillStyle = recessGrad;
+        ctx.fill();
+
+        // Sunlit stone balcony balustrade ledge
+        ctx.beginPath();
+        ctx.moveTo(backLeftX, y0);
+        ctx.quadraticCurveTo(cx, y0 + dip0, backRightX, y0);
+        ctx.strokeStyle = "rgba(255, 250, 238, 0.8)";
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(backLeftX, y0 + 2.2);
+        ctx.quadraticCurveTo(cx, y0 + dip0 + 2.2, backRightX, y0 + 2.2);
+        ctx.strokeStyle = "rgba(128, 110, 84, 0.35)";
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+      }
+
+      // Soft golden-hour atmospheric distance mist over the far curved building
+      const mistGrad = ctx.createLinearGradient(0, backRoofY, 0, backGroundY);
+      mistGrad.addColorStop(0, "rgba(250, 245, 234, 0.42)");
+      mistGrad.addColorStop(1, "rgba(244, 233, 210, 0.16)");
+      ctx.fillStyle = mistGrad;
+      ctx.fillRect(backLeftX, backRoofY, backRightX - backLeftX, backGroundY - backRoofY);
+
+      // -----------------------------------------------------------------------
+      // 4. REALISTIC RECEDING SIDE PERSPECTIVE WINGS (TRUE LIGHT & SHADOW)
+      // -----------------------------------------------------------------------
+      function paintPerspectiveWing(frontX, backX, isRightSide) {
+        // Wall base tone: right side catches warmer afternoon sun, left side sits in gentle cool shade
+        ctx.beginPath();
+        ctx.moveTo(frontX, roofY);
+        ctx.lineTo(backX, backRoofY);
+        ctx.lineTo(backX, backGroundY);
+        ctx.lineTo(frontX, groundY);
+        ctx.closePath();
+
+        const wallGrad = ctx.createLinearGradient(frontX, roofY, backX, backGroundY);
+        if (isRightSide) {
+          wallGrad.addColorStop(0, "#EDE3CE");
+          wallGrad.addColorStop(1, "#D8C9AE");
+        } else {
+          wallGrad.addColorStop(0, "#DCD3C2");
+          wallGrad.addColorStop(1, "#C9BDA9");
+        }
+        ctx.fillStyle = wallGrad;
+        ctx.fill();
+
+        const floors = 5;
+        const bays = 4;
+
+        // Recessed perspective glass windows with sky reflections
+        for (let f = 0; f < floors; f++) {
+          const tf1 = (f + 0.24) / floors;
+          const tf2 = (f + 0.78) / floors;
+          for (let b = 0; b < bays; b++) {
+            const tb1 = (b + 0.16) / bays;
+            const tb2 = (b + 0.84) / bays;
+
+            const x1 = frontX + (backX - frontX) * tb1;
+            const x2 = frontX + (backX - frontX) * tb2;
+            const top1 = roofY + (backRoofY - roofY) * tb1;
+            const bot1 = groundY + (backGroundY - groundY) * tb1;
+            const top2 = roofY + (backRoofY - roofY) * tb2;
+            const bot2 = groundY + (backGroundY - groundY) * tb2;
+
+            const y1 = top1 + (bot1 - top1) * tf1;
+            const y2 = top1 + (bot1 - top1) * tf2;
+            const y3 = top2 + (bot2 - top2) * tf2;
+            const y4 = top2 + (bot2 - top2) * tf1;
+
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y4);
+            ctx.lineTo(x2, y3);
+            ctx.lineTo(x1, y2);
+            ctx.closePath();
+
+            const glassGrad = ctx.createLinearGradient(x1, y1, x2, y3);
+            glassGrad.addColorStop(0, "rgba(74, 88, 108, 0.56)");
+            glassGrad.addColorStop(0.55, "rgba(128, 143, 158, 0.42)");
+            glassGrad.addColorStop(1, "rgba(186, 174, 152, 0.34)");
+            ctx.fillStyle = glassGrad;
+            ctx.fill();
+
+            // Subtle sunlit windowsill highlight
+            ctx.beginPath();
+            ctx.moveTo(x1, y2);
+            ctx.lineTo(x2, y3);
+            ctx.strokeStyle = "rgba(255, 250, 238, 0.65)";
+            ctx.lineWidth = 1.1;
+            ctx.stroke();
+          }
+        }
+
+        // Architectural horizontal floor slabs + cast shadows
+        for (let f = 0; f <= floors; f++) {
+          const tf = f / floors;
+          const fy = roofY + (groundY - roofY) * tf;
+          const by = backRoofY + (backGroundY - backRoofY) * tf;
+
+          ctx.beginPath();
+          ctx.moveTo(frontX, fy);
+          ctx.lineTo(backX, by);
+          ctx.strokeStyle = "rgba(252, 247, 235, 0.78)";
+          ctx.lineWidth = 2.0;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.moveTo(frontX, fy + 2.5);
+          ctx.lineTo(backX, by + 1.8);
+          ctx.strokeStyle = "rgba(116, 98, 74, 0.34)";
+          ctx.lineWidth = 1.6;
+          ctx.stroke();
+        }
+      }
+
+      paintPerspectiveWing(frontLeftX, backLeftX, false);
+      paintPerspectiveWing(frontRightX, backRightX, true);
+
+      // -----------------------------------------------------------------------
+      // 5. FRONT-FACING CLASSIC SANDSTONE SCHOOL BUILDINGS (LEFT & RIGHT WINGS)
+      // -----------------------------------------------------------------------
+      function paintFrontCampusWing(xStart, xEnd, isRightWing) {
+        if (xEnd <= xStart) return;
+        const wingH = groundY - roofY;
+        const floors = 5;
+        const floorH = wingH / floors;
+
+        // Warm sunlit limestone/plaster facade gradient
+        const facadeGrad = ctx.createLinearGradient(xStart, roofY, xEnd, groundY);
+        if (isRightWing) {
+          facadeGrad.addColorStop(0, "#F3EBD8");
+          facadeGrad.addColorStop(0.6, "#E9DEC6");
+          facadeGrad.addColorStop(1, "#D8C8AA");
+        } else {
+          facadeGrad.addColorStop(0, "#EFE6D3");
+          facadeGrad.addColorStop(0.65, "#E2D6BE");
+          facadeGrad.addColorStop(1, "#D2C2A6");
+        }
+        ctx.fillStyle = facadeGrad;
+        ctx.fillRect(xStart, roofY, xEnd - xStart, wingH);
+
+        // Roofline stone parapet + subtle sky edge rim light
+        ctx.fillStyle = "#F8F3E6";
+        ctx.fillRect(xStart, roofY - 4, xEnd - xStart, 5);
+        ctx.fillStyle = "rgba(128, 108, 78, 0.25)";
+        ctx.fillRect(xStart, roofY + 1, xEnd - xStart, 3);
+
+        // Columns & recessed realistic windows
+        const colW = w < 640 ? 48 : 62;
+        const numCols = Math.ceil((xEnd - xStart) / colW);
+
+        for (let c = 0; c < numCols; c++) {
+          const cx0 = isRightWing ? xStart + c * colW : xEnd - (c + 1) * colW;
+
+          // Subtle vertical stone pilaster shadow
+          ctx.fillStyle = "rgba(255, 252, 244, 0.45)";
+          ctx.fillRect(cx0, roofY, 3, wingH);
+          ctx.fillStyle = "rgba(132, 114, 88, 0.16)";
+          ctx.fillRect(cx0 + 3, roofY, 2.5, wingH);
+
+          for (let f = 0; f < floors; f++) {
+            const fy = roofY + f * floorH;
+
+            // Keep top right bay clean for architectural "HIGH SCHOOL" fascia lettering
+            if (isRightWing && f === 0 && c < 3) continue;
+
+            if (f === floors - 1) {
+              // Ground-floor shaded colonnade arches
+              const ax = cx0 + colW * 0.16;
+              const aw = colW * 0.68;
+              const ay = fy + floorH * 0.16;
+              const ah = floorH * 0.84;
+              ctx.save();
+              ctx.beginPath();
+              ctx.moveTo(ax, ay + ah);
+              ctx.lineTo(ax, ay + 10);
+              ctx.quadraticCurveTo(ax + aw * 0.5, ay - 2, ax + aw, ay + 10);
+              ctx.lineTo(ax + aw, ay + ah);
+              ctx.closePath();
+              const archGrad = ctx.createLinearGradient(ax, ay, ax, ay + ah);
+              archGrad.addColorStop(0, "rgba(96, 86, 72, 0.44)");
+              archGrad.addColorStop(1, "rgba(148, 134, 112, 0.2)");
+              ctx.fillStyle = archGrad;
+              ctx.fill();
+              ctx.restore();
+            } else {
+              // Realistic recessed classroom window with reflective blue-gold glass & mullions
+              const padX = colW * 0.15;
+              const wx = cx0 + padX;
+              const wy = fy + floorH * 0.24;
+              const ww = colW - padX * 2;
+              const wh = floorH * 0.54;
+
+              // Outer recessed shadow frame
+              ctx.fillStyle = "rgba(116, 100, 78, 0.34)";
+              ctx.fillRect(wx - 1.5, wy - 1.5, ww + 3, wh + 3);
+
+              // Glass gradient reflecting sky & warm afternoon light
+              const paneGrad = ctx.createLinearGradient(wx, wy, wx + ww, wy + wh);
+              paneGrad.addColorStop(0, "rgba(84, 102, 126, 0.62)");
+              paneGrad.addColorStop(0.45, "rgba(136, 155, 174, 0.48)");
+              paneGrad.addColorStop(1, "rgba(204, 189, 162, 0.45)");
+              ctx.fillStyle = paneGrad;
+              ctx.fillRect(wx, wy, ww, wh);
+
+              // Diagonal soft glass sheen reflection
+              ctx.save();
+              ctx.beginPath();
+              ctx.rect(wx, wy, ww, wh);
+              ctx.clip();
+              ctx.fillStyle = "rgba(255, 252, 245, 0.22)";
+              ctx.beginPath();
+              ctx.moveTo(wx - 4, wy + wh * 0.65);
+              ctx.lineTo(wx + ww * 0.55, wy - 2);
+              ctx.lineTo(wx + ww * 0.82, wy - 2);
+              ctx.lineTo(wx + ww * 0.2, wy + wh + 2);
+              ctx.closePath();
+              ctx.fill();
+              ctx.restore();
+
+              // Crisp cream window muntins & sunlit windowsill
+              ctx.fillStyle = "rgba(244, 236, 218, 0.85)";
+              ctx.fillRect(wx + ww * 0.5 - 0.7, wy, 1.4, wh);
+              ctx.fillRect(wx, wy + wh * 0.34, ww, 1.2);
+              ctx.fillStyle = "#FAF5E8";
+              ctx.fillRect(wx - 2, wy + wh, ww + 4, 2.4);
+            }
+          }
+        }
+
+        // Horizontal cornice bands + soft cast shadow underneath each floor
+        for (let f = 1; f < floors; f++) {
+          const y = roofY + f * floorH;
+          ctx.fillStyle = "#F6EFE0";
+          ctx.fillRect(xStart, y - 1.5, xEnd - xStart, 3.2);
+          const castGrad = ctx.createLinearGradient(0, y + 1.5, 0, y + 8);
+          castGrad.addColorStop(0, "rgba(116, 98, 72, 0.26)");
+          castGrad.addColorStop(1, "rgba(116, 98, 72, 0)");
+          ctx.fillStyle = castGrad;
+          ctx.fillRect(xStart, y + 1.5, xEnd - xStart, 6.5);
+        }
+
+        // Subtle architectural corner edge shadow separating front wing from recessed side
+        const edgeX = isRightWing ? xStart : xEnd - 6;
+        const cornerGrad = ctx.createLinearGradient(edgeX, 0, edgeX + 6, 0);
+        cornerGrad.addColorStop(0, isRightWing ? "rgba(112, 95, 72, 0.24)" : "rgba(112, 95, 72, 0)");
+        cornerGrad.addColorStop(1, isRightWing ? "rgba(112, 95, 72, 0)" : "rgba(112, 95, 72, 0.24)");
+        ctx.fillStyle = cornerGrad;
+        ctx.fillRect(edgeX, roofY, 6, wingH);
+      }
+
+      paintFrontCampusWing(0, frontLeftX, false);
+      paintFrontCampusWing(frontRightX, w, true);
+
+      // Architectural "HIGH SCHOOL" embossed bronze/charcoal serif lettering on right wing
+      const signFontSize = Math.max(15, Math.min(23, 21 * figScale));
+      const signCenterX = Math.min(w - signFontSize * 3.1, frontRightX + Math.max(58, (w - frontRightX) * 0.32));
+      const signBaseY = roofY + ((groundY - roofY) / 5) * 0.54;
+
+      ctx.save();
+      ctx.font = `600 ${signFontSize}px "Cormorant Garamond", Georgia, serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      function drawArchitecturalText(text, tx, ty, tracking) {
+        const chars = text.split("");
+        const widths = chars.map((ch) => ctx.measureText(ch).width);
+        const total = widths.reduce((a, b) => a + b, 0) + tracking * (chars.length - 1);
+        let curX = tx - total * 0.5;
+        chars.forEach((ch, idx) => {
+          // Subtle sunlit emboss shadow
+          ctx.fillStyle = "rgba(255, 252, 245, 0.65)";
+          ctx.fillText(ch, curX + widths[idx] * 0.5 + 0.7, ty + 0.9);
+          ctx.fillStyle = "rgba(54, 49, 43, 0.85)";
+          ctx.fillText(ch, curX + widths[idx] * 0.5, ty);
+          curX += widths[idx] + tracking;
+        });
+      }
+      drawArchitecturalText("HIGH", signCenterX, signBaseY - signFontSize * 0.4, 3.4);
+      drawArchitecturalText("SCHOOL", signCenterX, signBaseY + signFontSize * 0.52, 2.8);
+      ctx.restore();
+
+      // -----------------------------------------------------------------------
+      // 6. SUNLIT SANDSTONE COURTYARD GROUND & PERSPECTIVE PAVING
+      // -----------------------------------------------------------------------
+      const courtGrad = ctx.createLinearGradient(0, backGroundY - 6, 0, h);
+      courtGrad.addColorStop(0, "#E5D5B8");
+      courtGrad.addColorStop(0.35, "#D9C39D");
+      courtGrad.addColorStop(0.75, "#CCB082");
+      courtGrad.addColorStop(1, "#BA9967");
+      ctx.fillStyle = courtGrad;
+      ctx.fillRect(0, backGroundY - 2, w, h - backGroundY + 4);
+
+      // Soft warm sunlit center pool on the courtyard flagstones
+      softWash(cx, groundY + (h - groundY) * 0.35, w * 0.38, (h - groundY) * 0.95, [
+        [0, "rgba(255, 244, 218, 0.48)"],
+        [0.6, "rgba(246, 227, 186, 0.2)"],
+        [1, "rgba(220, 192, 142, 0)"]
+      ]);
+
+      // Subtle perspective stone flagstone lines
+      ctx.save();
+      ctx.strokeStyle = "rgba(132, 108, 74, 0.18)";
+      ctx.lineWidth = 1;
+      for (let i = -4; i <= 4; i++) {
+        ctx.beginPath();
+        ctx.moveTo(cx + i * (courtHalfW * 0.35), backGroundY);
+        ctx.lineTo(cx + i * (courtHalfW * 1.45), h);
+        ctx.stroke();
+      }
+      for (let r = 1; r <= 4; r++) {
+        const t = Math.pow(r / 4, 1.35);
+        const py = backGroundY + (h - backGroundY) * t;
+        ctx.beginPath();
+        ctx.moveTo(0, py);
+        ctx.lineTo(w, py);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // -----------------------------------------------------------------------
+      // 7. VOLUMETRIC GOLDEN-HOUR SUNBEAMS STREAMING ACROSS COURTYARD
+      // -----------------------------------------------------------------------
+      ctx.save();
+      for (let r = 0; r < 3; r++) {
+        const rayX = w * (0.08 + r * 0.16);
+        const rayGrad = ctx.createLinearGradient(rayX, 0, rayX + w * 0.36, h * 0.95);
+        rayGrad.addColorStop(0, "rgba(255, 245, 214, 0.2)");
+        rayGrad.addColorStop(0.55, "rgba(255, 238, 196, 0.08)");
+        rayGrad.addColorStop(1, "rgba(255, 238, 196, 0)");
+        ctx.fillStyle = rayGrad;
+        ctx.beginPath();
+        ctx.moveTo(rayX, 0);
+        ctx.lineTo(rayX + w * 0.12, 0);
+        ctx.lineTo(rayX + w * 0.48, h);
+        ctx.lineTo(rayX + w * 0.26, h);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
+
+      // -----------------------------------------------------------------------
+      // 8. REALISTIC PAINTERLY COUPLE WALKING HAND-IN-HAND + GLOSSY HEART BALLOON
+      // Zero cartoon outlines: soft volumetric lighting, rim highlights, cast shadows
+      // -----------------------------------------------------------------------
+      ctx.save();
+      // Anchor feet gracefully near bottom edge so proportions feel photographic & cinematic
+      const baseFootY = h + 12 * figScale;
+      ctx.translate(cx, baseFootY);
+      ctx.scale(figScale, figScale);
+
+      // Soft cast golden-hour shadow stretching to lower-right on courtyard tiles
+      softWash(8, -28, 128, 22, [
+        [0, "rgba(104, 82, 54, 0.34)"],
+        [0.55, "rgba(118, 94, 62, 0.14)"],
+        [1, "rgba(118, 94, 62, 0)"]
+      ]);
+
+      // --- A. TRANSLUCENT REALISTIC GLOSSY ROSE-PINK HEART BALLOON ---
+      const bX = 78;
+      const bY = -352;
+
+      // Delicate thin string curving down behind her shoulder
+      ctx.save();
+      ctx.strokeStyle = "rgba(86, 74, 66, 0.55)";
+      ctx.lineWidth = 1.1;
+      ctx.beginPath();
+      ctx.moveTo(bX, bY + 46);
+      ctx.bezierCurveTo(bX + 3, bY + 74, bX - 8, bY + 94, bX - 2, bY + 122);
+      ctx.bezierCurveTo(bX + 4, bY + 142, bX + 8, bY + 162, bX + 4, bY + 186);
+      ctx.stroke();
+      ctx.restore();
+
+      // Balloon soft pink halo glow in sunlight
+      softWash(bX, bY + 6, 56, 52, [
+        [0, "rgba(244, 156, 186, 0.24)"],
+        [1, "rgba(244, 156, 186, 0)"]
+      ]);
+
+      // Realistic plump heart silhouette with multi-tone 3D foil/latex shading
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(bX, bY + 43);
+      ctx.bezierCurveTo(bX - 28, bY + 26, bX - 49, bY + 6, bX - 48, bY - 17);
+      ctx.bezierCurveTo(bX - 47, bY - 38, bX - 18, bY - 46, bX, bY - 26);
+      ctx.bezierCurveTo(bX + 18, bY - 46, bX + 47, bY - 38, bX + 48, bY - 17);
+      ctx.bezierCurveTo(bX + 49, bY + 6, bX + 28, bY + 26, bX, bY + 43);
+      ctx.closePath();
+
+      const balGrad = ctx.createRadialGradient(bX - 16, bY - 18, 4, bX + 4, bY + 2, 56);
+      balGrad.addColorStop(0, "#FFEBF3");
+      balGrad.addColorStop(0.24, "#F7B2CE");
+      balGrad.addColorStop(0.62, "#DE75A5");
+      balGrad.addColorStop(0.88, "#BD5182");
+      balGrad.addColorStop(1, "#9E3C69");
+      ctx.fillStyle = balGrad;
+      ctx.fill();
+
+      // Soft sky specular window reflection on upper-left & upper-right lobes
+      ctx.clip();
+      softWash(bX - 23, bY - 18, 17, 13, [
+        [0, "rgba(255, 255, 255, 0.88)"],
+        [0.55, "rgba(255, 240, 248, 0.32)"],
+        [1, "rgba(255, 255, 255, 0)"]
+      ]);
+      softWash(bX + 22, bY - 20, 12, 9, [
+        [0, "rgba(255, 255, 255, 0.56)"],
+        [1, "rgba(255, 255, 255, 0)"]
+      ]);
+      // Warm golden reflected rim light along bottom-right curve
+      softWash(bX + 24, bY + 18, 22, 16, [
+        [0, "rgba(255, 220, 232, 0.45)"],
+        [1, "rgba(255, 220, 232, 0)"]
+      ]);
+      ctx.restore();
+
+      // Tiny tied balloon knot
+      ctx.fillStyle = "#B14576";
+      ctx.beginPath();
+      ctx.moveTo(bX - 3.5, bY + 47);
+      ctx.lineTo(bX + 3.5, bY + 47);
+      ctx.lineTo(bX, bY + 41);
+      ctx.closePath();
+      ctx.fill();
+
+      // --- B. YOUNG MAN (LEFT, REALISTIC GOLDEN-HOUR PAINTERLY BACK VIEW) ---
+      // Natural denim jeans (no outline, shaded with 3D cylindrical volume)
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(-88, -138);
+      ctx.quadraticCurveTo(-56, -133, -24, -140);
+      ctx.lineTo(-22, -102);
+      ctx.lineTo(-28, 0);
+      ctx.lineTo(-54, 0);
+      ctx.lineTo(-56, -68);
+      ctx.lineTo(-62, 0);
+      ctx.lineTo(-86, 0);
+      ctx.lineTo(-89, -98);
+      ctx.closePath();
+
+      const jeansGrad = ctx.createLinearGradient(-90, -140, -20, -40);
+      jeansGrad.addColorStop(0, "#465F89");
+      jeansGrad.addColorStop(0.28, "#2F456E");
+      jeansGrad.addColorStop(0.68, "#1F3153");
+      jeansGrad.addColorStop(1, "#334A72");
+      ctx.fillStyle = jeansGrad;
+      ctx.fill();
+
+      // Subtle vertical thigh highlights & inseam shadow depth
+      ctx.clip();
+      const lThigh = ctx.createLinearGradient(-84, 0, -60, 0);
+      lThigh.addColorStop(0, "rgba(255,255,255,0)");
+      lThigh.addColorStop(0.45, "rgba(130, 162, 212, 0.25)");
+      lThigh.addColorStop(1, "rgba(18, 28, 52, 0.35)");
+      ctx.fillStyle = lThigh;
+      ctx.fillRect(-86, -130, 28, 130);
+
+      const rThigh = ctx.createLinearGradient(-52, 0, -24, 0);
+      rThigh.addColorStop(0, "rgba(18, 28, 52, 0.25)");
+      rThigh.addColorStop(0.48, "rgba(130, 162, 212, 0.22)");
+      rThigh.addColorStop(1, "rgba(18, 28, 52, 0.32)");
+      ctx.fillStyle = rThigh;
+      ctx.fillRect(-52, -130, 30, 130);
+
+      // Realistic faint denim creases behind knees
+      ctx.strokeStyle = "rgba(15, 24, 44, 0.35)";
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.moveTo(-82, -74);
+      ctx.quadraticCurveTo(-70, -68, -59, -73);
+      ctx.moveTo(-51, -76);
+      ctx.quadraticCurveTo(-39, -70, -27, -75);
+      ctx.stroke();
+      ctx.restore();
+
+      // Boy's right hand & wrist gently reaching toward her
+      const skinBoyGrad = ctx.createLinearGradient(-22, -150, -6, -116);
+      skinBoyGrad.addColorStop(0, "#E2B893");
+      skinBoyGrad.addColorStop(1, "#C4926B");
+      ctx.fillStyle = skinBoyGrad;
+      ctx.beginPath();
+      ctx.moveTo(-22, -148);
+      ctx.lineTo(-10, -128);
+      ctx.quadraticCurveTo(-6, -118, -14, -115);
+      ctx.quadraticCurveTo(-21, -116, -24, -127);
+      ctx.lineTo(-28, -146);
+      ctx.closePath();
+      ctx.fill();
+
+      // Crisp tailored white cotton shirt (shaded naturally with warm sunlight on left & cool blue shadow on right)
+      ctx.save();
+      ctx.beginPath();
+      // Left shoulder & sleeve
+      ctx.moveTo(-91, -252);
+      ctx.bezierCurveTo(-105, -234, -108, -196, -106, -158);
+      ctx.quadraticCurveTo(-103, -146, -93, -148);
+      ctx.lineTo(-88, -136);
+      // Shirt hem
+      ctx.quadraticCurveTo(-56, -128, -23, -138);
+      // Right sleeve reaching down toward clasped hands
+      ctx.lineTo(-22, -150);
+      ctx.lineTo(-10, -146);
+      ctx.bezierCurveTo(-12, -188, -16, -232, -28, -254);
+      // Shoulders & collar yoke
+      ctx.bezierCurveTo(-38, -264, -78, -264, -91, -252);
+      ctx.closePath();
+
+      const shirtGrad = ctx.createLinearGradient(-108, -260, -10, -140);
+      shirtGrad.addColorStop(0, "#FFFDF9");
+      shirtGrad.addColorStop(0.32, "#F6F5F4");
+      shirtGrad.addColorStop(0.72, "#DFE5F0");
+      shirtGrad.addColorStop(1, "#C5CFE2");
+      ctx.fillStyle = shirtGrad;
+      ctx.fill();
+
+      // Natural soft fabric drapery shadow folds (painterly, zero hard lines)
+      ctx.clip();
+      const foldBands = [
+        [-84, -234, -85, -140, 12, "rgba(148, 162, 188, 0.34)"],
+        [-58, -240, -56, -134, 14, "rgba(154, 168, 194, 0.26)"],
+        [-34, -236, -26, -140, 13, "rgba(136, 152, 182, 0.36)"]
+      ];
+      foldBands.forEach(([x1, y1, x2, y2, lw, col]) => {
+        ctx.strokeStyle = col;
+        ctx.lineWidth = lw;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.quadraticCurveTo((x1 + x2) * 0.5 - 3, (y1 + y2) * 0.5, x2, y2);
+        ctx.stroke();
+      });
+
+      // Warm golden sunlit rim along left shoulder & sleeve edge
+      ctx.strokeStyle = "rgba(255, 248, 228, 0.9)";
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(-78, -260);
+      ctx.bezierCurveTo(-98, -252, -106, -220, -105, -158);
+      ctx.stroke();
+
+      // Soft collar fold shadow
+      ctx.fillStyle = "rgba(146, 158, 180, 0.35)";
+      ctx.beginPath();
+      ctx.moveTo(-74, -261);
+      ctx.quadraticCurveTo(-58, -250, -42, -261);
+      ctx.lineTo(-44, -254);
+      ctx.quadraticCurveTo(-58, -245, -72, -254);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+
+      // Boy's neck & warm three-quarter cheek/ear silhouette looking slightly toward her
+      ctx.fillStyle = skinBoyGrad;
+      ctx.beginPath();
+      ctx.moveTo(-69, -261);
+      ctx.lineTo(-46, -261);
+      ctx.lineTo(-42, -276);
+      ctx.quadraticCurveTo(-36, -284, -40, -294);
+      ctx.lineTo(-68, -290);
+      ctx.closePath();
+      ctx.fill();
+
+      // Realistic soft-shaded hair (layered dark espresso tones + sunlit crown sheen)
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(-76, -284);
+      ctx.bezierCurveTo(-80, -304, -70, -318, -55, -318);
+      ctx.bezierCurveTo(-40, -318, -33, -306, -37, -292);
+      ctx.bezierCurveTo(-41, -288, -44, -286, -46, -277);
+      ctx.bezierCurveTo(-51, -271, -68, -272, -76, -284);
+      ctx.closePath();
+      const boyHairGrad = ctx.createRadialGradient(-64, -308, 4, -54, -294, 30);
+      boyHairGrad.addColorStop(0, "#4B3F39");
+      boyHairGrad.addColorStop(0.45, "#282220");
+      boyHairGrad.addColorStop(1, "#161414");
+      ctx.fillStyle = boyHairGrad;
+      ctx.fill();
+      // Subtle golden rim sunlight on left crown of hair
+      ctx.strokeStyle = "rgba(235, 206, 165, 0.42)";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(-56, -296, 20, Math.PI * 1.05, Math.PI * 1.55);
+      ctx.stroke();
+      ctx.restore();
+
+      // --- C. YOUNG WOMAN (RIGHT, REALISTIC GOLDEN-HOUR PAINTERLY BACK VIEW) ---
+      // Warm sunlit legs with natural anatomical taper & shadow under skirt hem
+      function paintLeg(xTop, xBot) {
+        const legG = ctx.createLinearGradient(xTop - 8, -86, xTop + 10, -86);
+        legG.addColorStop(0, "#ECC8A4");
+        legG.addColorStop(0.55, "#D9AD86");
+        legG.addColorStop(1, "#BC8C66");
+        ctx.fillStyle = legG;
+        ctx.beginPath();
+        ctx.moveTo(xTop - 8, -86);
+        ctx.lineTo(xTop + 8, -86);
+        ctx.lineTo(xBot + 6.5, 0);
+        ctx.lineTo(xBot - 6.5, 0);
+        ctx.closePath();
+        ctx.fill();
+        // Soft shadow cast by skirt onto upper legs
+        const castS = ctx.createLinearGradient(0, -86, 0, -64);
+        castS.addColorStop(0, "rgba(92, 66, 48, 0.42)");
+        castS.addColorStop(1, "rgba(92, 66, 48, 0)");
+        ctx.fillStyle = castS;
+        ctx.fillRect(xTop - 9, -86, 18, 22);
+      }
+      paintLeg(34, 32);
+      paintLeg(64, 66);
+
+      // Soft slate-lavender pleated A-line skirt with natural fabric drape
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(22, -120);
+      ctx.quadraticCurveTo(49, -116, 77, -120);
+      ctx.lineTo(86, -80);
+      ctx.quadraticCurveTo(49, -71, 14, -81);
+      ctx.closePath();
+
+      const skirtGrad = ctx.createLinearGradient(14, -120, 86, -78);
+      skirtGrad.addColorStop(0, "#979BB0");
+      skirtGrad.addColorStop(0.45, "#787D94");
+      skirtGrad.addColorStop(0.85, "#5E6379");
+      skirtGrad.addColorStop(1, "#72778E");
+      ctx.fillStyle = skirtGrad;
+      ctx.fill();
+
+      // Soft vertical pleat light & shadow folds
+      ctx.clip();
+      const pleats = [28, 42, 56, 70];
+      pleats.forEach((px) => {
+        ctx.strokeStyle = "rgba(44, 48, 66, 0.32)";
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.moveTo(px, -120);
+        ctx.lineTo(px + (px - 49) * 0.14, -75);
+        ctx.stroke();
+
+        ctx.strokeStyle = "rgba(218, 222, 238, 0.25)";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(px - 3, -120);
+        ctx.lineTo(px - 3 + (px - 49) * 0.14, -75);
+        ctx.stroke();
+      });
+      ctx.restore();
+
+      // Girl's hand intertwining softly with boy's hand
+      ctx.fillStyle = "#DFB48E";
+      ctx.beginPath();
+      ctx.moveTo(-6, -136);
+      ctx.lineTo(-14, -122);
+      ctx.quadraticCurveTo(-15, -114, -8, -114);
+      ctx.quadraticCurveTo(-2, -116, 2, -129);
+      ctx.closePath();
+      ctx.fill();
+
+      // Cream-ivory knit cardigan & sleeves (painterly warm sunlit highlights + soft taupe shadows)
+      ctx.save();
+      ctx.beginPath();
+      // Left sleeve reaching toward his hand
+      ctx.moveTo(20, -212);
+      ctx.bezierCurveTo(6, -190, -2, -162, -9, -135);
+      ctx.lineTo(3, -129);
+      ctx.bezierCurveTo(12, -154, 18, -172, 24, -184);
+      // Torso left side & hem
+      ctx.lineTo(20, -119);
+      ctx.quadraticCurveTo(49, -111, 79, -119);
+      ctx.lineTo(76, -184);
+      // Right sleeve
+      ctx.bezierCurveTo(82, -166, 86, -148, 86, -128);
+      ctx.lineTo(97, -129);
+      ctx.bezierCurveTo(99, -162, 92, -194, 78, -214);
+      // Shoulders
+      ctx.quadraticCurveTo(49, -226, 20, -212);
+      ctx.closePath();
+
+      const cardGrad = ctx.createLinearGradient(-8, -220, 96, -116);
+      cardGrad.addColorStop(0, "#FFFDF9");
+      cardGrad.addColorStop(0.45, "#F5F0E6");
+      cardGrad.addColorStop(0.85, "#E1D9CC");
+      cardGrad.addColorStop(1, "#D2C8B8");
+      ctx.fillStyle = cardGrad;
+      ctx.fill();
+
+      // Soft warm shadow drapery folds on cardigan
+      ctx.clip();
+      ctx.strokeStyle = "rgba(176, 165, 148, 0.34)";
+      ctx.lineWidth = 9;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(32, -178);
+      ctx.lineTo(30, -120);
+      ctx.moveTo(68, -178);
+      ctx.lineTo(71, -120);
+      ctx.stroke();
+
+      // Subtle sunlit edge rim along her left arm
+      ctx.strokeStyle = "rgba(255, 252, 242, 0.85)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(20, -210);
+      ctx.bezierCurveTo(6, -188, -2, -162, -8, -136);
+      ctx.stroke();
+      ctx.restore();
+
+      // Subtle shadow cast by her long hair onto her cream sweater
+      softWash(50, -178, 34, 18, [
+        [0, "rgba(110, 96, 82, 0.25)"],
+        [1, "rgba(110, 96, 82, 0)"]
+      ]);
+
+      // Lush flowing dark espresso-brown hair rendered with natural volume & individual sunlit strands
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(27, -252);
+      ctx.bezierCurveTo(28, -276, 40, -285, 50, -285);
+      ctx.bezierCurveTo(61, -285, 73, -276, 75, -252);
+      ctx.bezierCurveTo(79, -230, 88, -206, 84, -186);
+      ctx.bezierCurveTo(80, -175, 72, -173, 66, -178);
+      ctx.bezierCurveTo(59, -167, 48, -164, 42, -172);
+      ctx.bezierCurveTo(35, -166, 25, -172, 21, -182);
+      ctx.bezierCurveTo(13, -182, 10, -195, 14, -210);
+      ctx.bezierCurveTo(18, -228, 25, -240, 27, -252);
+      ctx.closePath();
+
+      const girlHairG = ctx.createRadialGradient(42, -264, 6, 52, -222, 66);
+      girlHairG.addColorStop(0, "#514037");
+      girlHairG.addColorStop(0.38, "#2C221E");
+      girlHairG.addColorStop(0.78, "#1A1412");
+      girlHairG.addColorStop(1, "#2A201C");
+      ctx.fillStyle = girlHairG;
+      ctx.fill();
+
+      // Fine painterly sunlit hair strands & soft crown sheen
+      ctx.clip();
+      for (let s = 0; s < 26; s++) {
+        const sx = 20 + (s / 25) * 62;
+        const sway = (rand() - 0.5) * 10;
+        ctx.strokeStyle = s % 3 === 0 ? "rgba(138, 108, 86, 0.34)" : "rgba(74, 56, 46, 0.42)";
+        ctx.lineWidth = 0.9 + rand() * 1.4;
+        ctx.beginPath();
+        ctx.moveTo(49 + (sx - 49) * 0.45, -282);
+        ctx.bezierCurveTo(sx - sway, -245, sx + sway, -210, sx + (rand() - 0.5) * 6, -165);
+        ctx.stroke();
+      }
+      // Natural warm halo highlight across top waves of hair
+      softWash(46, -266, 22, 9, [
+        [0, "rgba(196, 158, 122, 0.34)"],
+        [1, "rgba(196, 158, 122, 0)"]
+      ]);
+      ctx.restore();
+
+      ctx.restore(); // End couple coordinate transform
+
+      // -----------------------------------------------------------------------
+      // 9. REALISTIC BACKLIT LAYERED TREE FOLIAGE FRAMING LEFT & RIGHT EDGES
+      // -----------------------------------------------------------------------
+      function paintRealisticFoliage(ox, oy, dirX, spread, leafCount) {
+        // Soft natural dappled canopy shadow behind leaves
+        softWash(ox + dirX * spread * 0.35, oy, spread * 0.65, spread * 0.45, [
+          [0, "rgba(42, 56, 26, 0.24)"],
+          [1, "rgba(42, 56, 26, 0)"]
+        ]);
+
+        // Fine dark natural branches
+        ctx.save();
+        ctx.strokeStyle = "rgba(56, 49, 32, 0.65)";
+        ctx.lineWidth = 1.4;
+        for (let b = 0; b < 3; b++) {
+          const ang = (b - 1) * 0.34 + (rand() - 0.5) * 0.18;
+          const len = spread * (0.65 + rand() * 0.42);
+          ctx.beginPath();
+          ctx.moveTo(ox, oy);
+          ctx.quadraticCurveTo(
+            ox + dirX * len * 0.5,
+            oy + Math.sin(ang) * len * 0.34 - 5,
+            ox + dirX * Math.cos(ang) * len,
+            oy + Math.sin(ang) * len
+          );
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        // 3 depth passes: deep shadow leaves -> natural mid-olive -> backlit sunlit leaf tips
+        const leafPasses = [
+          { count: Math.round(leafCount * 0.4), colors: ["rgba(33, 47, 20, 0.85)", "rgba(44, 60, 26, 0.8)"] },
+          { count: Math.round(leafCount * 0.4), colors: ["rgba(64, 84, 38, 0.78)", "rgba(82, 102, 48, 0.72)"] },
+          { count: Math.round(leafCount * 0.2), colors: ["rgba(128, 146, 76, 0.68)", "rgba(162, 174, 96, 0.52)"] }
+        ];
+
+        leafPasses.forEach((pass) => {
+          for (let i = 0; i < pass.count; i++) {
+            const dist = Math.pow(rand(), 0.72) * spread;
+            const ang = (rand() - 0.48) * 1.42;
+            const lx = ox + dirX * Math.cos(ang) * dist;
+            const ly = oy + Math.sin(ang) * dist * 0.8;
+            const lLen = 4.2 + rand() * 7.8;
+            const lWid = 2.0 + rand() * 3.8;
+            const rot = ang * dirX + (rand() - 0.5) * 1.1;
+
+            ctx.save();
+            ctx.translate(lx, ly);
+            ctx.rotate(rot);
+            ctx.fillStyle = pass.colors[Math.floor(rand() * pass.colors.length)];
+            ctx.beginPath();
+            ctx.moveTo(-lLen, 0);
+            ctx.quadraticCurveTo(0, -lWid, lLen, 0);
+            ctx.quadraticCurveTo(0, lWid, -lLen, 0);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+          }
+        });
+      }
+
+      const canopyScale = w < 640 ? 64 : 118;
+      paintRealisticFoliage(-8, h * 0.14, 1, canopyScale * 0.6, 36);
+      paintRealisticFoliage(-8, h * 0.34, 1, canopyScale * 0.94, 64);
+      paintRealisticFoliage(w + 8, h * 0.23, -1, canopyScale * 0.88, 56);
+      paintRealisticFoliage(w + 8, h * 0.39, -1, canopyScale * 1.05, 72);
+
+      // -----------------------------------------------------------------------
+      // 10. WARM GOLDEN SUNLIT BOKEH & FINE DUST MOTES NEAR COURTYARD FOREGROUND
+      // -----------------------------------------------------------------------
+      const bokehCount = w < 640 ? 48 : 80;
+      for (let i = 0; i < bokehCount; i++) {
+        const bx = rand() * w;
+        const by = h - Math.pow(rand(), 1.75) * (h * 0.24);
+        const br = 1.2 + rand() * 4.2;
+        softWash(bx, by, br * 2.2, br * 2.2, [
+          [0, "rgba(255, 240, 198, 0.75)"],
+          [0.45, "rgba(218, 174, 96, 0.42)"],
+          [1, "rgba(218, 174, 96, 0)"]
+        ]);
+      }
+
+      // -----------------------------------------------------------------------
+      // 11. SUBTLE FINE-ART PAPER & FILM TEXTURE OVERLAY
+      // -----------------------------------------------------------------------
+      const tileSize = 80;
+      const grainCanvas = document.createElement("canvas");
+      grainCanvas.width = tileSize;
+      grainCanvas.height = tileSize;
+      const gCtx = grainCanvas.getContext("2d");
+      if (gCtx) {
+        const imgData = gCtx.createImageData(tileSize, tileSize);
+        const data = imgData.data;
+        for (let i = 0; i < data.length; i += 4) {
+          const v = 122 + Math.floor(rand() * 32);
+          data[i] = v;
+          data[i + 1] = v - 3;
+          data[i + 2] = v - 9;
+          data[i + 3] = 10;
+        }
+        gCtx.putImageData(imgData, 0, 0);
+        const pattern = ctx.createPattern(grainCanvas, "repeat");
+        if (pattern) {
+          ctx.fillStyle = pattern;
+          ctx.fillRect(0, 0, w, h);
+        }
+      }
+    }
+
+    /* =========================================================================
+       5. CONTINUOUS GENTLE FALLING PINK ROSE PETALS ACROSS THE WHOLE PAGE
+       Sparse, soft, and never obstructs reading
+       ========================================================================= */
+    const petalsCanvas = document.getElementById("petals-canvas");
+    const petalsCtx = petalsCanvas ? petalsCanvas.getContext("2d") : null;
+    let rosePetals = [];
+
+    function resizePetalsCanvas() {
+      if (!petalsCanvas) return;
+      petalsCanvas.width = window.innerWidth;
+      petalsCanvas.height = window.innerHeight;
+    }
+
+    function createRosePetal(startAnywhereY) {
+      const palette = [
+        { main: "#F8B9C2", edge: "#F294A4" },
+        { main: "#F49CA0", edge: "#E56B6F" },
+        { main: "#FCD4DB", edge: "#F5A8B5" },
+        { main: "#F6AEB8", edge: "#DF7585" }
+      ];
+      const shade = palette[Math.floor(Math.random() * palette.length)];
+      const width = petalsCanvas ? petalsCanvas.width : window.innerWidth;
+      const height = petalsCanvas ? petalsCanvas.height : window.innerHeight;
+
+      return {
+        x: Math.random() * width,
+        y: startAnywhereY ? Math.random() * height : -20 - Math.random() * 80,
+        size: 5.5 + Math.random() * 5.5,
+        vy: 0.42 + Math.random() * 0.58,
+        vx: -0.22 + Math.random() * 0.44,
+        swayAmp: 0.25 + Math.random() * 0.45,
+        swaySpeed: 0.008 + Math.random() * 0.012,
+        swayPhase: Math.random() * Math.PI * 2,
+        rot: Math.random() * Math.PI * 2,
+        vRot: (Math.random() - 0.5) * 0.018,
+        flipPhase: Math.random() * Math.PI * 2,
+        flipSpeed: 0.015 + Math.random() * 0.02,
+        alpha: 0.42 + Math.random() * 0.34,
+        shade
+      };
+    }
+
+    function initRosePetals() {
+      if (!petalsCanvas || !petalsCtx) return;
+      resizePetalsCanvas();
+      // Keep petal density light & graceful so reading is effortless
+      const count = window.innerWidth < 640 ? 14 : 20;
+      rosePetals = Array.from({ length: count }, () => createRosePetal(true));
+      animateRosePetals();
+    }
+
+    function drawRosePetal(ctx, p) {
+      ctx.save();
+      ctx.globalAlpha = p.alpha;
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      // Gentle 3D-like flutter scale
+      const flutter = 0.55 + 0.45 * Math.abs(Math.cos(p.flipPhase));
+      ctx.scale(1, flutter);
+
+      const s = p.size;
+      const grad = ctx.createRadialGradient(-s * 0.2, -s * 0.2, s * 0.1, 0, 0, s * 1.2);
+      grad.addColorStop(0, p.shade.main);
+      grad.addColorStop(1, p.shade.edge);
+
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      // Organic curved rose-petal silhouette
+      ctx.moveTo(0, -s);
+      ctx.bezierCurveTo(s * 0.95, -s * 0.75, s * 0.95, s * 0.55, 0, s);
+      ctx.bezierCurveTo(-s * 0.85, s * 0.45, -s * 0.75, -s * 0.65, 0, -s);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animateRosePetals() {
+      if (!petalsCanvas || !petalsCtx) return;
+      petalsCtx.clearRect(0, 0, petalsCanvas.width, petalsCanvas.height);
+
+      for (let i = 0; i < rosePetals.length; i++) {
+        const p = rosePetals[i];
+        p.swayPhase += p.swaySpeed;
+        p.flipPhase += p.flipSpeed;
+        p.x += p.vx + Math.sin(p.swayPhase) * p.swayAmp;
+        p.y += p.vy;
+        p.rot += p.vRot;
+
+        // Wrap smoothly back to the top when drifting past bottom or sides
+        if (p.y > petalsCanvas.height + 24) {
+          rosePetals[i] = createRosePetal(false);
+        } else if (p.x < -30) {
+          p.x = petalsCanvas.width + 20;
+        } else if (p.x > petalsCanvas.width + 30) {
+          p.x = -20;
+        }
+
+        drawRosePetal(petalsCtx, rosePetals[i]);
+      }
+
+      requestAnimationFrame(animateRosePetals);
+    }
+
+    /* =========================================================================
+       6. CELEBRATION CONFETTI CANVAS ANIMATION (ROYAL BLUE & LIGHT RED)
+       ========================================================================= */
+    const celebrationCanvas = document.getElementById("celebration-canvas");
+    const celebrationCtx = celebrationCanvas ? celebrationCanvas.getContext("2d") : null;
+    let particles = [];
+    let animFrameId = null;
+
+    function resizeCelebrationCanvas() {
+      if (!celebrationCanvas) return;
+      celebrationCanvas.width = window.innerWidth;
+      celebrationCanvas.height = window.innerHeight;
+    }
+
+    function launchCelebrationBurst(count) {
+      if (!celebrationCanvas || !celebrationCtx) return;
+      resizeCelebrationCanvas();
+      const colors = ["#162E63", "#2A4B94", "#E56B6F", "#F49CA0", "#FDFBF8"];
+      const total = count || 70;
+
+      for (let i = 0; i < total; i++) {
+        particles.push({
+          x: Math.random() * celebrationCanvas.width,
+          y: -20 - Math.random() * 140,
+          w: 6 + Math.random() * 7,
+          h: 4 + Math.random() * 6,
+          vx: (Math.random() - 0.5) * 2.4,
+          vy: 1.8 + Math.random() * 2.8,
+          rot: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.12,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          alpha: 1
+        });
+      }
+
+      if (!animFrameId) {
+        animateCelebration();
+      }
+    }
+
+    function animateCelebration() {
+      if (!celebrationCanvas || !celebrationCtx) return;
+      celebrationCtx.clearRect(0, 0, celebrationCanvas.width, celebrationCanvas.height);
+
+      particles = particles.filter((p) => p.y < celebrationCanvas.height + 40 && p.alpha > 0.02);
+
+      for (const p of particles) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.rot += p.vRot;
+        if (p.y > celebrationCanvas.height * 0.75) {
+          p.alpha *= 0.96;
+        }
+        celebrationCtx.save();
+        celebrationCtx.globalAlpha = p.alpha;
+        celebrationCtx.translate(p.x, p.y);
+        celebrationCtx.rotate(p.rot);
+        celebrationCtx.fillStyle = p.color;
+        celebrationCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        celebrationCtx.restore();
+      }
+
+      if (particles.length > 0) {
+        animFrameId = requestAnimationFrame(animateCelebration);
+      } else {
+        animFrameId = null;
+        celebrationCtx.clearRect(0, 0, celebrationCanvas.width, celebrationCanvas.height);
+      }
+    }
+
+    /* =========================================================================
+       6. SCRAPBOOK LIGHTBOX MODAL
+       ========================================================================= */
+    function openScrapbookLightbox(index) {
+      const item = WEDDING_CONFIG.scrapbook[index];
+      const modal = document.getElementById("lightbox-modal");
+      if (!item || !modal) return;
+
+      const media = document.getElementById("lightbox-media");
+      const year = document.getElementById("lightbox-year");
+      const caption = document.getElementById("lightbox-caption");
+      const note = document.getElementById("lightbox-note");
+
+      if (media) {
+        if (item.photoUrl) {
+          media.innerHTML = `<img src="${escapeHtml(item.photoUrl)}" alt="${escapeHtml(item.caption)}" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML = getScrapbookSVG('${escapeHtml(item.illustrationType)}')" />`;
+        } else {
+          media.innerHTML = getScrapbookSVG(item.illustrationType);
+        }
+      }
+      if (year) year.textContent = item.year;
+      if (caption) caption.textContent = item.caption;
+      if (note) note.textContent = item.note;
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeScrapbookLightbox() {
+      const modal = document.getElementById("lightbox-modal");
+      if (!modal) return;
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    /* =========================================================================
+       7. SCROLL REVEAL OBSERVER
+       ========================================================================= */
+    function setupScrollReveal() {
+      const revealEls = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) {
+        revealEls.forEach((el) => el.classList.add("visible"));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+
+      revealEls.forEach((el) => observer.observe(el));
+    }
+
+    /* =========================================================================
+       9. INITIALIZE APP ON WINDOW LOAD
+       ========================================================================= */
+    window.onload = function () {
+      resizeCelebrationCanvas();
+      initRosePetals();
+      renderHeroWatercolorScene();
+      // Re-render once custom Google fonts settle so the "HIGH SCHOOL" serif sign is crisp
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => renderHeroWatercolorScene());
+      }
+
+      let heroResizeTimer = null;
+      window.addEventListener("resize", () => {
+        resizeCelebrationCanvas();
+        resizePetalsCanvas();
+        clearTimeout(heroResizeTimer);
+        heroResizeTimer = setTimeout(renderHeroWatercolorScene, 90);
+      });
+
+      populateInvitationContent();
+      startCountdown();
+      setupScrollReveal();
+
+      // Envelope Cover Open Sequence (flap opens -> card slides up -> overlay fades)
+      const openInviteBtn = document.getElementById("open-invite-btn");
+      const tapToOpenText = document.getElementById("tap-to-open-text");
+      const coverOverlay = document.getElementById("cover-overlay");
+      let isOpening = false;
+
+      function triggerEnvelopeOpen() {
+        if (isOpening || !coverOverlay || !openInviteBtn) return;
+        isOpening = true;
+        openInviteBtn.classList.add("opening");
+        startMusic();
+
+        setTimeout(() => {
+          coverOverlay.classList.add("opened");
+          launchCelebrationBurst(75);
+        }, 580);
+      }
+
+      openInviteBtn?.addEventListener("click", triggerEnvelopeOpen);
+      tapToOpenText?.addEventListener("click", triggerEnvelopeOpen);
+
+      // Music Toggle (anchored at top of hero section)
+      document.getElementById("music-toggle-btn")?.addEventListener("click", toggleMusic);
+
+      // Lightbox Modal Controls
+      document.getElementById("close-lightbox-modal")?.addEventListener("click", closeScrapbookLightbox);
+      document.getElementById("lightbox-modal")?.addEventListener("click", (e) => {
+        if (e.target.id === "lightbox-modal") closeScrapbookLightbox();
+      });
+
+      // Close active lightbox on Escape key
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeScrapbookLightbox();
+        }
+      });
+    };
+  </script>
+</body>
+</html>
